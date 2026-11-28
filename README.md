@@ -497,6 +497,7 @@ AI features in specific products are listed with them: Be My Eyes, Seeing AI, Lo
 ### AI in assistive technology
 
 - [AI Content Describer](https://github.com/cartertemm/AI-content-describer) - NVDA add-on that describes images, focused controls and the screen, with follow-up questions. Supports cloud services and experimental local models; descriptions can be wrong. Open source (GPL-2.0), with free and paid model options.
+- [ASR for people with speech disabilities](https://github.com/pacondado/ASR-for-people-with-speech-disabilities) - Step-by-step guide and scripts to fine-tune Whisper with LoRA on recordings of one person's speech, so speech recognition understands dysarthric or other atypical speech in any language. Runs locally, so recordings stay private; needs an NVIDIA GPU or Apple silicon. Open source (MIT).
 - [ElevenLabs Impact Program](https://elevenlabs.io/impact) - Free licenses for AI voice cloning and text-to-speech for people with permanent voice loss from ALS, stroke, cancer and other conditions, through partner nonprofits. Recordings are processed in the cloud.
 - [Gemini in TalkBack](https://support.google.com/accessibility/android/answer/16294093) - Android's screen reader can describe an image or the whole screen with Gemini and answer follow-up questions, on-device on some phones. Descriptions can be wrong.
 - [Project Euphonia](https://sites.research.google/euphonia/about/) - Google Research program on speech recognition for people with non-standard speech, with published research and open-source tools for personalizing models.
