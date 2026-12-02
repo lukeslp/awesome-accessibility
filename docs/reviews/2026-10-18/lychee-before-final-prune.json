@@ -11455,7 +11455,7 @@
   "excluded_map": {
     "CONTRIBUTING.md": [
       {
-        "url": "file:///Users/luke/workspace/awesome-accessibility/docs/reviews/2026-10-18/README.md",
+        "url": "docs/reviews/2026-10-18/README.md",
         "status": {
           "text": "Excluded",
           "details": "This is due to your 'exclude' values"
@@ -11487,7 +11487,7 @@
     ],
     "README.md": [
       {
-        "url": "file:///Users/luke/workspace/awesome-accessibility/README.md#component-libraries-and-design-systems",
+        "url": "README.md#component-libraries-and-design-systems",
         "status": {
           "text": "Excluded",
           "details": "This is due to your 'exclude' values"
@@ -11502,7 +11502,7 @@
         }
       },
       {
-        "url": "file:///Users/luke/workspace/awesome-accessibility/README.md#laws-and-policy",
+        "url": "README.md#laws-and-policy",
         "status": {
           "text": "Excluded",
           "details": "This is due to your 'exclude' values"
@@ -11517,7 +11517,7 @@
         }
       },
       {
-        "url": "file:///Users/luke/workspace/awesome-accessibility/README.md#built-environment-and-maps",
+        "url": "README.md#built-environment-and-maps",
         "status": {
           "text": "Excluded",
           "details": "This is due to your 'exclude' values"
@@ -11532,7 +11532,7 @@
         }
       },
       {
-        "url": "file:///Users/luke/workspace/awesome-accessibility/README.md#start-here",
+        "url": "README.md#start-here",
         "status": {
           "text": "Excluded",
           "details": "This is due to your 'exclude' values"
@@ -11592,7 +11592,7 @@
         }
       },
       {
-        "url": "file:///Users/luke/workspace/awesome-accessibility/README.md#contributing",
+        "url": "README.md#contributing",
         "status": {
           "text": "Excluded",
           "details": "This is due to your 'exclude' values"
@@ -11607,7 +11607,7 @@
         }
       },
       {
-        "url": "file:///Users/luke/workspace/awesome-accessibility/README.md#mobile-and-native-apps",
+        "url": "README.md#mobile-and-native-apps",
         "status": {
           "text": "Excluded",
           "details": "This is due to your 'exclude' values"
@@ -11622,7 +11622,7 @@
         }
       },
       {
-        "url": "file:///Users/luke/workspace/awesome-accessibility/README.md#courses-and-training",
+        "url": "README.md#courses-and-training",
         "status": {
           "text": "Excluded",
           "details": "This is due to your 'exclude' values"
@@ -11637,7 +11637,7 @@
         }
       },
       {
-        "url": "file:///Users/luke/workspace/awesome-accessibility/README.md#testing-and-auditing",
+        "url": "README.md#testing-and-auditing",
         "status": {
           "text": "Excluded",
           "details": "This is due to your 'exclude' values"
@@ -11682,7 +11682,7 @@
         }
       },
       {
-        "url": "file:///Users/luke/workspace/awesome-accessibility/README.md#speech-and-aac",
+        "url": "README.md#speech-and-aac",
         "status": {
           "text": "Excluded",
           "details": "This is due to your 'exclude' values"
@@ -11697,7 +11697,7 @@
         }
       },
       {
-        "url": "file:///Users/luke/workspace/awesome-accessibility/README.md#web-development",
+        "url": "README.md#web-development",
         "status": {
           "text": "Excluded",
           "details": "This is due to your 'exclude' values"
@@ -11712,7 +11712,7 @@
         }
       },
       {
-        "url": "file:///Users/luke/workspace/awesome-accessibility/README.md#community",
+        "url": "README.md#community",
         "status": {
           "text": "Excluded",
           "details": "This is due to your 'exclude' values"
@@ -11727,7 +11727,7 @@
         }
       },
       {
-        "url": "file:///Users/luke/workspace/awesome-accessibility/README.md#assistive-technology",
+        "url": "README.md#assistive-technology",
         "status": {
           "text": "Excluded",
           "details": "This is due to your 'exclude' values"
@@ -11757,7 +11757,7 @@
         }
       },
       {
-        "url": "file:///Users/luke/workspace/awesome-accessibility/README.md#testing-engines-and-ci",
+        "url": "README.md#testing-engines-and-ci",
         "status": {
           "text": "Excluded",
           "details": "This is due to your 'exclude' values"
@@ -11772,7 +11772,7 @@
         }
       },
       {
-        "url": "file:///Users/luke/workspace/awesome-accessibility/README.md#research-and-data",
+        "url": "README.md#research-and-data",
         "status": {
           "text": "Excluded",
           "details": "This is due to your 'exclude' values"
@@ -11787,7 +11787,7 @@
         }
       },
       {
-        "url": "file:///Users/luke/workspace/awesome-accessibility/README.md#content-and-media",
+        "url": "README.md#content-and-media",
         "status": {
           "text": "Excluded",
           "details": "This is due to your 'exclude' values"
@@ -11832,7 +11832,7 @@
         }
       },
       {
-        "url": "file:///Users/luke/workspace/awesome-accessibility/README.md#learning",
+        "url": "README.md#learning",
         "status": {
           "text": "Excluded",
           "details": "This is due to your 'exclude' values"
@@ -11862,7 +11862,7 @@
         }
       },
       {
-        "url": "file:///Users/luke/workspace/awesome-accessibility/README.md#ai-tools-for-builders",
+        "url": "README.md#ai-tools-for-builders",
         "status": {
           "text": "Excluded",
           "details": "This is due to your 'exclude' values"
@@ -11877,7 +11877,7 @@
         }
       },
       {
-        "url": "file:///Users/luke/workspace/awesome-accessibility/README.md#standards-and-guidelines",
+        "url": "README.md#standards-and-guidelines",
         "status": {
           "text": "Excluded",
           "details": "This is due to your 'exclude' values"
@@ -11892,7 +11892,7 @@
         }
       },
       {
-        "url": "file:///Users/luke/workspace/awesome-accessibility/README.md#accessibility-programs",
+        "url": "README.md#accessibility-programs",
         "status": {
           "text": "Excluded",
           "details": "This is due to your 'exclude' values"
@@ -11922,7 +11922,7 @@
         }
       },
       {
-        "url": "file:///Users/luke/workspace/awesome-accessibility/CONTRIBUTING.md",
+        "url": "CONTRIBUTING.md",
         "status": {
           "text": "Excluded",
           "details": "This is due to your 'exclude' values"
@@ -11937,7 +11937,7 @@
         }
       },
       {
-        "url": "file:///Users/luke/workspace/awesome-accessibility/LICENSE",
+        "url": "LICENSE",
         "status": {
           "text": "Excluded",
           "details": "This is due to your 'exclude' values"
@@ -11952,7 +11952,7 @@
         }
       },
       {
-        "url": "file:///Users/luke/workspace/awesome-accessibility/README.md#inclusive-design",
+        "url": "README.md#inclusive-design",
         "status": {
           "text": "Excluded",
           "details": "This is due to your 'exclude' values"
@@ -11967,7 +11967,7 @@
         }
       },
       {
-        "url": "file:///Users/luke/workspace/awesome-accessibility/README.md#ai-and-accessibility",
+        "url": "README.md#ai-and-accessibility",
         "status": {
           "text": "Excluded",
           "details": "This is due to your 'exclude' values"
@@ -11982,7 +11982,7 @@
         }
       },
       {
-        "url": "file:///Users/luke/workspace/awesome-accessibility/README.md#gaming",
+        "url": "README.md#gaming",
         "status": {
           "text": "Excluded",
           "details": "This is due to your 'exclude' values"

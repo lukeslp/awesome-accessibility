@@ -1,8 +1,6 @@
-# Awesome Accessibility [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome Accessibility
 
 > A curated list of resources, tools, guidelines and communities for building accessible, inclusive digital experiences.
-
-[![License: CC0](https://img.shields.io/badge/license-CC0-green.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 
 Find guidance, code and assistive technology by task or access need. New additions are free resources or open-source projects; entries identify free-tier limits, eligibility and paid services where relevant. Existing commercial references remain for context.
 
@@ -714,7 +712,7 @@ Augmentative and alternative communication (AAC) apps, devices and resources, vo
 - [AAC Board AI](https://github.com/shayc/aac-board-ai) - Free, open-source AAC web app for symbol-based communication, with keyboard navigation, OBF/OBZ imports, multilingual interfaces, offline core features after initial load, and optional browser-provided on-device AI.
 - [AAC Institute](https://aacinstitute.org/) - Evidence-based information on AAC for clinical practice, research and education.
 - [AAC Language Lab](https://aaclanguagelab.com) - PRC-Saltillo's language development resources for AAC users and support teams.
-- [AAC — Low-Cost Voice & Gesture Recognition](https://github.com/wilmerjoseperezorozco-dev/aac-voz-gestos-bajo-costo) - Research prototype that trains a personal voice and gesture classifier from as few as 10 samples per word, for people with motor speech disorders such as dysarthria and apraxia. Works offline with no special hardware. Open source (MIT).
+- [AAC: Low-Cost Voice & Gesture Recognition](https://github.com/wilmerjoseperezorozco-dev/aac-voz-gestos-bajo-costo) - Research prototype that trains a personal voice and gesture classifier from as few as 10 samples per word, for people with motor speech disorders such as dysarthria and apraxia. Works offline with no special hardware. Open source (MIT).
 - [Accent AAC Devices](https://prc-saltillo.com/device/accent) - PRC-Saltillo speech generating devices with touch, switch, head and eye tracking access, including Unity and LAMP Words for Life vocabularies.
 - [ARASAAC](https://arasaac.org/) - Aragonese portal of AAC with free pictograms, software and resources for making AAC materials. Pictograms use CC BY-NC-SA 4.0, with attribution and noncommercial reuse requirements.
 - [ASHA: augmentative and alternative communication](https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/) - American Speech-Language-Hearing Association practice portal on AAC assessment and intervention.
@@ -973,4 +971,4 @@ Article access varies: some venues mix open-access articles with subscription co
 
 Contributions are welcome: new resources, broken-link reports, better descriptions and ideas for organizing the list. Please read the [contribution guidelines](CONTRIBUTING.md) first, check the resource isn't already listed, and add it to the section where people would look for it.
 
-Maintained by Luke Steuber ([dr.eamer.dev](https://dr.eamer.dev)). Released under [CC0 1.0](LICENSE).
+Released under [CC0 1.0](LICENSE).
