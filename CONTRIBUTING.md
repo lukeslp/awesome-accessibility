@@ -100,9 +100,9 @@ If a resource doesn't fit an existing section, suggest a new one in your pull re
 Pull requests run two checks:
 
 - **Links** - [lychee](https://lychee.cli.rs/) checks web links in the README and this guide. Timed-out URLs receive one follow-up pass with lower concurrency; the original report is preserved. The job summary separates reachable, recovered, bot-blocked, excluded and failed links. HTTP 403/429 and configured exclusions need a separate check; a green job does not verify them. Pull requests report results; weekly and main-branch runs fail on other link errors or unresolved timeouts.
-- **Lint** - [awesome-lint](https://github.com/sindresorhus/awesome-lint) checks formatting against the Awesome list guidelines. Reproduce CI with `npm install --no-save --no-package-lock awesome-lint@2.3.0`, then `node --no-deprecation .github/scripts/lint-readme.mjs`.
+- **Lint** - [awesome-lint](https://github.com/sindresorhus/awesome-lint) checks formatting against the Awesome list guidelines. I omit badges. The CI script skips the badge requirement and repository metadata checks. Reproduce CI with `npm install --no-save --no-package-lock awesome-lint@2.3.0`, then `node --no-deprecation .github/scripts/lint-readme.mjs`.
 
-For a full check including repository metadata, run `npx awesome-lint README.md`. Availability checks do not certify a tool's accessibility or the accuracy of every claim. Dated review evidence and unresolved checks are in [the review log](docs/reviews/README.md).
+For a full check including repository metadata and the badge requirement, run `npx awesome-lint README.md`; it will flag the intentionally omitted badge. Availability checks do not certify a tool's accessibility or the accuracy of every claim. Dated review evidence and unresolved checks are in [the review log](docs/reviews/README.md).
 
 ### Pull Request Process
 
@@ -171,17 +171,3 @@ By contributing, you agree to:
 ### License
 
 By contributing, you agree that your contributions will be licensed under CC0 (public domain).
-
----
-
-Thanks for helping make accessibility resources more discoverable.
-
-**Luke Steuber**
-
-[dr.eamer.dev](https://dr.eamer.dev) | [dr.eamer.dev/datavis](https://dr.eamer.dev/datavis) | [dr.eamer.dev/code](https://dr.eamer.dev/code)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Luke%20Steuber-blue?logo=linkedin)](https://www.linkedin.com/in/lukesteuber/)
-[![Bluesky](https://img.shields.io/badge/Bluesky-@lukesteuber.com-1DA1F2?logo=bluesky)](https://bsky.app/profile/lukesteuber.com)
-[![CodePen](https://img.shields.io/badge/CodePen-lukeslp-black?logo=codepen)](https://codepen.io/lukeslp)
-[![HuggingFace](https://img.shields.io/badge/HuggingFace-lukeslp-yellow?logo=huggingface)](https://huggingface.co/lukeslp)
-[![Kaggle](https://img.shields.io/badge/Kaggle-lucassteuber-20BEFF?logo=kaggle)](https://www.kaggle.com/lucassteuber)

@@ -1,6 +1,6 @@
 {
   "date": "2026-10-19",
-  "method": "Normal Codex in-app browser navigation and accessibility-tree observation of actual page content. No CAPTCHA solved or bypassed.",
+  "method": "Normal browser navigation and accessibility-tree observation of actual page content. No CAPTCHA solved or bypassed.",
   "confirmed": [
     {
       "url": "https://www.csun.edu/cod/journal",

@@ -1,7 +1,7 @@
 {
   "date": "2026-10-18",
   "source_commit": "eeebf67390e4dfe8c0b0c46604b00a0169a6629a",
-  "method": "GET from Napoleon using existing Snippets url_validation_pattern.py; 12 workers, serialized per host, 10 second timeout, no retries; HTTP errors are not passes.",
+  "method": "HTTP GET audit; 12 workers, serialized per host, 10 second timeout, no retries; HTTP errors are not passes.",
   "counts": {
     "reachable": 681,
     "bot-or-rate-limit": 28,

@@ -1,17 +1,13 @@
-# Second sweep — October 19, 2026
+# Second sweep, October 19, 2026
 
 ## Scope and source
 
-Luke requested one more sweep after the catalog refresh. Source of record:
+Source of record:
 [lukeslp/awesome-accessibility](https://github.com/lukeslp/awesome-accessibility).
-Development checkout: Napoleon, `/Users/luke/workspace/awesome-accessibility`.
 Started from clean, synchronized main `f0180314d31df83fc28b8ad720fae349ad15be4b`.
 There were no open PRs or issues at the start.
 
-Read the merged catalog and contribution guide again, with independent editorial
-and AI-resource source reviews under the previously requested Craft Compose and
-Impress workflow. This pass concentrates on useful corrections and distinct
-omissions. The [original audit](../2026-10-18/README.md) remains the evidence for
+The [original audit](../2026-10-18/README.md) remains the evidence for
 the earlier full HTTP and GitHub repository inventories.
 
 ## Work checklist

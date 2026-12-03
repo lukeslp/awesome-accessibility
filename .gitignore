@@ -16,6 +16,7 @@ CHANGELOG.md
 MANUAL_FIXES_COMPLETED.md
 link_validation_report.txt
 link_validation_results.json
+lychee/
 link_validator.py
 link_fixer.py
 apply_all_fixes.py

@@ -1,11 +1,10 @@
-# Catalog review — October 18, 2026
+# Catalog review, October 18, 2026
 
 ## Scope and source
 
 Review the whole resource list, resolve open pull requests, survey current free
 and open-source tools, and inspect the rendered README. Source of record:
 [lukeslp/awesome-accessibility](https://github.com/lukeslp/awesome-accessibility).
-Development checkout: Napoleon, `/Users/luke/workspace/awesome-accessibility`.
 This is a repository/documentation update; no service or separate website was
 deployed.
 
@@ -16,11 +15,6 @@ separate from the fresh checks below. [PR #107](https://github.com/lukeslp/aweso
 was merged as `dec16c022e25746e15ed369c408370b8e08926c9`; merge
 `b502e3e` incorporates it into the reorganized list, retaining one Markproof entry
 and the contributor's original commit.
-
-Craft Compose 0.10.2 governs documentation execution, with Impress research
-criteria and independent catalog/research reviews. The named Craft roles are
-implemented through general subagents in Codex. No outside model consultation
-or inference was run.
 
 ## Work checklist and acceptance
 
@@ -122,10 +116,9 @@ KDE Inspector offered clearer current release documentation for this pass.
 **Measured baseline:** [links-baseline.json](links-baseline.json) records 711
 unique web URLs in the original draft's README and contribution guide: 681
 reachable, 28 HTTP 403/429 responses, one timeout and one placeholder URL.
-The GET audit reused Napoleon's existing
-`/Users/luke/workspace/snippets/accessibility/url_validation_pattern.py`, with
-12 workers serialized per host, a 10-second timeout and no retries. WCAG Watch
-also failed in the draft's GitHub-runner checks and a separate web fetch;
+The GET audit used 12 workers serialized per host, a 10-second timeout and
+no retries. WCAG Watch also failed in the draft's GitHub-runner checks and a
+separate web fetch;
 removed pending evidence of a working service. The placeholder was corrected.
 
 **Measured repository metadata:** [github-baseline.json](github-baseline.json)
@@ -187,7 +180,7 @@ see [navigation-before.png](navigation-before.png). The
 [revised index](navigation-after.png) fits with Start here in one narrow viewport.
 Activating [Explore AI tools](ai-navigation.png) and [Find AAC](aac-navigation.png)
 reached their intended subsections. Evidence is a 473 × 848 GitHub rendering
-in the Codex in-app browser. Desktop-width rendering was not separately tested.
+in a browser. Desktop-width rendering was not separately tested.
 No screen-reader walkthrough, switch test, physical device test or WCAG
 conformance verdict is claimed.
 
