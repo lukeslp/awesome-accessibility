@@ -358,6 +358,7 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 
 ### Screen reader testing
 
+- [a11ied](https://github.com/hypothesi/a11ied) - Command-line tool and Node library that drives VoiceOver and NVDA (through Guidepup) and TalkBack on Android, with Vitest matchers that check what was announced; it also runs axe-core scans and looks up WCAG and ARIA references. Early 0.x release. Open source (MIT).
 - [A11Y Project: getting started with VoiceOver](https://www.a11yproject.com/posts/getting-started-with-voiceover/) - Practical guide for developers testing websites with VoiceOver on macOS, with tips that apply to other screen readers.
 - [a11ysupport.io](https://a11ysupport.io/) - Community-maintained data on how screen readers and browsers support specific HTML and ARIA features.
 - [ARIA-AT](https://aria-at.w3.org/) - W3C community project that writes test plans for ARIA patterns and reports how well screen reader and browser combinations support them.
