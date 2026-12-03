@@ -2,14 +2,12 @@
 
 ## Scope and source
 
-I completed one more sweep after the catalog refresh. Source of record:
+Source of record:
 [lukeslp/awesome-accessibility](https://github.com/lukeslp/awesome-accessibility).
 Started from clean, synchronized main `f0180314d31df83fc28b8ad720fae349ad15be4b`.
 There were no open PRs or issues at the start.
 
-I read the merged catalog and contribution guide again, with independent
-editorial reviews and source checks for AI resources. This pass concentrates
-on useful corrections and distinct omissions. The [original audit](../2026-10-18/README.md) remains the evidence for
+The [original audit](../2026-10-18/README.md) remains the evidence for
 the earlier full HTTP and GitHub repository inventories.
 
 ## Work checklist

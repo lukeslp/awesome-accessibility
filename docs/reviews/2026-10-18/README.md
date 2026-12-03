@@ -16,9 +16,6 @@ was merged as `dec16c022e25746e15ed369c408370b8e08926c9`; merge
 `b502e3e` incorporates it into the reorganized list, retaining one Markproof entry
 and the contributor's original commit.
 
-I checked primary sources and used independent catalog and research reviews
-to assess descriptions and resource coverage.
-
 ## Work checklist and acceptance
 
 - [x] Inspect existing main, the draft, contribution rules, both PRs and checks.
