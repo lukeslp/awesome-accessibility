@@ -221,6 +221,7 @@ Planning, maturity models, procurement and accessibility statements for organiza
 ### Developer libraries
 
 - [accessibility-devkit](https://github.com/actually-useful-ai/accessibility-devkit) - Framework-agnostic TypeScript toolkit of eight packages mapped to WCAG success criteria, covering auditing, accessible components, accommodations such as dyslexia typography and text spacing, motor, cognitive, language, media and motion. Open source (MIT).
+- [ai-chat-sounds](https://github.com/Canni22/ai-chat-sounds) - Sound cues and a small Web Audio player for AI chat interfaces that stay off until users turn them on, pair with live region messages and respect reduced motion. Open source (MIT), sounds CC BY 4.0.
 - [aria-query](https://github.com/A11yance/aria-query) - Programmatic access to the WAI-ARIA roles model, used by eslint-plugin-jsx-a11y and Testing Library. Open source (Apache-2.0).
 - [Color.js](https://colorjs.io) - Color library from CSS Working Group members that computes WCAG 2 contrast and other color metrics; its APCA support is experimental and not a WCAG 2 requirement. Open source (MIT).
 - [dom-accessibility-api](https://github.com/eps1lon/dom-accessibility-api) - JavaScript implementation of the W3C accessible name and description computation, used by Testing Library to resolve accessible names. Open source (MIT).
