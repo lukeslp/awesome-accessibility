@@ -319,6 +319,7 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 
 ### Testing engines and CI
 
+- [A11yRatchet](https://github.com/profalexandrezamboni-ui/a11yratchet-cli) - Deterministic WCAG 2.2 AA and EN 301 549 Chapter 9 CI regression gate (Python CLI, GitHub Action, and remote MCP server) that ratchets axe-core baselines and exports OASIS SARIF v2.1.0 (covers automated subset ~30-40%, not legal certification). Open source (MIT); free CLI/Action and optional paid multi-repo plans.
 - [Accessibility Insights Scan](https://www.npmjs.com/package/accessibility-insights-scan) - Microsoft's command-line scanner for one URL, a list of URLs or a crawled site, with an HTML report. Open source (MIT).
 - [Alfa](https://alfa.siteimprove.com) - Siteimprove's accessibility engine built on W3C ACT rules, with integrations for Playwright, Puppeteer, Cypress and Jest. Open source (MIT).
 - [axe-core](https://github.com/dequelabs/axe-core) - Accessibility rules engine from Deque that tests against WCAG 2.0 to 2.2 and best practices, designed to avoid false positives; most automated checkers on this list build on it. Open source (MPL-2.0).
