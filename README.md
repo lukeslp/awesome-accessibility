@@ -446,6 +446,7 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 - [pycaption](https://pycaption.readthedocs.io/) - PBS's Python library for converting between caption formats such as SCC, SRT, WebVTT and DFXP. Open source (Apache-2.0).
 - [Subtitle Edit](https://www.nikse.dk/subtitleedit) - Subtitle editor with waveform timing, speech-to-text, spell check and conversion between hundreds of formats. Open source (GPL-3.0).
 - [SubtitleFixer](https://subtitlefixer.com/) - Free, open-source (MIT) browser tools that repair caption files so they stay usable: re-sync out-of-time captions, fix garbled characters, and convert between SRT, VTT, ASS, SBV and SUB, with files processed on the device and no account.
+- [VTT to SRT & TXT Converter](https://vimeodownloader.app/tools/vtt-to-srt/) - Free, client-side browser tool that converts WebVTT (.vtt) captions into standard SRT or deduplicated plain-text transcripts (stripping NOTE/STYLE blocks, inline tags and rolling duplicates). Files stay in the browser with no uploads, sign-up or ads.
 - [W3C: captions and subtitles](https://www.w3.org/WAI/media/av/captions/) - W3C guidance on creating captions and subtitles for audio and video.
 - [W3C: making audio and video media accessible](https://www.w3.org/WAI/media/av/) - W3C WAI guide to captions, transcripts, audio description and accessible media players.
 - [WhisperX](https://github.com/m-bain/whisperx) - Whisper-based transcription with word-level timestamps and speaker labels, useful for tightly timed captions. Open source (BSD-2-Clause).
