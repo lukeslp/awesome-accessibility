@@ -422,6 +422,7 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 ### Plain language and readability
 
 - [British Dyslexia Association style guide](https://www.bdadyslexia.org.uk/advice/employers/creating-a-dyslexia-friendly-workplace) - Guidance on making written content and workplaces dyslexia-friendly.
+- [Calm UX Checklist & Linter](https://github.com/gennay-tech/calm-ux-checklist) - 28-point cognitive-load UX checklist and zero-dependency Markdown plain-language linter for neurodivergent- and ADHD-friendly interfaces. Open source (MIT).
 - [CDC plain language materials](https://www.cdc.gov/health-literacy/php/develop-materials/plain-language.html) - CDC guidance on plain language for health communication, with practical writing tips.
 - [Federal plain language guidelines](https://digital.gov/guides/plain-language/) - Digital.gov's plain language guidelines for U.S. federal agencies, required under the Plain Writing Act of 2010, covering structure, wording and design.
 - [Hemingway Editor](https://hemingwayapp.com/) - Writing tool that highlights long sentences, passive voice and hard-to-read passages, with a grade-level score. Free web version.
