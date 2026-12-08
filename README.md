@@ -59,7 +59,7 @@ The technical standards most laws point to, and guides to reading them.
 - [WCAG 2.2](https://www.w3.org/TR/WCAG22/) - The current W3C Recommendation, also published as ISO/IEC 40500:2025. It adds [nine success criteria](https://www.w3.org/WAI/standards-guidelines/wcag/new-in-22/) to WCAG 2.1, including Focus Not Obscured, Target Size (Minimum) and Accessible Authentication, and removes 4.1.1 Parsing as obsolete.
 - [WCAG 2.2 map](https://intopia.digital/articles/intopia-launches-wcag-2-2-map/) - Intopia's visual map of all WCAG 2.2 success criteria, organized by principle, guideline and level.
 - [WCAG 3 introduction](https://www.w3.org/WAI/standards-guidelines/wcag/wcag3-intro/) - W3C introduction to the WCAG 3 Working Draft, most recently published in September 2026. It is years from completion; WCAG 2.2 remains the version to conform to.
-- [WCAG in Plain English](https://aaardvarkaccessibility.com/wcag-plain-english/) - Plain-English explanation of each WCAG success criterion, written for beginners.
+- [WCAG in Plain English](https://aaardvarkaccessibility.com/wcag-plain-english/) - Plain-language explanation of each WCAG 2.0, 2.1 and 2.2 success criterion, tagged by conformance level, affected disability group and responsible role (code, content or design). Free to read; published by AAArdvark, a testing-tool vendor.
 
 ## Laws and policy
 
@@ -157,7 +157,6 @@ Planning, maturity models, procurement and accessibility statements for organiza
 
 - [Accessible Colors](https://accessible-colors.com) - Finds the closest accessible color combination when a pair fails WCAG contrast.
 - [Accessible Palette](https://accessiblepalette.com/) - Tool for creating color systems with consistent lightness and predictable contrast between shades.
-- [Color Blindness Simulator](https://colorvisionsimulator.com/) - Free browser-based image review with original/simulated comparison and grayscale difference views for locating color-dependent interface cues. Images stay local; simulation does not diagnose vision or determine WCAG conformance.
 - [Color Vision Labs Simulator & Filter](https://colorvisionlabs.com/color-blind-filter) - Free browser-based color blindness simulator (protan, deutan, tritan, with adjustable severity including partial forms) for live camera or photos, plus a daltonization assist mode. Runs entirely client-side, no signup.
 - [Coloring for Colorblindness](https://davidmathlogic.com/colorblind/) - David Nichols' interactive tool for checking how a palette looks to people with color vision deficiencies.
 - [Colour Contrast Analyser](https://vispero.com/color-contrast-checker/) - Free desktop app from Vispero for checking color contrast against WCAG, with an eyedropper for any pixel on screen.
@@ -168,7 +167,6 @@ Planning, maturity models, procurement and accessibility statements for organiza
 - [Ohio State University color guidelines](https://ets.osu.edu/digital-accessibility/color-guidelines-digital-accessibility) - Guidelines for using color accessibly in digital materials.
 - [Sim Daltonism](https://michelf.ca/projects/sim-daltonism/) - Color blindness simulator for macOS and iOS that filters the screen or camera view in real time.
 - [Sunasty Color Contrast Checker](https://sunasty.com/contrast-checker/) - Free client-side WCAG 2.1 (AA, AAA, and 1.4.11 UI) and APCA Lc contrast checker accepting HEX, RGB, HSL, and OKLCH inputs, with floored two-decimal ratios, one-click foreground or background lightness auto-fix for AA/AAA, and CSV or spreadsheet formula export; its sRGB/OKLCH/WCAG math is open source in [color-math](https://github.com/sunasty-labs/color-math) (MIT).
-- [WCAG Color Contrast Checker](https://www.davidmello.com/tools/color-contrast-checker) - Interactive foreground and background color contrast checker against WCAG 2.1 AA and AAA standards, with colorblindness simulation for four deficiency types, accessible color variant suggestions, and a markdown bug report for logging accessibility defects.
 - [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/) - Checks foreground and background color contrast against WCAG AA and AAA.
 
 ## Web development
@@ -210,7 +208,6 @@ Planning, maturity models, procurement and accessibility statements for organiza
 - [Radix UI](https://www.radix-ui.com/) - Unstyled, accessible component primitives for React. Open source (MIT).
 - [React Aria](https://react-aria.adobe.com/) - Unstyled, accessible React components and hooks from Adobe, with keyboard, screen reader, touch and internationalization support. Open source (Apache-2.0).
 - [Reka UI](https://reka-ui.com) - Unstyled, accessible component primitives for Vue, a port of Radix Primitives formerly called Radix Vue. Open source (MIT).
-- [Riffle](https://github.com/reactivepixels/riffle) - Headless cycling card stack for vanilla JS, React and Vue that follows the WAI-ARIA carousel pattern, with keyboard navigation and reduced-motion support. Open source (MIT).
 - [Spectrum Web Components](https://opensource.adobe.com/spectrum-web-components/) - Adobe's Spectrum design system as framework-agnostic Web Components, with documented accessibility requirements for each component. Open source (Apache-2.0).
 - [U.S. Web Design System accessibility](https://designsystem.digital.gov/documentation/accessibility/) - USWDS accessibility guidance, with tested components and patterns for government websites.
 
@@ -283,7 +280,7 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 
 - [A11Y Project checklist](https://www.a11yproject.com/checklist/) - Checklist based on WCAG for developers and designers reviewing their work.
 - [Accessibility audit report template](https://webaccessibilityfix.org/guides/accessibility-audit-report-template) - Free CSV findings log, with a fictional filled example, for recording WCAG references, evidence, fixes and re-tests. No sign-in; published by a vendor that sells audits, and it does not replace the WCAG-EM Report Tool.
-- [DigitalA11Y: open-source accessibility tools](https://www.digitala11y.com/open-source-accessibility-tools/) - Roundup of open-source web accessibility evaluation tools.
+- [DigitalA11Y: open-source accessibility tools](https://www.digitala11y.com/open-source-accessibility-tools/) - Roundup of open-source accessibility testing tools, each with a short description and repository link, from DigitalA11Y, an accessibility services company.
 - [GOV.UK: testing for accessibility](https://www.gov.uk/service-manual/helping-people-to-use-your-service/testing-for-accessibility) - UK government service manual guidance on planning accessibility testing, with automated tools, manual checks and user research.
 - [W3C Web Accessibility Evaluation Tools List](https://www.w3.org/WAI/test-evaluate/tools/list/) - Filterable list of software and online services that help check whether web content is accessible.
 - [W3C: evaluating web accessibility](https://www.w3.org/WAI/test-evaluate/) - W3C overview of evaluation approaches, from quick easy checks to full conformance evaluation.
@@ -293,7 +290,7 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 
 ### Browser extensions and in-page checkers
 
-- [Accesserty DevCheck](https://accesserty.com/en/devcheck) - Browser extension that runs axe-core scans, focus path review, visual simulations, and PDF structure checks on the current page, including local, staging, and authenticated states.
+- [Accesserty DevCheck](https://accesserty.com/en/devcheck) - Browser extension for Chrome, Edge and Firefox that runs axe-core scans locally and adds a focus-path view, a 400% reflow check, vision and motor simulations, and structure checks for local PDFs. Free with no paid plan and closed source; an optional check sends sampled page content to Google Gemini.
 - [Accessibility bookmarklets](https://pauljadam.com/bookmarklets/) - Paul J. Adam's bookmarklets that reveal headings, landmarks, ARIA, alt text and focus order on any page, including in mobile browsers.
 - [Accessibility Insights](https://accessibilityinsights.io/) - Microsoft's free tools for web and Windows apps, with automated checks, a tab-stop visualizer and guided manual assessments for WCAG. Open source (MIT).
 - [ANDI](https://www.ssa.gov/accessibility/andi/help/install.html) - Free U.S. Social Security Administration bookmarklet for inspecting programmatic accessible names, descriptions and accessibility issues; used in Trusted Tester, with a [Section508.gov testing guide](https://www.section508.gov/test/web-software/). Its output can differ from screen readers, and it cannot inspect Shadow DOM.
@@ -323,7 +320,7 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 - [Lighthouse](https://developer.chrome.com/docs/lighthouse/) - Google's open-source auditing tool for accessibility, performance, SEO and best practices, built into Chrome DevTools.
 - [Markproof CLI](https://github.com/stochastic-technologies/markproof-cli) - Command-line checks for accessibility problems that can be proven from a page's HTML, quoting the exact markup responsible, with a baseline so only new findings fail a build. PHP, no dependencies. Open source (GPL-2.0-or-later).
 - [Octopus Scanner](https://lachie1999.itch.io/octopus-scanner) - Desktop accessibility auditing app using Puppeteer and axe-core. Supports full-site crawls, sitemap ingestion, interactive journey recording for authenticated flows, and deep scan engine for dynamic content. Generates interactive reports with visual defect highlighting. Free, cross-platform.
-- [Pa11y](https://pa11y.org/) - Command-line tools for automated accessibility testing of web pages; [Pa11y CI](https://github.com/pa11y/pa11y-ci) tests a list of https://github.com/pa11y/pa11y-cis or a sitemap and fails the build on errors. Open source (LGPL-3.0).
+- [Pa11y](https://pa11y.org/) - Command-line tools for automated accessibility testing of web pages; [Pa11y CI](https://github.com/pa11y/pa11y-ci) tests a list of URLs or a sitemap and fails the build on errors. Open source (LGPL-3.0).
 - [Playwright ARIA snapshots](https://playwright.dev/docs/aria-snapshots) - Compares a page's accessibility tree with a stored snapshot to catch regressions in roles, names and structure. Open source (Apache-2.0).
 - [QualWeb](https://github.com/qualweb/qualweb) - University of Lisbon evaluation engine that runs W3C ACT rules, WCAG techniques and best-practice checks from a command line or Node API. Open source (ISC).
 - [Sa11y (Salesforce)](https://github.com/salesforce/sa11y) - Salesforce's axe-core wrappers with a toBeAccessible() matcher for Jest and Vitest and an API for WebdriverIO; a different project from the Sa11y content checker. Open source (BSD-3-Clause).
@@ -331,7 +328,6 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 - [Testing Library ByRole queries](https://testing-library.com/docs/queries/byrole) - Queries controls by role and, when requested, accessible name, helping component tests catch semantic and labeling regressions. Open source (MIT).
 - [Unlighthouse](https://github.com/harlan-zw/unlighthouse) - Crawls a whole site and runs Lighthouse on every page, with a UI for comparing accessibility and other scores across routes; also runs in CI. Open source (MIT).
 - [ux-ui-audit](https://github.com/uxbyissa/ux-ui-audit) - Browser probes that measure WCAG contrast, tap targets and focus-ring contrast, plus an Arabic/RTL engine for plural agreement, bidi hazards and letter-spacing on cursive script. Open source (MIT).
-- [wcag-contrast-ci](https://github.com/johnsmithCA-sta/wcag-contrast-ci) - Zero-dependency Python CLI that batch-checks color pairs against WCAG AA/AAA (normal, large, and UI-component tiers) and audits CSS token hygiene - variable definition/usage counts, hardcoded color values, and dead token detection. Exits non-zero on failure so it can gate a CI pipeline directly.
 
 ### Linters and static analysis
 
@@ -360,16 +356,12 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 
 ### Online checkers and scanners
 
-- [Access Check](https://khangyen.github.io/access-check/) - Browser-based WCAG 2.1 scanner that checks a URL or pasted HTML and maps each violation to its success criterion. Runs client-side with no install or account, and documents the limits of automated checks.
-- [Accessibility Checker](https://www.accessibilitychecker.org/) - Free single-page WCAG and ADA scanner.
 - [Accessibility Checker by Experte](https://www.experte.com/accessibility) - Free bulk website accessibility checker that scans up to 500 pages at once against WCAG 2.1.
 - [Annex Markup Scan](https://yakupefecaliskann.github.io/annex-site/tools/scan/) - Browser-based WCAG 2.2 checker for a page's HTML whose 14 rules run client-side; scanning by address sends only the address to a fetch proxy. It reports contrast, keyboard operation and focus visibility as out of scope rather than passed.
 - [barrieretest.at](https://barrieretest.at) - Automated accessibility testing tool built on pa11y, tailored to Austrian BaFG regulations. Provides a quick score for any URL. Free, no sign-up required. API access available on request.
 - [Claren accessibility check](https://claren.fr/outils/tester-accessibilite-site/) - Free check of ten common accessibility issues on a website's home page, in French. No account required; covers code-detectable points only, not a full RGAA or WCAG audit.
-- [Nutilz Accessibility Checker](https://nutilz.com/accessibility-checker) - Free WCAG scanner that audits any URL for critical, serious, moderate, and minor violations, gives the page a numeric score, and lists passed checks alongside per-issue fix guidance. No signup required.
 - [Siteimprove](https://www.siteimprove.com/platform/accessibility/) - Commercial platform for monitoring website accessibility, quality and SEO.
 - [The ID Toolbox](https://nextgenailearning.com) - Free browser-based accessibility checks for e-learning courses rather than web pages: alt text across a published SCORM package or PowerPoint deck, color contrast against WCAG AA and AAA, color blindness simulation, and caption reading speed. Runs client-side with no account and no upload.
-- [WCAGsafe](https://wcagsafe.com) - WCAG 2.1 AA website and PDF accessibility scanner with plain-language results, risk indicators, remediation guidance, and monitoring.
 
 ## Content and media
 
@@ -490,8 +482,6 @@ AI features in specific products are listed with them: Be My Eyes, Seeing AI, Lo
 
 ### AI tools for builders
 
-- [a11y-loop](https://github.com/ChanMeng666/a11y-loop) - Node CLI and Agent Skill pairing accessibility planning guidance with local axe-core audits in Chromium across five rendering modes and supplied interaction states. Produces report diffs and a manual-review checklist; it does not replace manual or screen reader testing. Open source (MIT).
-- [A11y MCP](https://github.com/ronantakizawa/a11ymcp) - MCP server that gives AI clients axe-core and Puppeteer tools for testing URLs or HTML against WCAG, checking contrast and validating ARIA. Open source (MIT).
 - [A11Y.md](https://github.com/fecarrico/A11Y.md) - Persistent accessibility context standard for AI coding agents (Claude Code, Cursor, Copilot, Gemini). Portable markdown with an AI behavior contract, WCAG 2.2 AA compliance profiles, 24 lazy-loaded component guides, and versioned evidence artifacts. English and Portuguese. Open source (MIT).
 - [a11y-toolkit](https://github.com/kinti/a11y-toolkit) - MCP server and CLI (37 tools) that gives coding agents WCAG 2.2 audits of URLs, HTML strings or rendered pages, plus contrast fixes, regression tracking and a write-time gate that refuses saves introducing new failures; it states what automation cannot measure and never claims conformance. Open source (MIT).
 - [Alt text generator](https://bestlatestapps.com/ai/alt-text-generator/) - Browser tool that drafts alt text and captions for up to 20 images with the Florence-2 vision model running on your device, then copies them or exports a CSV. Images are not uploaded; the model downloads once, and the page sends an anonymous usage event on about 1 in 10 runs. Descriptions can be wrong, so review each one in its page context. Free with no account, and the site shows ads. Not open source.
@@ -674,7 +664,7 @@ Several of these use AI to describe scenes and read text; descriptions can be wr
 
 ### Voice control and dictation
 
-- [AI Dictation](https://github.com/writingmate/aidictation) - Voice typing for Apple, Windows and Android devices, with on-device recognition on supported systems. Optional cloud transcription and cleanup send audio or text to external services. Client source is MIT; distributed service plans have a limited trial and paid subscription.
+- [AI Dictation](https://github.com/writingmate/aidictation) - Dictation app for macOS, Windows, iPhone, iPad and Android, with a voice keyboard on iPhone and iPad and on-device recognition on supported systems; optional cloud transcription and cleanup send audio or text to external services. Client source is MIT, but the distributed app is a paid service: a one-time 5,000-word allowance and unlimited small voice models are free, then US$8.49 a month.
 - [DailyVox](https://getdailyvox.com) - Free voice journal for iPhone and Android with on-device speech recognition, letting people make entries by speaking instead of typing. Open source (MIT).
 - [Handy](https://github.com/cjpais/Handy) - Free dictation app for macOS, Windows and Linux with on-device transcription and shortcut-based text entry; requires a model download and Linux input tools. Optional cloud post-processing sends transcripts to the chosen service, whose charges may apply. Open source (MIT).
 - [nerd-dictation](https://github.com/ideasman42/nerd-dictation) - Lightweight offline dictation for Linux that types speech into any application using the VOSK recognizer. Open source (GPL-3.0).
@@ -682,12 +672,11 @@ Several of these use AI to describe scenes and read text; descriptions can be wr
 - [Plainsay](https://github.com/conrader/plainsay) - Free dictation app for Mac with hold-to-talk or tap-to-toggle recording for people who find sustained key presses or typing difficult, with a clipboard fallback when the target window cannot be confirmed. Local Whisper or Parakeet needs a model download and no account, runs on Apple silicon with macOS 14 or later, and caps each recording at 10 minutes; optional paid Cloud sends audio for hosted transcription. Open source (MIT).
 - [Purr](https://github.com/iamarunbrahma/purr) - Free dictation app for Mac that types speech into the focused app, with hold-to-talk or a tap to start and stop, so no key has to stay held down. Spoken commands add punctuation and new lines, and Voice Edit rewrites selected text from a spoken instruction with an on-device language model (Apple Intelligence on macOS 26, or a 3.35 GB Gemma download). Speech recognition (Parakeet or Whisper) runs on the computer after a one-time model download, with no account. Requires an Apple silicon Mac with macOS 14 or later. Open source (MIT).
 - [Talon Voice](https://talonvoice.com/) - Hands-free computer control with voice, noise and eye tracking, popular with programmers who have RSI.
-- [TuxTalk](https://github.com/ronb1964/TuxTalk) - Free offline dictation for Linux that types speech into the focused app on Wayland and X11, with hold-to-talk and a hands-free mode, useful when typing is slow or painful. Speech recognition (Parakeet or Whisper) runs on the computer after a one-time model download. Open source (MIT).
+- [TuxTalk](https://github.com/ronb1964/TuxTalk) - Free offline dictation for Linux on Wayland and X11, with hold-to-talk and a hands-free mode that stops on silence; experimental features add voice control of windows, apps and the mouse. Speech recognition (Parakeet or Whisper) runs on the computer after a one-time model download. Open source (MIT).
 - [Vocalinux](https://github.com/VocaHQ/vocalinux) - Free offline voice dictation for Linux desktops. Local speech recognition (whisper.cpp, Whisper, or VOSK) types into any app on X11 and Wayland; useful for RSI, limited typing, and privacy-sensitive workflows.
 - [Voice Access (Android)](https://support.google.com/accessibility/android/answer/6151843) - Built-in Android app for controlling a device by voice.
 - [Voice Access (Windows)](https://support.microsoft.com/en-us/topic/get-started-with-voice-access-bd2aa2dc-46c2-486c-93ae-3d75f7d053a4) - Built-in Windows 11 feature for controlling the computer and dictating text by voice, offline; it replaces Windows Speech Recognition.
 - [Voice Control (Apple)](https://support.apple.com/guide/iphone/use-voice-control-iph2c21a3c88/ios) - Built-in voice control for macOS, iOS and iPadOS.
-- [Voicefield](https://github.com/tatargabor/voicefield) - React library that pairs a phone with desktop web fields by QR code and relays recognized text to the desktop. Uses browser or optional cloud speech recognition, so audio may leave the device. Open source (MIT).
 - [Voltip](https://github.com/sunerpy/voltip) - Push-to-talk dictation for Windows, macOS, Linux and Android that types speech at the cursor in any app; one hotkey, a single key or a mouse button starts it, and a paired phone can act as the computer's microphone. On-device models keep audio on the computer, while the default built-in service and optional cloud providers receive the audio, and third-party providers may charge. Open source (AGPL-3.0).
 - [VoxScribe](https://github.com/ahmedhmam1994/voxscribe-ai-voice-dictation) - Free dictation for Windows and Android that types speech at the cursor in any app. On Windows, hold a key to talk, or press once to start and once to stop so no key has to stay held down; spoken commands add punctuation and remove the last dictation. Speech recognition (Whisper on Windows, Granite or Nemotron on Android) runs on the device after a one-time model download, with no account, and audio is never uploaded. Anonymous usage pings can be turned off in Settings. The Android app is installed from an APK on the releases page (it is not on Google Play). An optional one-time Pro upgrade ($39) adds extra features. Open source (MIT).
 - [VoxtMini](https://github.com/hehehai/VoxtMini) - Free beta dictation app for Mac that types speech at the cursor in any app, and can translate or rewrite selected text by voice; useful when typing is slow or painful. Speech and language models run on the Mac by default and need a model download (about 6 GB for the recommended ones); a cloud service is used only if chosen for a feature. Needs macOS 15 on Apple silicon. Open source (Apache-2.0).
@@ -698,7 +687,7 @@ Several of these use AI to describe scenes and read text; descriptions can be wr
 
 Augmentative and alternative communication (AAC) apps, devices and resources, voice banking, and tools for people with speech disabilities.
 
-- [AAC Board AI](https://github.com/shayc/aac-board-ai) - Free, open-source AAC web app for symbol-based communication, with keyboard navigation, OBF/OBZ imports, multilingual interfaces, offline core features after initial load, and optional browser-provided on-device AI.
+- [AAC Board AI](https://github.com/shayc/aac-board-ai) - Free AAC web app for symbol-based communication that runs with no account or server, with keyboard navigation, one- or two-switch scanning, 35 interface languages and Open Board Format import and export. Boards cannot be edited in the app, and the optional on-device sentence suggestions need experimental flags in desktop Chrome or Edge. Open source (MIT).
 - [AAC Institute](https://aacinstitute.org/) - Evidence-based information on AAC for clinical practice, research and education.
 - [AAC Language Lab](https://aaclanguagelab.com) - PRC-Saltillo's language development resources for AAC users and support teams; the company also has a [resource library for families and caregivers](https://www.prc-saltillo.com/caregivers).
 - [AAC: Low-Cost Voice & Gesture Recognition](https://github.com/wilmerjoseperezorozco-dev/aac-voz-gestos-bajo-costo) - Research prototype that trains a personal voice and gesture classifier from as few as 10 samples per word, for people with motor speech disorders such as dysarthria and apraxia. Works offline with no special hardware. Open source (MIT).
@@ -910,7 +899,7 @@ Organizations run by, or representing, disabled people.
 - [DigitalA11Y: accessibility conferences and events](https://www.digitala11y.com/accessibility-conferences-events/) - Curated list of accessibility conferences, events and meetups.
 - [Disability:IN Global Conference & Expo](https://disabilityin.org/conference) - Global corporate disability inclusion conference.
 - [Global Accessibility Awareness Day](https://accessibility.day/) - Annual day, on the third Thursday of May, for talking, thinking and learning about digital access and inclusion.
-- [IAAP accessibility conferences](https://www.accessibilityassociation.org/event-category/a1AIV00000IFhyn2AD/accessibility-conferences) - IAAP's list of accessibility conferences.
+- [IAAP accessibility conferences](https://www.accessibilityassociation.org/event-category/a1AIV00000IFhyn2AD/accessibility-conferences) - Dated calendar of accessibility and assistive technology conferences kept by the International Association of Accessibility Professionals, split into upcoming and past events with a short description of each.
 - [Inclusive Design 24](https://inclusivedesign24.org/) - Free 24-hour online event on inclusive design, with past talks available to watch.
 - [M-Enabling Summit](https://www.m-enabling.com/) - Conference on accessible and assistive technology for older adults and users of all abilities.
 - [Sight Tech Global](https://sighttechglobal.com/) - Free virtual conference on AI and assistive technology for blind and low-vision people.
