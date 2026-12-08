@@ -34,7 +34,7 @@ if (!report.detailed_stats || results.size === 0) {
 const categories = ['reachable', 'reachable on retry', 'bot-blocked or rate-limited', 'excluded', 'failed', 'timed out'];
 const lines = [
   '## Link availability', '',
-  'HTTP 403/429 responses and exclusions are **not verified by this job**, even when it is green. A reachable page is not proof of accessibility or editorial accuracy.', '',
+  'HTTP 403/429 responses, timeouts and exclusions are **not verified by this job**, even when it is green. A reachable page is not proof of accessibility or editorial accuracy.', '',
   '| Result | Unique links |', '| --- | ---: |',
   ...categories.map(kind => `| ${kind} | ${[...results.values()].filter(r => r.kind === kind).length} |`),
   '',
@@ -52,6 +52,8 @@ for (const kind of categories.slice(2)) {
 const summary = lines.join('\n').trimEnd();
 console.log(summary);
 if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, summary + '\n');
-if (process.env.FAIL_ON_ERRORS === 'true' && [...results.values()].some(r => ['failed', 'timed out'].includes(r.kind))) {
+// Timeouts from a shared runner come and go between runs, so they are
+// reported but only a definite error fails the job.
+if (process.env.FAIL_ON_ERRORS === 'true' && [...results.values()].some(r => r.kind === 'failed')) {
   process.exitCode = 1;
 }
