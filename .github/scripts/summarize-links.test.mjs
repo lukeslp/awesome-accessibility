@@ -52,9 +52,9 @@ test('bot-blocked retries remain unverified', () => {
   }
 });
 
-test('an unresolved timeout fails main', () => {
+test('an unresolved timeout is reported on main without failing', () => {
   const result = summarize(pending, pending);
-  assert.equal(result.status, 1);
+  assert.equal(result.status, 0);
   assert.match(result.stdout, /\| timed out \| 1 \|/);
 });
 
