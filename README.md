@@ -1,12 +1,16 @@
 # Awesome Accessibility
 
-> A curated list of resources, tools, guidelines and communities for building accessible, inclusive digital experiences.
+> Guides, tools and communities for making technology work for disabled people.
 
-Find guidance, code and assistive technology by task or access need. New additions are free resources or open-source projects; entries identify free-tier limits, eligibility and paid services where relevant. Existing commercial references remain for context.
+> "For most people, technology makes things easier. For people with disabilities, however, technology makes things possible."
+>
+> Mary Pat Radabaugh, IBM National Support Center for Persons with Disabilities, 1988
+
+Browse by task or by access need. I add free resources and open-source projects, and each entry says what is free, who is eligible and what costs money. Some older entries cover paid products for context.
 
 **Quick paths:** [Try free courses](#courses-and-training) · [Build a component](#component-libraries-and-design-systems) · [Add checks to CI](#testing-engines-and-ci) · [Explore AI tools](#ai-tools-for-builders) · [Find AAC](#speech-and-aac).
 
-Use the section index below or GitHub's outline to jump to a topic. Suggestions and corrections are welcome; see [Contributing](#contributing).
+The contents below list the main sections; GitHub's outline button lists every subsection. Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 ## Contents
 
@@ -310,7 +314,7 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 - [axe DevTools browser extension](https://www.deque.com/axe/devtools/extension/) - Deque's browser extension for Chrome, Firefox and Edge that scans pages with axe-core; the free tier covers automated checks.
 - [Chrome DevTools accessibility reference](https://developer.chrome.com/docs/devtools/accessibility/reference) - Guide to Chrome's built-in accessibility tools: the full accessibility tree, computed ARIA properties, contrast checks and vision deficiency emulation.
 - [Editoria11y](https://editoria11y.princeton.edu/) - Princeton-built content accessibility checker that runs automatically on page load, flagging issues like missing alt text and heading structure problems.
-- [Firefox Accessibility Inspector](https://firefox-source-docs.mozilla.org/devtools-user/accessibility_inspector/) - Built into Firefox DevTools: shows the accessibility tree, checks contrast and keyboard focus, simulates color vision deficiencies and overlays tab order.
+- [Firefox Accessibility Inspector](https://source.firefox.dev/docs/devtools-user/accessibility_inspector/) - Built into Firefox DevTools: shows the accessibility tree, checks contrast and keyboard focus, simulates color vision deficiencies and overlays tab order.
 - [knobs](https://knobs.dev/) - Chrome extension and npm package that shows the current page with reduced motion, more contrast, larger text, dark mode or a color vision deficiency filter, to check a layout with those settings by hand. Free and open source (MIT).
 - [Landmarks](https://matatk.agrip.org.uk/landmarks/) - Browser extension for Firefox, Chrome and Edge that lists and navigates a page's landmarks and headings from the keyboard. Open source (MIT).
 - [Polypane](https://polypane.app/) - Developer browser with built-in WCAG tests, contrast checks, color blindness simulation and an accessibility tree view. Paid, with a free trial.
@@ -560,9 +564,9 @@ Grouped by access need. Each tool appears once, in its main group; many serve mo
 
 - [Emacspeak](https://github.com/tvraman/emacspeak) - Audio desktop built on GNU Emacs by T. V. Raman, who is blind, giving spoken access to editing, email, web browsing and the shell. Open source (GPL-2.0).
 - [Fenrir](https://git.stormux.org/storm/fenrir) - Modular screen reader for the Linux console and terminal emulators, with review mode, spell checking and table navigation. Open source (LGPL-3.0).
-- [JAWS](https://vispero.com/jaws-screen-reader-software/) - Vispero's commercial screen reader for Windows (formerly from Freedom Scientific), with braille support and scripting.
-- [Narrator](https://support.microsoft.com/en-us/windows/chapter-1-introducing-narrator-7fe8fd72-541f-4536-7658-bfc37ddaf9c6) - Windows' built-in screen reader, with natural voices and braille support in Windows 11.
-- [NVDA](https://www.nvaccess.org/) - Free, open-source screen reader for Windows from NV Access, with speech, braille and magnification features.
+- [JAWS](https://vispero.com/jaws-screen-reader-software/) - Vispero's commercial screen reader for Windows (sold under its Freedom Scientific brand), with braille support and scripting.
+- [Narrator](https://support.microsoft.com/en-us/accessibility/windows/narrator/chapter-1-introducing-narrator) - Windows' built-in screen reader, with natural voices and braille support in Windows 11.
+- [NVDA](https://www.nvaccess.org/) - Free, open-source screen reader for Windows from NV Access, with speech and braille output.
 - [Orca](https://gitlab.gnome.org/GNOME/orca) - Free, open-source screen reader for the GNOME desktop on Linux, with speech and braille output.
 - [TalkBack](https://support.google.com/accessibility/android/answer/6283677) - Android's built-in screen reader, with braille display support and Gemini descriptions of unlabeled images and screens.
 - [VoiceOver](https://www.apple.com/accessibility/features/?vision) - Apple's built-in screen reader for macOS, iOS, iPadOS, watchOS and tvOS; Braille Access in iOS 26 and macOS 26 turns a connected braille display into a note taker.
@@ -582,7 +586,7 @@ Grouped by access need. Each tool appears once, in its main group; many serve mo
 - [BrailleNote Evolve](https://www.humanware.com/support/braillenote-evolve/) - HumanWare's braille note taker running Windows 11 with the KeySoft braille interface and optional JAWS; it succeeds the Android-based BrailleNote Touch Plus.
 - [Brailliant BI X](https://store.humanware.com/hus/brailliant-bi-40x-braille-display.html) - HumanWare refreshable braille displays that connect to computers and phones over USB and Bluetooth.
 - [BRLTTY](https://brltty.app/) - Background service that gives braille display users access to the Linux console and, through BrlAPI, to desktop screen readers; supports most refreshable braille displays. Open source (GPL-2.0-or-later); the BrlAPI interface has separate LGPL licensing.
-- [Liblouis](https://liblouis.io/) - Braille translation library with tables for many languages and codes, used by NVDA, Orca, BRLTTY and others. Open source (LGPL-2.1).
+- [Liblouis](https://github.com/liblouis/liblouis) - Braille translation library with tables for many languages and codes, used by NVDA, Orca, BRLTTY and others. Open source (LGPL-2.1).
 - [Sao Mai Braille](https://saomaicenter.org/en/smsoft/smb) - Free Windows editor and braille translator from Vietnam's Sao Mai Center for the Blind, supporting literary text, mathematics, chemistry, tactile graphics and music, with translation tables for many languages.
 
 ### Low vision and magnification
@@ -596,12 +600,12 @@ Grouped by access need. Each tool appears once, in its main group; many serve mo
 - [Large Print Maker](https://largeprintmaker.com/) - Free browser tool that turns any pasted text, or a ready-made template, into printable large-print PDFs at 18, 24, or 28 point, following APH large-print guidelines. Includes calendars, word searches, score sheets, and hymn sheets; runs entirely in the browser, no signup.
 - [Macular Society Low Vision Aids](https://www.macularsociety.org/support/daily-life/low-vision-aids/) - UK charity's guide to low vision aids, including magnifiers, tablets and phones.
 - [Magnifier (Apple)](https://support.apple.com/guide/iphone/magnify-or-describe-things-around-you-iphe867dc99c/26/ios/26) - Built-in app that magnifies and describes things around you using the camera, on iPhone and iPad and, since macOS 26, on Mac.
-- [Microsoft accessibility tools for vision](https://support.microsoft.com/en-us/topic/accessibility-tools-for-vision-b3c57606-e0af-46d2-97b4-fa6b5fba4fa1) - Overview of vision-related accessibility features in Windows and Microsoft 365.
+- [Microsoft accessibility tools for vision](https://support.microsoft.com/en-us/accessibility/accessibility-tools-for-vision) - Overview of vision-related accessibility features in Windows and Microsoft 365.
 - [SuperNova](https://yourdolphin.com/SuperNova) - Dolphin's screen magnifier and screen reader for Windows.
-- [Windows contrast themes](https://support.microsoft.com/en-us/windows/turn-high-contrast-mode-on-or-off-in-windows-909e9d89-a0f9-a3a9-b993-7a6dcee85025) - Built-in high contrast color themes for Windows.
-- [Windows Magnifier](https://support.microsoft.com/en-us/windows/use-magnifier-to-make-things-on-the-screen-easier-to-see-414948ba-8b1c-d3bd-8615-0e5e32204198) - Built-in screen magnifier for Windows.
+- [Windows contrast themes](https://support.microsoft.com/en-us/accessibility/windows/turn-high-contrast-mode-on-or-off-in-windows) - Built-in high contrast color themes for Windows.
+- [Windows Magnifier](https://support.microsoft.com/en-us/accessibility/windows/magnifier/use-magnifier-to-make-things-on-the-screen-easier-to-see) - Built-in screen magnifier for Windows.
 - [Zoom (macOS)](https://support.apple.com/guide/mac-help/change-zoom-advanced-options-accessibility-mh35715/mac) - Built-in screen magnification for macOS.
-- [ZoomText](https://vispero.com/zoomtext-screen-magnifier-software/) - Vispero's screen magnifier and reader for Windows (formerly from Freedom Scientific).
+- [ZoomText](https://vispero.com/zoomtext-screen-magnifier-software/) - Vispero's screen magnifier and reader for Windows (sold under its Freedom Scientific brand).
 
 ### Color vision
 
@@ -689,7 +693,7 @@ Several of these use AI to describe scenes and read text; descriptions can be wr
 - [Glassouse](https://glassouse.com/) - Hands-free mouse alternative worn like glasses, controlled by head movements and bites, designed for people with limited hand mobility.
 - [Leviate](https://github.com/vladpereverzyev/leviate) - Controls the mouse and 3D programs with mid-air hand gestures through a webcam or a phone, without touching the mouse. Open source.
 - [Microsoft Adaptive Accessories](https://www.microsoft.com/en-us/store/b/accessible-adaptive-devices-accessories) - Microsoft's customizable adaptive mouse, hub and buttons for people with limited mobility.
-- [Mouse Keys (Windows)](https://support.microsoft.com/en-us/windows/make-your-mouse-keyboard-and-other-input-devices-easier-to-use-10733da7-fa82-88be-0672-f123d4b3dcfe) - Windows feature for moving the pointer with the numeric keypad.
+- [Mouse Keys (Windows)](https://support.microsoft.com/en-us/accessibility/windows/make-your-mouse-keyboard-and-other-input-devices-easier-to-use) - Windows feature for moving the pointer with the numeric keypad.
 - [OptiKey](https://github.com/OptiKey/OptiKey) - Free, open-source on-screen keyboard and mouse for Windows, controlled by eye tracking.
 - [Perkins: introduction to adaptive switches](https://www.perkins.org/resource/introduction-7-common-adaptive-switches/) - Guide to seven common types of adaptive switch and how they are used.
 - [Project Gameface](https://github.com/google/project-gameface) - Google research prototype for pointer control through head movements and facial gestures on Windows and Android. Repository archived in 2024; useful as a code reference. Open source (Apache-2.0).
