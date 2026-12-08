@@ -1,4 +1,4 @@
-# Awesome Accessibility
+# Awesome Accessibility [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > Guides, tools and communities for making technology work for disabled people.
 
