@@ -438,6 +438,7 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 ### Captions, subtitles and audio description
 
 - [Able Player](https://ableplayer.github.io/ableplayer/) - Accessible HTML5 media player with captions, interactive transcripts, audio description, a sign language window and full keyboard controls. Open source (MIT).
+- [Add SRT captions to an HTML video](https://kit.chcbz.net/caption-preflight/webvtt-for-html-video.html) - Free walkthrough for converting an SRT file to WebVTT and attaching it as a captions track on a self-hosted HTML video, with a sample served as `text/vtt` for troubleshooting a player that loads an error page. It covers delivery, not caption accuracy; the site also sells an optional manual service.
 - [Aegisub](https://aegisub.org/) - Cross-platform subtitle editor with audio waveform timing and styling. Open source (BSD-3-Clause).
 - [Audio Description Project](https://adp.acb.org/) - American Council of the Blind's hub on audio description, with guidelines and listings of described media.
 - [BBC subtitle guidelines](https://www.bbc.co.uk/accessibility/forproducts/guides/subtitles/) - BBC's detailed subtitle style and timing guidelines.
