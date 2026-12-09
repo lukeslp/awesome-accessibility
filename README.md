@@ -417,6 +417,7 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 - [Claren accessibility check](https://claren.fr/outils/tester-accessibilite-site/) - Free check of ten common accessibility issues on a website's home page, in French. No account required; covers code-detectable points only, not a full RGAA or WCAG audit.
 - [Siteimprove](https://www.siteimprove.com/platform/accessibility/) - Commercial platform for monitoring website accessibility, quality and SEO.
 - [The ID Toolbox](https://nextgenailearning.com) - Free browser-based accessibility checks for e-learning courses rather than web pages: alt text across a published SCORM package or PowerPoint deck, color contrast against WCAG AA and AAA, color blindness simulation, and caption reading speed. Runs client-side with no account and no upload.
+- [UseAITools EAA and WCAG 2.2 checker](https://useaitools.me/tools/eaa-wcag-accessibility-checker/) - Browser-based WCAG 2.2 AA, EU European Accessibility Act (EN 301 549), and 2027 US AI chatbot disclosure checker for pasted HTML snippets. Outputs copy-pasteable Shopify Dawn and WordPress code patches and an accessibility statement template instead of overlay scripts; free single-page scans with no account, with optional paid batch Pro ($19) and code remediation ($49-$199).
 
 ## Content and media
 
