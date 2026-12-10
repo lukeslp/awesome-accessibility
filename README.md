@@ -274,6 +274,7 @@ Planning, maturity models, procurement and accessibility statements for organiza
 - [dom-accessibility-api](https://github.com/eps1lon/dom-accessibility-api) - JavaScript implementation of the W3C accessible name and description computation, used by Testing Library to resolve accessible names. Open source (MIT).
 - [focus-trap](https://github.com/focus-trap/focus-trap) - A library for trapping focus within a DOM node. Open source (MIT).
 - [@fontsource/opendyslexic](https://www.npmjs.com/package/@fontsource/opendyslexic) - Self-hosted OpenDyslexic font package for npm-based projects. Open source (OFL-1.1).
+- [DynoNode Guard](https://github.com/toxicdreamsnederland/dynonode-guard) - Zero-telemetry CLI & static-DOM WCAG 2.2 AA, EAA & ADA HTML accessibility auditor.
 
 ### User-facing widgets and overlays
 
