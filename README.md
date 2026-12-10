@@ -383,6 +383,7 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 - [Testing Library ByRole queries](https://testing-library.com/docs/queries/byrole) - Queries controls by role and, when requested, accessible name, helping component tests catch semantic and labeling regressions. Open source (MIT).
 - [Unlighthouse](https://github.com/harlan-zw/unlighthouse) - Crawls a whole site and runs Lighthouse on every page, with a UI for comparing accessibility and other scores across routes; also runs in CI. Open source (MIT).
 - [ux-ui-audit](https://github.com/uxbyissa/ux-ui-audit) - Browser probes that measure WCAG contrast, tap targets and focus-ring contrast, plus an Arabic/RTL engine for plural agreement, bidi hazards and letter-spacing on cursive script. Open source (MIT).
+- [@lazynext/accessibility-checker](https://github.com/Lazynext-AI/accessibility-checker) - CLI client (`lazynext-a11y`) for a WCAG 2.1/2.2 scanning engine with 75 rules, covering URL and HTML scans, site crawls, shareable reports and licence-key monitors. Free tier of 3 URL scans a day; paid Pro raises the limits. The web checker is also reachable at [checker.lazynext.com](https://checker.lazynext.com) with no account. Source available, not open source.
 
 ### Linters and static analysis
 
