@@ -165,6 +165,7 @@ Official sources first. Laws change; check the date on anything you rely on.
 - [UN Convention on the Rights of Persons with Disabilities](https://social.desa.un.org/issues/disability/crpd/convention-on-the-rights-of-persons-with-disabilities-crpd) - International human rights treaty whose Article 9 commits states to accessibility, including of information and communications technology.
 - [W3C web accessibility laws and policies](https://www.w3.org/WAI/policies/) - Directory of accessibility laws and policies by country, maintained by the W3C Web Accessibility Initiative.
 - [WAIC](https://waic.jp/) - Japan's Web Accessibility Infrastructure Committee, which maintains guidance, translations and test resources for JIS X 8341-3, Japan's web accessibility standard.
+- [Website rules by country, compared](https://projectstation.net/website-rules/compare) - Table of website rules in eight countries (UAE, Saudi Arabia, Germany, Austria, Switzerland, UK, US and Canada) with an accessibility row for each, checked against the law and dated. Useful for seeing where accessibility duties apply to business websites, including the Gulf. Free to read, no account; published by a web agency.
 
 ## Accessibility programs
 
