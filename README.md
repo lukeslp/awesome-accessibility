@@ -547,6 +547,7 @@ AI features in specific products are listed with them: Be My Eyes, Seeing AI, Lo
 - [Fido](https://daisy.org/activities/software/fido/) - Experimental DAISY app for converting PDFs, describing images and improving document structure and metadata on Windows and macOS. Free app; most AI features require a cloud API key or DAISY unlock code. Outputs need human review.
 - [MCP Accessibility Scanner](https://github.com/JustasMonkev/mcp-accessibility-scanner) - Model Context Protocol server that lets a coding agent run axe-core scans in Chrome, check keyboard focus order and save annotated reports; it says plainly that automated checks don't certify conformance. Open source (MIT).
 - [squirrelscan](https://github.com/squirrelscan/squirrelscan) - Command-line website audit built for coding agents that crawls a site and runs 300+ rules across accessibility, SEO, performance and security, mapping fixes to source files; includes a GitHub Action and MCP server. Open source (MIT).
+- [AI Slop Checker](https://www.npmjs.com/package/@lazynext/ai-slop-checker) - Command-line scanner (`@lazynext/ai-slop-checker`) that catches AI-writing tells and AI-default visual design tics in text, HTML or a project tree, returning a deterministic 0–100 score with per-finding evidence; also a hosted checker at [slop.lazynext.com](https://slop.lazynext.com) with an MCP server of seven tools. Free to scan. Open source (MIT).
 
 ### Research, data and critique
 
