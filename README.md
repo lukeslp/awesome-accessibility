@@ -471,6 +471,7 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 - [Caption checker](https://www.markstudios.com/tools/caption-checker) - Free browser tool that checks SRT and WebVTT files against Netflix, BBC and DCMP Captioning Key limits for reading speed, line length, line count, time on screen, gaps and overlaps. Files stay in the browser, no sign-up; the engine is an open-source (MIT) CLI and library.
 - [Closed Caption Creator](https://www.closedcaptioncreator.com/) - Commercial tool for creating closed captions and subtitles for video.
 - [CueCheck](https://cuecheck.app) - Browser-based SRT and WebVTT checker for reading speed, line length, overlaps and cue gaps, useful for reviewing captions before publishing. Free with no account; files are processed in the browser, with a 2 MB limit. Not open source.
+- [Whisper Web SRT Generator](https://whisperweb.art/tools/srt-generator) - Free browser-based AI SRT subtitle generator supporting 100+ languages with no software installation.
 - [DCMP Captioning Key](https://dcmp.org/learn/captioningkey) - Described and Captioned Media Program guidelines for caption quality, placement and style.
 - [DCMP Description Key](https://dcmp.org/learn/descriptionkey) - Described and Captioned Media Program guidelines for writing audio description, especially for educational media.
 - [ffsubsync](https://github.com/smacke/ffsubsync) - Command-line tool that automatically shifts an out-of-sync subtitle file to match a video's audio. Open source (MIT).
