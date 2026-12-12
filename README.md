@@ -411,6 +411,7 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 
 ### Online checkers and scanners
 
+- [AccessProof for WooCommerce](https://accessproof.omnilert.tech/eaa-checker) - Free zero-login storefront checker (accessibility-statement presence, image alt coverage, heading/label basics, coverage shown) plus a free open-source WordPress plugin that audits WooCommerce catalog alt text and checkout label basics in wp-admin with dated evidence. Reports detected/not-detected only; not legal advice. Open source (GPL-2.0).
 - [Accessibility Checker by Experte](https://www.experte.com/accessibility) - Free bulk website accessibility checker that scans up to 500 pages at once against WCAG 2.1.
 - [Annex Markup Scan](https://yakupefecaliskann.github.io/annex-site/tools/scan/) - Browser-based WCAG 2.2 checker for a page's HTML whose 14 rules run client-side; scanning by address sends only the address to a fetch proxy. It reports contrast, keyboard operation and focus visibility as out of scope rather than passed.
 - [barrieretest.at](https://barrieretest.at) - Automated accessibility testing tool built on pa11y, tailored to Austrian BaFG regulations. Provides a quick score for any URL. Free, no sign-up required. API access available on request.
