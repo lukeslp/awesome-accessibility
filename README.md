@@ -358,6 +358,7 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 - [knobs](https://knobs.dev/) - Chrome extension and npm package that shows the current page with reduced motion, more contrast, larger text, dark mode or a color vision deficiency filter, to check a layout with those settings by hand. Free and open source (MIT).
 - [Landmarks](https://matatk.agrip.org.uk/landmarks/) - Browser extension for Firefox, Chrome and Edge that lists and navigates a page's landmarks and headings from the keyboard. Open source (MIT).
 - [Polypane](https://polypane.app/) - Developer browser with built-in WCAG tests, contrast checks, color blindness simulation and an accessibility tree view. Paid, with a free trial.
+- [RGAA Audit](https://github.com/Stan69000/rgaa-audit) - Chrome extension and Playwright command-line tool that pre-audit pages against RGAA 4.1.2, the French standard based on WCAG 2.1, with keyboard, zoom and reflow simulations and HTML, JSON and CSV reports. A starting point before a human audit, not a conformity claim. Open source (MIT).
 - [Sa11y](https://sa11y.netlify.app/) - Accessibility quality assurance tool that visually highlights issues directly on the page, designed for content authors and editors.
 - [WAVE](https://wave.webaim.org/) - WebAIM's evaluation tool, available as a browser extension and online, that shows issues in place on the page.
 
@@ -365,6 +366,7 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 
 - [Accessibility Insights Scan](https://www.npmjs.com/package/accessibility-insights-scan) - Microsoft's command-line scanner for one URL, a list of URLs or a crawled site, with an HTML report. Open source (MIT).
 - [Alfa](https://alfa.siteimprove.com) - Siteimprove's accessibility engine built on W3C ACT rules, with integrations for Playwright, Puppeteer, Cypress and Jest. Open source (MIT).
+- [astro-a11y](https://github.com/Stan69000/astro-a11y) - Astro integration and CLI that scan every built page with Playwright and axe-core, map findings to RGAA 4.1.2 criteria with fixes in English and French, and can fail CI only on new issues. Open source (MIT).
 - [axe-core](https://github.com/dequelabs/axe-core) - Accessibility rules engine from Deque that tests against WCAG 2.0 to 2.2 and best practices, designed to avoid false positives; most automated checkers on this list build on it. Open source (MPL-2.0).
 - [axe-core-npm](https://github.com/dequelabs/axe-core-npm) - Deque's packages for running axe-core in Playwright, Puppeteer, WebdriverIO and WebDriverJS tests, plus the @axe-core/cli scanner. Open source (MPL-2.0).
 - [axe-playwright-python](https://github.com/pamelafox/axe-playwright-python) - Runs axe-core from Python Playwright tests and returns violations as structured data or a readable report. Open source (MIT).
