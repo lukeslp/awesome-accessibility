@@ -386,6 +386,7 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 
 ### Linters and static analysis
 
+- [AllyCat](https://github.com/AllyCatHQ/allycat-core) - Command-line scanner that runs axe-core rules on JSX/TSX, Vue, Angular and HTML source files without a running app, reporting exact source line numbers, with watch mode and CI baselines that fail only on new issues. Contrast checks need the optional Playwright full scan, and the optional fix prompts for AI agents can be turned off. Open source (MIT).
 - [angular-eslint](https://github.com/angular-eslint/angular-eslint) - ESLint tooling for Angular whose template plugin includes accessibility rules for alt text, labels, ARIA and keyboard focus. Open source (MIT).
 - [axe Linter](https://github.com/dequelabs/axe-linter-action) - Deque GitHub Action that lints HTML, React, Vue and Markdown files for accessibility issues in pull requests.
 - [Biome](https://biomejs.dev) - Fast linter and formatter for JavaScript, TypeScript and JSX whose accessibility rule group covers much of eslint-plugin-jsx-a11y. Open source (MIT or Apache-2.0).
