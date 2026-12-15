@@ -383,6 +383,7 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 - [Testing Library ByRole queries](https://testing-library.com/docs/queries/byrole) - Queries controls by role and, when requested, accessible name, helping component tests catch semantic and labeling regressions. Open source (MIT).
 - [Unlighthouse](https://github.com/harlan-zw/unlighthouse) - Crawls a whole site and runs Lighthouse on every page, with a UI for comparing accessibility and other scores across routes; also runs in CI. Open source (MIT).
 - [ux-ui-audit](https://github.com/uxbyissa/ux-ui-audit) - Browser probes that measure WCAG contrast, tap targets and focus-ring contrast, plus an Arabic/RTL engine for plural agreement, bidi hazards and letter-spacing on cursive script. Open source (MIT).
+- [verapdf-ada-ci](https://github.com/validpdfua/verapdf-ada-ci) - Zero-dependency Node.js CLI and GitHub Action that gates pull requests on ISO 14289-1 (PDF/UA-1) conformance with veraPDF and writes clause-level Markdown step summaries; checks machine-testable PDF syntax only and does not replace manual screen reader testing. Open source (MIT).
 
 ### Linters and static analysis
 
