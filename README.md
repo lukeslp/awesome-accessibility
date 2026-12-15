@@ -547,6 +547,7 @@ AI features in specific products are listed with them: Be My Eyes, Seeing AI, Lo
 - [Fido](https://daisy.org/activities/software/fido/) - Experimental DAISY app for converting PDFs, describing images and improving document structure and metadata on Windows and macOS. Free app; most AI features require a cloud API key or DAISY unlock code. Outputs need human review.
 - [MCP Accessibility Scanner](https://github.com/JustasMonkev/mcp-accessibility-scanner) - Model Context Protocol server that lets a coding agent run axe-core scans in Chrome, check keyboard focus order and save annotated reports; it says plainly that automated checks don't certify conformance. Open source (MIT).
 - [squirrelscan](https://github.com/squirrelscan/squirrelscan) - Command-line website audit built for coding agents that crawls a site and runs 300+ rules across accessibility, SEO, performance and security, mapping fixes to source files; includes a GitHub Action and MCP server. Open source (MIT).
+- [TestMu AI accessibility skill](https://github.com/LambdaTest/agent-skills/tree/main/accessibility-skill) - Agent skill for Claude Code, GitHub Copilot, Cursor and Gemini CLI that adds automated WCAG scans to Selenium, Playwright and Cypress tests run on TestMu AI. A companion [MCP server](https://www.testmuai.com/support/docs/accessibility-mcp-server/) lets an agent run axe-core scans of public URLs and fetch the reports. The skill is open source (MIT); running scans requires a TestMu AI account and access key.
 
 ### Research, data and critique
 
