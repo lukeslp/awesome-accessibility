@@ -359,6 +359,7 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 - [Landmarks](https://matatk.agrip.org.uk/landmarks/) - Browser extension for Firefox, Chrome and Edge that lists and navigates a page's landmarks and headings from the keyboard. Open source (MIT).
 - [Polypane](https://polypane.app/) - Developer browser with built-in WCAG tests, contrast checks, color blindness simulation and an accessibility tree view. Paid, with a free trial.
 - [Sa11y](https://sa11y.netlify.app/) - Accessibility quality assurance tool that visually highlights issues directly on the page, designed for content authors and editors.
+- [TestMu AI Accessibility DevTools](https://chromewebstore.google.com/detail/testmu-ai-accessibility-d/mmbbmjhbidfflcbiffppojapgonepmab) - Chrome extension that adds an accessibility panel to DevTools and runs axe-core scans of a full page, a single component, a list of URLs or a recorded user journey against WCAG 2.0, 2.1 and 2.2. Free to install; running scans and saving reports requires signing in with a TestMu AI account.
 - [WAVE](https://wave.webaim.org/) - WebAIM's evaluation tool, available as a browser extension and online, that shows issues in place on the page.
 
 ### Testing engines and CI
