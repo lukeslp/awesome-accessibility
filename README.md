@@ -222,6 +222,7 @@ Planning, maturity models, procurement and accessibility statements for organiza
 - [Ohio State University color guidelines](https://ets.osu.edu/digital-accessibility/color-guidelines-digital-accessibility) - Guidelines for using color accessibly in digital materials.
 - [Sim Daltonism](https://michelf.ca/projects/sim-daltonism/) - Color blindness simulator for macOS and iOS that filters the screen or camera view in real time.
 - [Sunasty Color Contrast Checker](https://sunasty.com/contrast-checker/) - Free client-side WCAG 2.1 (AA, AAA, and 1.4.11 UI) and APCA Lc contrast checker accepting HEX, RGB, HSL, and OKLCH inputs, with floored two-decimal ratios, one-click foreground or background lightness auto-fix for AA/AAA, and CSV or spreadsheet formula export; its sRGB/OKLCH/WCAG math is open source in [color-math](https://github.com/sunasty-labs/color-math) (MIT).
+- [SwatchAtlas Color Contrast Checker](https://swatchatlas.com/contrast-checker/) - Free client-side WCAG 2.2 contrast checker that takes a HEX input, reports the ratio against AA and AAA thresholds, and suggests the nearest passing foreground or background color. No account required, free to use.
 - [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/) - Checks foreground and background color contrast against WCAG AA and AAA.
 
 ## Web development
