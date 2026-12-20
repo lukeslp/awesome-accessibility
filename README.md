@@ -535,6 +535,7 @@ AI features in specific products are listed with them: Be My Eyes, Seeing AI, Lo
 - [Project Euphonia](https://sites.research.google/euphonia/about/) - Google Research program on speech recognition for people with non-standard speech, with published research and open-source tools for personalizing models. Its Android app, [Project Relate](https://sites.research.google/relate/), is not accepting new users; existing users can keep using their speech models.
 - [Whisper](https://github.com/openai/whisper) - Open-source speech recognition model from OpenAI that runs locally and powers many free captioning and dictation tools. It sometimes inserts words that were never spoken, so review transcripts people rely on. Open source (MIT).
 - [whisper.cpp](https://github.com/ggml-org/whisper.cpp) - Lightweight C/C++ port of Whisper that runs speech recognition offline on ordinary laptops and phones without a GPU. Open source (MIT).
+- [Wilco](https://github.com/StopBanning/wilco) - Free Mac app for using the whole computer by voice: say what you want and it clicks, types, scrolls and uses menus in any app, reading each app through the macOS accessibility API. Built for people who can't easily use a keyboard or mouse. Speech recognition runs on the Mac; each request goes to Claude in the cloud on the user's own Claude plan, along with a picture of the active window. Asks out loud before anything that buys, sends or deletes. Mac only (Apple silicon), early release. Open source (MIT).
 
 ### AI tools for builders
 
