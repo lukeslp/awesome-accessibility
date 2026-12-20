@@ -416,6 +416,7 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 - [barrieretest.at](https://barrieretest.at) - Automated accessibility testing tool built on pa11y, tailored to Austrian BaFG regulations. Provides a quick score for any URL. Free, no sign-up required. API access available on request.
 - [Claren accessibility check](https://claren.fr/outils/tester-accessibilite-site/) - Free check of ten common accessibility issues on a website's home page, in French. No account required; covers code-detectable points only, not a full RGAA or WCAG audit.
 - [Siteimprove](https://www.siteimprove.com/platform/accessibility/) - Commercial platform for monitoring website accessibility, quality and SEO.
+- [Site Access Check](https://siteaccesscheck.com/en) - Free WCAG 2.2 scan of any URL with axe-core in a real browser, with violation counts by severity and no account required. Interface in seven languages (EN, FR, DE, ES, IT, NL, SV) and an MCP endpoint for AI agents. Automated checks cover only part of WCAG.
 - [The ID Toolbox](https://nextgenailearning.com) - Free browser-based accessibility checks for e-learning courses rather than web pages: alt text across a published SCORM package or PowerPoint deck, color contrast against WCAG AA and AAA, color blindness simulation, and caption reading speed. Runs client-side with no account and no upload.
 
 ## Content and media
