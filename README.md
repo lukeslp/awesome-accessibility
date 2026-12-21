@@ -474,6 +474,7 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 - [DCMP Captioning Key](https://dcmp.org/learn/captioningkey) - Described and Captioned Media Program guidelines for caption quality, placement and style.
 - [DCMP Description Key](https://dcmp.org/learn/descriptionkey) - Described and Captioned Media Program guidelines for writing audio description, especially for educational media.
 - [ffsubsync](https://github.com/smacke/ffsubsync) - Command-line tool that automatically shifts an out-of-sync subtitle file to match a video's audio. Open source (MIT).
+- [Marly Studio](https://marly.studio/) - Burns automatic speech captions into short vertical clips from longer recordings. Check wording and timing before sharing. Free for 1 hour per week as a guest or 3 hours per week with Google sign-in, with optional paid plans.
 - [Media Accessibility User Requirements](https://www.w3.org/TR/media-accessibility-reqs/) - W3C note describing what people with disabilities need from web audio and video.
 - [pycaption](https://pycaption.readthedocs.io/) - PBS's Python library for converting between caption formats such as SCC, SRT, WebVTT and DFXP. Open source (Apache-2.0).
 - [Subtitle Edit](https://www.nikse.dk/subtitleedit) - Subtitle editor with waveform timing, speech-to-text, spell check and conversion between hundreds of formats. Open source (GPL-3.0).
