@@ -349,7 +349,7 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 - [GOV.UK: testing for accessibility](https://www.gov.uk/service-manual/helping-people-to-use-your-service/testing-for-accessibility) - UK government service manual guidance on planning accessibility testing, with automated tools, manual checks and user research.
 - [W3C Web Accessibility Evaluation Tools List](https://www.w3.org/WAI/test-evaluate/tools/list/) - Filterable list of software and online services that help check whether web content is accessible.
 - [W3C: evaluating web accessibility](https://www.w3.org/WAI/test-evaluate/) - W3C overview of evaluation approaches, from quick easy checks to full conformance evaluation.
-- [W3C: involving users in accessibility evaluation](https://www.w3.org/WAI/test-evaluate/involving-users/) - Free guide to recruiting disabled participants, planning tasks and interpreting their feedback alongside standards checks.
+- [W3C: involving users in accessibility evaluation](https://www.w3.org/WAI/test-evaluate/involving-users/) - Free guide to recruiting disabled participants, planning tasks and combining feedback with the results of standards checks.
 - [WCAG-EM](https://www.w3.org/WAI/test-evaluate/conformance/wcag-em/) - W3C Website Accessibility Conformance Evaluation Methodology, for scoping, sampling and evaluating a whole website against WCAG.
 - [WCAG-EM Report Tool](https://www.w3.org/WAI/eval/report-tool/) - W3C tool that walks evaluators through WCAG-EM and generates a structured conformance report.
 - [WebAIM: keyboard accessibility](https://webaim.org/techniques/keyboard/) - Free reference for testing focus order, visible focus and the keys that operate common controls.
@@ -513,7 +513,7 @@ Start with headings, reading order and image descriptions in the source document
 - [WhisperX](https://github.com/m-bain/whisperx) - Whisper-based transcription with word-level timestamps and speaker labels, useful for tightly timed captions. Open source (BSD-2-Clause).
 - [YouDescribe](https://youdescribe.org/) - Free Smith-Kettlewell service where volunteers add audio description to YouTube videos.
 - [YouTube: add subtitles and captions](https://support.google.com/youtube/answer/2734796) - YouTube's help on uploading, creating and editing captions.
-- [Zip Captions](https://zipcaptions.app) - Free, open-source browser tool (GPL-3.0) for live captions, QR-code sharing and OBS and vMix integration without an account. Saved transcripts stay in the browser by default, but speech processing may use cloud services, including an optional paid Microsoft Azure engine.
+- [Zip Captions](https://zipcaptions.app) - Free, open-source browser tool (GPL-3.0) for live captions and QR-code sharing without an account. Saved transcripts stay in the browser by default, but speech processing may use cloud services, including an optional paid Microsoft Azure engine.
 
 ### Meetings and presentations
 
@@ -645,11 +645,13 @@ Grouped by access need. Each tool appears once, in its main group; many serve mo
 
 - [AFB: refreshable braille displays](https://www.afb.org/blindness-and-low-vision/using-technology/assistive-technology-products/refreshable-braille) - American Foundation for the Blind's explainer on refreshable braille displays and how they work with screen readers.
 - [American Printing House for the Blind](https://www.aph.org/) - U.S. nonprofit that makes braille, tactile, large-print and audio materials and devices, and publishes free guides and training.
+- [Braille Authority of North America: tactile graphics](https://brailleauthority.org/guidelines-and-standards-tactile-graphics) - Free guidelines for designing and producing tactile graphics, available as a tagged PDF and in Braille Ready Format (BRF).
 - [BrailleBlaster](https://www.brailleblaster.org/) - Free braille transcription software from APH that converts Word, EPUB and other documents into embossable braille.
 - [BrailleNote Evolve](https://www.humanware.com/support/braillenote-evolve/) - HumanWare's braille note taker running Windows 11 with the KeySoft braille interface and optional JAWS; it succeeds the Android-based BrailleNote Touch Plus.
 - [Brailliant BI X](https://store.humanware.com/hus/brailliant-bi-40x-braille-display.html) - HumanWare refreshable braille displays that connect to computers and phones over USB and Bluetooth.
 - [BRLTTY](https://brltty.app/) - Background service that gives braille display users access to the Linux console and, through BrlAPI, to desktop screen readers; supports most refreshable braille displays. Open source (GPL-2.0-or-later); the BrlAPI interface has separate LGPL licensing.
 - [Liblouis](https://github.com/liblouis/liblouis) - Braille translation library with tables for many languages and codes, used by NVDA, Orca, BRLTTY and others. Open source (LGPL-2.1).
+- [MuseScore Studio: braille music](https://handbook.musescore.org/navigation/braille) - Free guide to reading a measure in braille music notation and using six keys on a computer keyboard to enter notes and some musical symbols.
 - [Sao Mai Braille](https://saomaicenter.org/en/smsoft/smb) - Free Windows editor and braille translator from Vietnam's Sao Mai Center for the Blind, supporting literary text, mathematics, chemistry, tactile graphics and music, with translation tables for many languages.
 
 ### Low vision and magnification
