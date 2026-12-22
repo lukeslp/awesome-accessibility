@@ -694,7 +694,7 @@ Several of these use AI to describe scenes and read text; descriptions can be wr
 ### Sign languages
 
 - [Handspeak](https://www.handspeak.com/) - ASL dictionary, lessons and articles on Deaf culture by a Deaf author and artist.
-- [Ieum](https://github.com/MIINGIJANG/ieum) - Korean Sign Language assistant that answers questions from workplace-safety and hospital documents with a 3D signing avatar, translates between Korean and KSL, and shows the nearest emergency room without a phone call. Open source (MIT). Developed with feedback from Deaf KSL users; not all signs have been reviewed yet.
+- [Ieum](https://github.com/MIINGIJANG/ieum) - Experimental open-source (MIT) Korean Sign Language assistant that uses a 3D avatar to answer questions about workplace safety and hospital documents. Deaf KSL users gave feedback, but some signs still need review for meaning. Do not rely on it in emergencies.
 - [Lifeprint ASL University](https://www.lifeprint.com/) - Free American Sign Language curriculum, dictionary and video lessons by Deaf instructor Bill Vicars.
 - [SignBSL](https://www.signbsl.com/) - British Sign Language dictionary that gathers video signs from several sources, including regional variations.
 - [Signing Savvy](https://www.signingsavvy.com/) - ASL dictionary with video signs, fingerspelling and word lists; the core dictionary is free.
