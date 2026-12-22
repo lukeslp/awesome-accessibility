@@ -6,7 +6,7 @@
 >
 > Mary Pat Radabaugh, IBM National Support Center for Persons with Disabilities, 1988
 
-Browse by task or by access need. I add free resources and open-source projects, and each entry says what is free, who is eligible and what costs money. Some older entries cover paid products for context.
+Browse by task or by access need. New entries describe what is free, who is eligible and any optional costs. Some older entries cover paid products for context.
 
 Suggestions and corrections are welcome; see [Contributing](#contributing).
 
@@ -44,11 +44,15 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
   - [Online checkers and scanners](#online-checkers-and-scanners)
 - [Content and media](#content-and-media)
   - [Documents, PDF and e-books](#documents-pdf-and-e-books)
+  - [PDF creation and testing](#pdf-creation-and-testing)
+  - [EPUB and digital publishing](#epub-and-digital-publishing)
   - [Plain language and readability](#plain-language-and-readability)
   - [Captions, subtitles and audio description](#captions-subtitles-and-audio-description)
+  - [Meetings and presentations](#meetings-and-presentations)
   - [Data visualization](#data-visualization)
   - [Math and STEM](#math-and-stem)
   - [Email](#email)
+  - [Social media](#social-media)
 - [AI and accessibility](#ai-and-accessibility)
   - [AI in assistive technology](#ai-in-assistive-technology)
   - [AI tools for builders](#ai-tools-for-builders)
@@ -68,6 +72,7 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
   - [Motor and alternative input](#motor-and-alternative-input)
   - [Voice control and dictation](#voice-control-and-dictation)
   - [Speech and AAC](#speech-and-aac)
+  - [AAC symbols and communication boards](#aac-symbols-and-communication-boards)
   - [Cognitive and learning](#cognitive-and-learning)
   - [Neurodiversity](#neurodiversity)
 - [Gaming](#gaming)
@@ -88,7 +93,7 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 ## Start here
 
-New to accessibility? These cover the basics.
+New to accessibility? These cover the basics. For a first exercise, try completing a familiar task using only the keyboard. Check whether you can see where focus moves and reach every control.
 
 - [W3C WAI resources](https://www.w3.org/WAI/resources/) - Index of the Web Accessibility Initiative's technical and educational resources, from introductions and tutorials to policy and planning guides.
 - [How people with disabilities use the web](https://www.w3.org/WAI/people-use-web/tools-techniques/) - W3C overview of the tools and techniques people use to browse, from screen readers and magnifiers to voice control and reading aids.
@@ -206,6 +211,7 @@ Planning, maturity models, procurement and accessibility statements for organiza
 
 ### Design tools
 
+- [GitHub Annotation Toolkit](https://github.com/github/annotation-toolkit) - Free guides and Figma components for documenting focus order, headings and feedback in web and mobile designs (CC BY 4.0). Using the components requires a Figma account, and sharing libraries may require a paid plan.
 - [Stark](https://www.getstark.co/) - Accessibility plugin suite for Figma and other design tools, with contrast checking, vision simulation, focus order and alt text annotations. Free and paid tiers.
 
 ### Color and contrast
@@ -216,7 +222,7 @@ Planning, maturity models, procurement and accessibility statements for organiza
 - [Coloring for Colorblindness](https://davidmathlogic.com/colorblind/) - David Nichols' interactive tool for checking how a palette looks to people with color vision deficiencies.
 - [Colour Contrast Analyser](https://vispero.com/color-contrast-checker/) - Free desktop app from Vispero for checking color contrast against WCAG, with an eyedropper for any pixel on screen.
 - [Colour contrast grid](https://maniruzzamanjubayer.com/tools/color-contrast-grid) - Free browser tool that scores every text and background pair in a palette against WCAG 2.2 contrast thresholds, previews each pair in real UI and suggests the nearest passing colour. Runs client-side with no account.
-- [DESIGN.md & WCAG 2.2 Focus Builder](https://sheydin.com/tools/design-md) - Free client-side browser tool that audits WCAG 2.2 AA text contrast (1.4.3), non-text control borders and dual-surface focus ring contrast (1.4.11), minimum target size (2.5.8), and Level AAA Focus Appearance ring perimeter (2.4.13) on live Tab-navigable controls, with OKLCH lightness-only auto-fix and Tailwind v4 / W3C tokens export. Free, no account.
+- [DESIGN.md & WCAG 2.2 Focus Builder](https://sheydin.com/tools/design-md) - Free browser tool that checks text contrast, control borders, focus rings on two backgrounds and target size against WCAG 2.2 AA criteria. It reports focus ring geometry separately under Focus Appearance (2.4.13, AAA) and exports design tokens without an account.
 - [Huetone](https://huetone.ardov.me/) - Tool for building accessible color palettes in the LCH color space, with contrast checks across the palette. Open source.
 - [Leonardo](https://github.com/adobe/leonardo) - Adobe's web app and JavaScript library for generating color palettes and themes from target contrast ratios. Open source (Apache-2.0).
 - [NoCoffee Vision Simulator](https://addons.mozilla.org/addon/nocoffee/) - Firefox extension that approximates low vision, color vision deficiency, cataracts and other impairments on web pages, for design review rather than clinical accuracy. Open source (MIT).
@@ -241,7 +247,9 @@ Planning, maturity models, procurement and accessibility statements for organiza
 - [MDN: understanding WCAG](https://developer.mozilla.org/en-US/docs/Web/Accessibility/Guides/Understanding_WCAG) - Mozilla's guide to WCAG for developers, organized by principle.
 - [prefers-reduced-motion](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion) - MDN reference for the CSS media query that detects a user's request for less motion, important for vestibular disorders and some forms of epilepsy.
 - [Section508.gov guide to accessible web design and development](https://www.section508.gov/develop/guide-accessible-web-design-development/) - U.S. government guide to building accessible websites, mapped to WCAG requirements.
+- [W3C: forms tutorial](https://www.w3.org/WAI/tutorials/forms/) - Free examples of how to label and group fields, explain errors and divide long forms into steps.
 - [W3C: images tutorial](https://www.w3.org/WAI/tutorials/images/) - W3C tutorial on writing text alternatives for informative, decorative, functional and complex images, with a decision tree.
+- [W3C: tables tutorial](https://www.w3.org/WAI/tutorials/tables/) - Free HTML examples showing how to connect data cells to the right headers, including tables with irregular or multi-level headers.
 
 ### Component libraries and design systems
 
@@ -341,8 +349,10 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 - [GOV.UK: testing for accessibility](https://www.gov.uk/service-manual/helping-people-to-use-your-service/testing-for-accessibility) - UK government service manual guidance on planning accessibility testing, with automated tools, manual checks and user research.
 - [W3C Web Accessibility Evaluation Tools List](https://www.w3.org/WAI/test-evaluate/tools/list/) - Filterable list of software and online services that help check whether web content is accessible.
 - [W3C: evaluating web accessibility](https://www.w3.org/WAI/test-evaluate/) - W3C overview of evaluation approaches, from quick easy checks to full conformance evaluation.
+- [W3C: involving users in accessibility evaluation](https://www.w3.org/WAI/test-evaluate/involving-users/) - Free guide to recruiting disabled participants, planning tasks and interpreting their feedback alongside standards checks.
 - [WCAG-EM](https://www.w3.org/WAI/test-evaluate/conformance/wcag-em/) - W3C Website Accessibility Conformance Evaluation Methodology, for scoping, sampling and evaluating a whole website against WCAG.
 - [WCAG-EM Report Tool](https://www.w3.org/WAI/eval/report-tool/) - W3C tool that walks evaluators through WCAG-EM and generates a structured conformance report.
+- [WebAIM: keyboard accessibility](https://webaim.org/techniques/keyboard/) - Free reference for testing focus order, visible focus and the keys that operate common controls.
 - [WebAIM: web accessibility evaluation tools](https://webaim.org/articles/tools/) - Guide to what automated and manual evaluation tools can and cannot tell you.
 
 ### Browser extensions and in-page checkers
@@ -430,44 +440,54 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 
 ### Documents, PDF and e-books
 
-- [Accessibility Metadata Display Guide](https://www.w3.org/publishing/a11y/UX-Guide-metadata/principles/) - W3C community group guide to showing e-book accessibility metadata to readers in plain language in stores, libraries and reading apps.
+Start with headings, reading order and image descriptions in the source document. After exporting, check that they survived the conversion using the PDF or EPUB resources below.
+
 - [Accessible Documents Toolkit](https://oit.colorado.gov/standards-policies-guides/guide-to-accessible-web-services/accessible-documents-toolkit) - Colorado Office of Information Technology toolkit for creating accessible documents across formats.
-- [Ace by DAISY](https://daisy.github.io/ace/) - Command-line and desktop checker that runs automated EPUB accessibility tests, built on axe-core. Open source (MIT).
-- [Ace SMART](https://smart.daisy.org/) - Free DAISY web tool for the manual part of EPUB conformance testing, which imports an Ace report and helps write accessibility metadata.
-- [Adobe Acrobat: create and verify PDF accessibility](https://helpx.adobe.com/acrobat/using/create-verify-pdf-accessibility.html) - Adobe's reference for the accessibility check, reading order tool and related features in Acrobat Pro (commercial).
 - [CAST AEM Center](https://aem.cast.org/) - National Center on Accessible Educational Materials, with guidance on creating and acquiring accessible learning materials.
-- [DAISY Accessible Publishing Knowledge Base](https://kb.daisy.org/publishing/docs/) - Continually updated best practices for producing accessible EPUB 3 and other digital publications.
-- [DAISY Pipeline 2](https://daisy.org/activities/software/pipeline/pipeline-2/) - Conversion framework that produces EPUB 3, DAISY talking books and braille-ready files from Word, DTBook and EPUB sources. Open source (LGPL).
-- [Doc Remediator](https://docremediator.com/) - Free web tool that repairs tags, headings, tables, lists, links and reading order in PDF and Word files, then checks PDFs against PDF/UA-1. AI alt text suggestions can be wrong, so the tool asks you to review them. No account needed; uploads are deleted after a day. Not open source.
-- [EPUB Accessibility 1.1](https://www.w3.org/TR/epub-a11y-11/) - W3C Recommendation for accessibility conformance and metadata in EPUB publications.
-- [EPUB EAA accessibility samples](https://github.com/yanjiao2081/epub-eaa-accessibility-samples) - Minimal valid and intentionally failing EPUB 3.3 test fixtures with a practical European Accessibility Act (EAA) checklist for testing EPUB accessibility pipelines. Open source (MIT).
-- [EPUBCheck](https://www.w3.org/publishing/epubcheck/) - W3C command-line and Java validator for EPUB structure and specification conformance, maintained by DAISY. Use alongside Ace and manual accessibility checks. Open source (BSD-3-Clause).
 - [Google Docs accessibility](https://support.google.com/docs/answer/6199477) - Google's guidance on making Docs, Slides, Sheets and videos more accessible, covering alt text, headings, tables, link text and contrast.
-- [Inclusive Publishing](https://inclusivepublishing.org/) - DAISY-led news and information hub on accessible publishing, with case studies and conformance guidance.
+- [Microsoft Office Accessibility Checker](https://support.microsoft.com/office/improve-accessibility-with-the-accessibility-checker-a16f6de0-2f39-4a2b-8bd8-5ad801426c7f) - Microsoft's guide to the built-in checker in Word, Excel, PowerPoint, Outlook and OneNote, with an explanation of each rule.
+- [Section508.gov: create accessible documents](https://www.section508.gov/create/documents/) - Guides to creating accessible Word, PowerPoint, Excel and PDF documents that conform to the Revised 508 Standards, including a [PDF guide](https://www.section508.gov/create/pdfs/) with a video series on Acrobat.
+- [WebAIM: Microsoft Word](https://webaim.org/techniques/word/) - WebAIM's guide to accessible Word documents and exporting them to tagged PDF.
+
+### PDF creation and testing
+
+- [Adobe Acrobat: create and verify PDF accessibility](https://helpx.adobe.com/acrobat/using/create-verify-pdf-accessibility.html) - Adobe's reference for the accessibility check, reading order tool and related features in Acrobat Pro (commercial).
+- [Doc Remediator](https://docremediator.com/) - Free web tool that repairs tags, headings, tables, lists, links and reading order in PDF and Word files, then checks PDFs against PDF/UA-1. AI alt text suggestions can be wrong, so the tool asks you to review them. No account needed; uploads are deleted after a day. Not open source.
 - [ISO 14289-2 (PDF/UA-2)](https://www.iso.org/standard/82278.html) - ISO standard, published 2024, for accessible PDF documents built on PDF 2.0.
 - [LaTeX Tagged PDF Project](https://tagging-project.latex-project.org/) - The LaTeX Project's hub for producing tagged, PDF/UA-2 PDFs from LaTeX (TeX Live 2025 or later), with usage guides and the tagging status of over 1,000 packages. Overleaf's [step-by-step guide](https://docs.overleaf.com/writing-and-editing/creating-accessible-pdfs) covers automatic tagging and alt text.
 - [Lekt](https://lektpdf.com/) - Offline desktop checker for Windows and Apple silicon Macs that tests PDF/UA-1, PDF/UA-2 and machine-checkable WCAG 2.2 rules, with error highlighting on the page, tag tree inspection and a screen reader order preview; built on veraPDF. The checker and a browser pre-check are free, but free exports are watermarked. Pro ($89 one-time) and Team ($199 a year) add auto-remediation and batch audits. Not open source.
-- [Microsoft Office Accessibility Checker](https://support.microsoft.com/office/improve-accessibility-with-the-accessibility-checker-a16f6de0-2f39-4a2b-8bd8-5ad801426c7f) - Microsoft's guide to the built-in checker in Word, Excel, PowerPoint, Outlook and OneNote, with an explanation of each rule.
 - [OCRmyPDF](https://ocrmypdf.readthedocs.io/) - Command-line tool that adds a text layer to scanned PDFs so they can be searched and read aloud; it does not add tags, so output still needs remediation. Open source (MPL-2.0).
 - [PAC (PDF Accessibility Checker)](https://pac.pdf-accessibility.org/) - Free Windows checker for PDF/UA and WCAG from axes4 and the PDF Association, with a screen reader preview and tag tree view. Freeware.
 - [Quarto: PDF accessibility and standards](https://opensource.posit.co/blog/2026-03-05_pdf-accessibility-and-standards/) - Explains Quarto 1.9's pdf-standard option for PDF/UA output from LaTeX and Typst, and the most common failures: missing titles and alt text.
-- [Section508.gov: create accessible documents](https://www.section508.gov/create/documents/) - Guides to creating accessible Word, PowerPoint, Excel and PDF documents that conform to the Revised 508 Standards, including a [PDF guide](https://www.section508.gov/create/pdfs/) with a video series on Acrobat.
 - [Tagged PDF Best Practice Guide: Syntax](https://pdfa.org/resource/tagged-pdf-best-practice-guide-syntax/) - PDF Association guide for developers who generate tagged PDF and PDF/UA, covering structure types and attributes.
 - [TagLint](https://taglint.com/pdf-accessibility-checker) - Browser-based PDF/UA and WCAG 2.1 preflight: it parses the PDF locally and reports 30 of the 87 machine-testable Matterhorn 1.1 failure conditions with the page and PDF object for each finding, plus a 47-item manual review list. Free for one file at a time with no account; batch triage and deterministic fixes are a $69 one-time plan (no subscription). Not open source.
 - [Typst accessibility guide](https://typst.app/docs/guides/accessibility/) - Official guide to accessible PDF output in Typst, which tags PDFs by default since version 0.14 and can stop an export that fails PDF/UA-1 checks. Open source (Apache-2.0).
 - [veraPDF](https://verapdf.org/) - Validator for PDF/A, PDF/UA-1 and PDF/UA-2 that runs as a desktop app, command-line tool or Java library, and powers several free online checkers. Open source (GPL-3.0 or MPL-2.0).
-- [WebAIM: Microsoft Word](https://webaim.org/techniques/word/) - WebAIM's guide to accessible Word documents and exporting them to tagged PDF.
 - [WebAIM: PDF accessibility](https://webaim.org/techniques/acrobat/) - WebAIM's tutorials on PDF tags, reading order and fixing PDFs in Acrobat.
 - [Well-Tagged PDF (WTPDF)](https://pdfa.org/WTPDF) - PDF Association specification for tagging PDF 2.0 files for reuse and accessibility, compatible with PDF/UA-2. Free (CC BY 4.0).
+
+### EPUB and digital publishing
+
+- [Accessibility Metadata Display Guide](https://www.w3.org/publishing/a11y/UX-Guide-metadata/principles/) - W3C community group guide to showing e-book accessibility metadata to readers in plain language in stores, libraries and reading apps.
+- [Ace by DAISY](https://daisy.github.io/ace/) - Command-line and desktop checker that runs automated EPUB accessibility tests, built on axe-core. Open source (MIT).
+- [Ace SMART](https://smart.daisy.org/) - Free DAISY web tool for the manual part of EPUB conformance testing, which imports an Ace report and helps write accessibility metadata.
+- [DAISY Accessible Publishing Knowledge Base](https://kb.daisy.org/publishing/docs/) - Continually updated best practices for producing accessible EPUB 3 and other digital publications.
+- [DAISY Pipeline 2](https://daisy.org/activities/software/pipeline/pipeline-2/) - Conversion framework that produces EPUB 3, DAISY talking books and braille-ready files from Word, DTBook and EPUB sources. Open source (LGPL).
+- [EPUB Accessibility 1.1](https://www.w3.org/TR/epub-a11y-11/) - W3C Recommendation for accessibility conformance and metadata in EPUB publications.
+- [EPUB EAA accessibility samples](https://github.com/yanjiao2081/epub-eaa-accessibility-samples) - Minimal valid and intentionally failing EPUB 3.3 test fixtures with a practical European Accessibility Act (EAA) checklist for testing EPUB accessibility pipelines. Open source (MIT).
+- [EPUBCheck](https://www.w3.org/publishing/epubcheck/) - W3C command-line and Java validator for EPUB structure and specification conformance, maintained by DAISY. Use alongside Ace and manual accessibility checks. Open source (BSD-3-Clause).
+- [Inclusive Publishing](https://inclusivepublishing.org/) - DAISY-led news and information hub on accessible publishing, with case studies and conformance guidance.
 - [WordToEPUB](https://daisy.org/activities/software/wordtoepub/) - Free Windows app from DAISY that converts structured word-processing documents into EPUB, with navigation, language markup, extended descriptions and MathML. Integrates with Word and LibreOffice.
 
 ### Plain language and readability
 
 - [British Dyslexia Association style guide](https://www.bdadyslexia.org.uk/advice/employers/creating-a-dyslexia-friendly-workplace) - Guidance on making written content and workplaces dyslexia-friendly.
+- [CDC Clear Communication Index](https://www.cdc.gov/ccindex/tool/) - Free scoring guide for reviewing a public message, including how clearly it explains what readers can do and what numbers mean.
 - [CDC plain language materials](https://www.cdc.gov/health-literacy/php/develop-materials/plain-language.html) - CDC guidance on plain language for health communication, with practical writing tips.
 - [Federal plain language guidelines](https://digital.gov/guides/plain-language/) - Digital.gov's plain language guidelines for U.S. federal agencies, required under the Plain Writing Act of 2010, covering structure, wording and design.
 - [Hemingway Editor](https://hemingwayapp.com/) - Writing tool that highlights long sentences, passive voice and hard-to-read passages, with a grade-level score. Free web version.
 - [Inclusion Europe: Easy-to-Read guidelines](https://inclusion.eu/easy-to-read/guidelines/) - Free guidelines for making information easier to understand for people with intellectual disabilities, with downloadable language editions and a simplified checklist.
+- [One Idea Per Line](https://autisticadvocacy.org/resources/accessibility/easyread/) - Free guide from the Autistic Self Advocacy Network to writing Easy Read materials with short sentences and pictures. The network worked with people with intellectual disabilities to improve the wording and icons.
 
 ### Captions, subtitles and audio description
 
@@ -493,7 +513,12 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 - [WhisperX](https://github.com/m-bain/whisperx) - Whisper-based transcription with word-level timestamps and speaker labels, useful for tightly timed captions. Open source (BSD-2-Clause).
 - [YouDescribe](https://youdescribe.org/) - Free Smith-Kettlewell service where volunteers add audio description to YouTube videos.
 - [YouTube: add subtitles and captions](https://support.google.com/youtube/answer/2734796) - YouTube's help on uploading, creating and editing captions.
-- [Zip Captions](https://zipcaptions.app) - Live speech-to-text captioning in the browser with a floating Document Picture-in-Picture window, QR-code broadcast rooms for audience devices, and OBS and vMix integration; open source (GPL-3.0), no account required, no analytics, transcripts stay in the browser, and an optional paid Microsoft Azure AI engine covers noisy rooms or browsers without Web Speech support.
+- [Zip Captions](https://zipcaptions.app) - Free, open-source browser tool (GPL-3.0) for live captions, QR-code sharing and OBS and vMix integration without an account. Saved transcripts stay in the browser by default, but speech processing may use cloud services, including an optional paid Microsoft Azure engine.
+
+### Meetings and presentations
+
+- [W3C: accessibility of remote meetings](https://www.w3.org/TR/remote-meetings/) - Free guidance for meeting hosts, participants and platform developers on accessible controls, captions and sharing content.
+- [W3C: making events accessible](https://www.w3.org/WAI/teach-advocate/accessible-presentations/) - Free checklist for planning venues, presentation materials, interpretation and other access arrangements for in-person, remote and hybrid events.
 
 ### Data visualization
 
@@ -531,6 +556,12 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 
 - [Email Markup Consortium](https://emailmarkup.org/) - Nonprofit that publishes yearly reports on the accessibility of real-world HTML emails and on email client support.
 - [Good Email Code](https://www.goodemailcode.com/) - Mark Robbins' reference of accessible, standards-based HTML email code patterns.
+- [Microsoft: accessible Outlook email](https://support.microsoft.com/en-us/accessibility/outlook/make-your-outlook-email-accessible-to-people-with-disabilities) - Free guide to composing messages with headings, descriptive links and image alternatives, and checking drafts before sending.
+
+### Social media
+
+- [Accessible Social quick guide](https://www.accessible-social.com/quick-guide) - Free tips on formatting posts, describing images and placing emoji at the end of a message for screen reader users.
+- [Section508.gov: social media](https://www.section508.gov/create/social-media/) - Free guidance on adding alt text to images and GIFs, captioning videos and capitalizing words in hashtags.
 
 ## AI and accessibility
 
@@ -690,6 +721,7 @@ Several of these use AI to describe scenes and read text; descriptions can be wr
 - [Auracast broadcast audio](https://www.bluetooth.com/auracast/) - Bluetooth LE Audio broadcast standard that lets compatible hearing aids, cochlear implant processors and earbuds receive audio directly from venues and TVs.
 - [Ava](https://www.ava.me/) - Live captioning for in-person group conversations and video meetings, with speaker identification; free tier and paid plans.
 - [Center for Hearing Access](https://centerforhearingaccess.org/) - Advocacy group that explains hearing loops, telecoils and Auracast broadcast audio, and helps people request assistive listening under the ADA.
+- [Deafblind Manual](https://www.sense.org.uk/information-and-advice/ways-of-communicating/deafblind-manual/) - Free illustrated guide from Sense to spelling words by touch on a person's hand using an alphabet adapted from British Sign Language.
 - [Diglo](https://www.diglo.com/) - U.S. retailer of products for deaf and hard-of-hearing people, such as vibrating alarm clocks, flashing doorbells, amplified phones and assistive listening devices (formerly Harris Communications).
 - [Live Caption (Android)](https://support.google.com/accessibility/android/answer/9350862?hl=en) - Captions any audio playing on an Android phone, including videos, podcasts and calls, on the device; Expressive Captions adds cues for tone, volume and sounds.
 - [Live Captions (Linux)](https://github.com/abb128/LiveCaptions) - Linux desktop app that captions any audio playing on the computer, or the microphone, offline with a local English speech model. Open source (GPL-3.0).
@@ -707,9 +739,12 @@ Several of these use AI to describe scenes and read text; descriptions can be wr
 
 ### Sign languages
 
+- [Auslan Signbank](https://auslan.org.au/dictionary/search/) - Free Australian Sign Language video dictionary searchable by English keyword or topic, with regional variants.
 - [Handspeak](https://www.handspeak.com/) - ASL dictionary, lessons and articles on Deaf culture by a Deaf author and artist.
 - [Ieum](https://github.com/MIINGIJANG/ieum) - Experimental open-source (MIT) Korean Sign Language assistant that uses a 3D avatar to answer questions about workplace safety and hospital documents. Deaf KSL users gave feedback, but some signs still need review for meaning. Do not rely on it in emergencies.
 - [Lifeprint ASL University](https://www.lifeprint.com/) - Free American Sign Language curriculum, dictionary and video lessons by Deaf instructor Bill Vicars.
+- [New Zealand Sign Language Dictionary](https://www.nzsl.nz/) - Free video dictionary from Victoria University of Wellington. Search by English or Māori words, handshape or where a sign is made.
+- [Pakistan Sign Language Dictionary](https://psl.org.pk/dictionary) - Free video dictionary from the Family Educational Services Foundation. Browse signs by topic, including the Urdu and English alphabets, school subjects and everyday activities.
 - [SignBSL](https://www.signbsl.com/) - British Sign Language dictionary that gathers video signs from several sources, including regional variations.
 - [Signing Savvy](https://www.signingsavvy.com/) - ASL dictionary with video signs, fingerspelling and word lists; the core dictionary is free.
 - [Spreadthesign](https://www.spreadthesign.com/) - Multilingual dictionary showing the signs for the same word in dozens of national sign languages.
@@ -757,25 +792,22 @@ Several of these use AI to describe scenes and read text; descriptions can be wr
 
 ### Speech and AAC
 
-Augmentative and alternative communication (AAC) apps, devices and resources, voice banking, and tools for people with speech disabilities.
+Augmentative and alternative communication (AAC) apps, devices and resources, voice banking, and tools for people with speech disabilities. The next section covers symbols and communication boards.
 
 - [AAC Board AI](https://github.com/shayc/aac-board-ai) - Free AAC web app for symbol-based communication that runs with no account or server, with keyboard navigation, one- or two-switch scanning, 35 interface languages and Open Board Format import and export. Boards cannot be edited in the app, and the optional on-device sentence suggestions need experimental flags in desktop Chrome or Edge. Open source (MIT).
 - [AAC Institute](https://aacinstitute.org/) - Evidence-based information on AAC for clinical practice, research and education.
 - [AAC Language Lab](https://aaclanguagelab.com) - PRC-Saltillo's language development resources for AAC users and support teams; the company also has a [resource library for families and caregivers](https://www.prc-saltillo.com/caregivers).
 - [AAC: Low-Cost Voice & Gesture Recognition](https://github.com/wilmerjoseperezorozco-dev/aac-voz-gestos-bajo-costo) - Research prototype that trains a personal voice and gesture classifier from as few as 10 samples per word, for people with motor speech disorders such as dysarthria and apraxia. Works offline with no special hardware. Open source (MIT).
 - [Accent AAC Devices](https://prc-saltillo.com/device/accent) - PRC-Saltillo speech generating devices with touch, switch, head and eye tracking access, including Unity and LAMP Words for Life vocabularies.
-- [ARASAAC](https://arasaac.org/) - Aragonese portal of AAC with free pictograms, software and resources for making AAC materials. Pictograms use CC BY-NC-SA 4.0, with attribution and noncommercial reuse requirements.
 - [ASHA: augmentative and alternative communication](https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/) - American Speech-Language-Hearing Association practice portal on AAC assessment and intervention.
 - [AssistiveWare Learn AAC](https://www.assistiveware.com/learn-aac) - AssistiveWare's free articles and guides for families and professionals supporting AAC users.
 - [AssistiveWare Proloquo](https://www.assistiveware.com/products/proloquo) - Symbol-based AAC app for iOS from AssistiveWare; the earlier [Proloquo2Go](https://www.assistiveware.com/products/proloquo2go) has customizable vocabulary and natural voices.
 - [AsTeRICS Grid](https://grid.asterics.eu/) - Web-based AAC communicator and board editor that works offline in the browser, with ARASAAC symbols and touch, switch, head or eye tracking access. Open source (AGPL-3.0).
-- [Boardmaker](https://us.tobiidynavox.com/pages/boardmaker) - Tobii Dynavox software for designing and printing symbol-based communication materials.
 - [BridgeAAC](https://bridgeaac.org/) - Free AAC web app that speaks sentences built from picture buttons, with on-device neural voices, original symbols, ready-made core vocabulary boards and .ce and OBF/OBZ import and export. Works offline once installed on iPad, iPhone, Android, Chromebook or a computer, with no account or tracking; optional ARASAAC symbol search and online voices send words to outside services. Open source (MIT).
 - [Cboard](https://www.cboard.io/) - Free, open-source symbol-based communication board for the web and mobile.
 - [Cognixion Axon-R](https://www.cognixion.com/) - Non-invasive brain-computer interface headset combining EEG with augmented reality so people with ALS and other severe motor impairments can select words; a research device in clinical trials, not cleared for clinical use.
 - [Communicator](https://ecksquad.github.io/communicator2/) - Free browser-based gesture-to-speech app: the camera turns head movements, blinks, and hand gestures into customizable spoken phrases, or plays recordings of the user's own voice. All processing on-device, no install or account required, available in seven languages. Open source (MIT).
 - [CoughDrop](https://www.mycoughdrop.com/) - Cloud-based AAC app that syncs communication boards across devices; the source code is open (AGPL-3.0).
-- [Global Symbols](https://globalsymbols.com/) - Free symbol library and board builder with AAC symbol sets localized for different cultures and languages.
 - [Grid 3](https://smartboxaac.com/ukie/grid-software/) - Smartbox AAC software for Windows with symbol and text communication, environmental control and computer access by touch, eye gaze or switch; also sold on the dedicated [Grid Pad](https://smartboxaac.com/ukie/grid-pad-overview/) communication aid. Free trial, then paid.
 - [ISAAC](https://isaac-online.org/english/home/) - International Society for Augmentative and Alternative Communication, a global organization for people with complex communication needs.
 - [Jabbla Mind Express](https://www.jabbla.com/en/mind-express/) - AAC software with symbol and text communication, eye gaze control and environmental control.
@@ -783,9 +815,7 @@ Augmentative and alternative communication (AAC) apps, devices and resources, vo
 - [LAMP Words for Life](https://lampwflapp.com/) - Paid AAC app for iOS built on a motor planning approach to language; a separate Discover app provides a 30-day trial.
 - [Look to Speak](https://play.google.com/store/apps/details?id=com.androidexperiments.looktospeak) - Free Android app that lets people choose pre-written phrases by glancing left, right or up, then speaks them aloud, with no eye tracker needed.
 - [NovaChat](https://prc-saltillo.com/device/novachat) - PRC-Saltillo speech generating device with vocabulary options, word prediction and customizable layouts.
-- [Open Board Format](https://www.openboardformat.org/) - Open specification for moving AAC communication boards and linked board sets between applications using OBF and OBZ files, with documentation, validation and conversion tools. Supporting website and tools are open source (MIT).
 - [OpenAAC](https://www.openaac.org) - Community-driven initiative for free, open standards and tools in AAC.
-- [OpenSymbols](https://www.opensymbols.org/) - Searchable collection of AAC symbol sets for building communication boards. Licenses vary by set, including noncommercial restrictions; check the license for the symbols you use.
 - [Personal Voice](https://support.apple.com/en-us/104993) - Built-in iPhone, iPad and Mac feature that creates a synthesized voice that sounds like you from recorded phrases, for use with Live Speech and AAC apps. Generated on the device.
 - [Proloquo4Text](https://www.assistiveware.com/products/proloquo4text) - Text-based AAC app for iOS from AssistiveWare, with word prediction and natural voices. One-time purchase.
 - [Shirley Ryan AbilityLab: AAC resources](https://www.sralab.org/lifecenter/resources/listing-augmentative-and-alternative-communication) - Listing of AAC blogs, websites and books.
@@ -794,7 +824,16 @@ Augmentative and alternative communication (AAC) apps, devices and resources, vo
 - [Team Gleason](https://teamgleason.org/) - U.S. nonprofit that provides communication devices, eye trackers and other technology to people living with ALS.
 - [Tobii Dynavox I-Series](https://us.tobiidynavox.com/pages/td-i-series) - Eye-tracking speech generating devices for people with ALS, cerebral palsy and other conditions that affect speech and movement.
 - [Voiceitt](https://www.voiceitt.com/) - Speech recognition trained on each user's own speech, so people with dysarthria and other non-standard speech can dictate text and control smart devices. Paid subscription.
-- [Widgit symbols](https://www.widgit.com/products/inprint/) - Widgit's symbol set and InPrint software for creating symbol-supported materials.
+
+### AAC symbols and communication boards
+
+- [ARASAAC](https://arasaac.org/) - Aragonese portal of AAC with free pictograms, software and resources for making AAC materials. Pictograms use CC BY-NC-SA 4.0, with attribution and noncommercial reuse requirements.
+- [Boardmaker](https://us.tobiidynavox.com/pages/boardmaker) - Paid Tobii Dynavox software for designing and printing symbol-based communication materials.
+- [Global Symbols](https://globalsymbols.com/) - Free symbol library and board builder with AAC symbol sets localized for different cultures and languages.
+- [Open Board Format](https://www.openboardformat.org/) - Open specification for moving AAC communication boards and linked board sets between applications using OBF and OBZ files, with documentation, validation and conversion tools. Supporting website and tools are open source (MIT).
+- [OpenSymbols](https://www.opensymbols.org/) - Searchable collection of AAC symbol sets for building communication boards. Licenses vary by set, including noncommercial restrictions; check the license for the symbols you use.
+- [ParticiPics](https://www.aphasia.ca/participics/) - Free searchable library of pictographs from the Aphasia Institute for conversations with people who have aphasia. A free Community Hub account is required, and the institute asks for credit in published materials.
+- [Widgit symbols](https://www.widgit.com/products/inprint/) - Paid InPrint software for creating printable materials with Widgit symbols.
 
 ### Cognitive and learning
 
@@ -827,6 +866,7 @@ Augmentative and alternative communication (AAC) apps, devices and resources, vo
 
 - [AbleGamers Charity](https://ablegamers.org/) - Nonprofit that creates opportunities for players with disabilities through grants, custom setups, and the Player Panels program.
 - [Can I Play That?](https://caniplaythat.com/) - Disability-led game accessibility review site, covering new releases with detailed breakdowns of accessibility features.
+- [Eye Gaze Games](https://www.eyegazegames.com/) - Free browser games from SpecialEffect with adjustable target sizes and support for eye tracking, a mouse, a joystick or one or two switches.
 - [Game Accessibility Guidelines](https://gameaccessibilityguidelines.com/) - Straightforward reference for inclusive game design, with actionable guidance for developers.
 - [Makers Making Change](https://www.makersmakingchange.com/) - Open-source assistive switches, joysticks, and accessories designed to work with adaptive controllers, offering affordable and customizable options.
 - [Microsoft Accessible Games Initiative Tags](https://developer.microsoft.com/en-us/games/articles/2025/07/accessible-games-initiative-tags-now-available/) - Accessibility feature tags for Xbox games, letting players know before purchase what accessibility features a game includes.
@@ -844,6 +884,7 @@ Accessible buildings, housing, public spaces and mapping.
 - [ADA Standards for Accessible Design](https://www.ada.gov/law-and-regs/design-standards/) - Department of Justice standards for making buildings and facilities physically accessible.
 - [City of Vaughan Inclusive Design Standards (PDF)](https://www.vaughan.ca/sites/default/files/Vaughan%20IDS_Final%20%28Aug%2010%202020%29.pdf?file-verison=1680739200052) - City of Vaughan's inclusive design standards for municipal buildings and spaces (PDF).
 - [Inclusive Design Standards](https://thekelsey.org/learn-center/design-standards/) - The Kelsey's standards for inclusive housing design, with more than 300 elements covering design and operations.
+- [National Public Toilet Map (Australia)](https://toiletmap.gov.au/) - Free map of public toilets and adult changing facilities, with access features, opening hours and key requirements where reported.
 - [OpenStreetMap: Key:wheelchair](https://wiki.openstreetmap.org/wiki/Key:wheelchair) - OpenStreetMap's tagging guidance for recording wheelchair accessibility of places.
 - [Project Sidewalk](https://projectsidewalk.org/) - University of Washington crowdsourcing tool for mapping sidewalk accessibility problems from street-level imagery. Open source (MIT).
 - [The principles of inclusive design](https://www.designcouncil.org.uk/fileadmin/uploads/dc/Documents/the-principles-of-inclusive-design.pdf) - Design Council and CABE guide (PDF) to inclusive design principles for buildings and places.
