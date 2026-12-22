@@ -493,6 +493,7 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 - [WhisperX](https://github.com/m-bain/whisperx) - Whisper-based transcription with word-level timestamps and speaker labels, useful for tightly timed captions. Open source (BSD-2-Clause).
 - [YouDescribe](https://youdescribe.org/) - Free Smith-Kettlewell service where volunteers add audio description to YouTube videos.
 - [YouTube: add subtitles and captions](https://support.google.com/youtube/answer/2734796) - YouTube's help on uploading, creating and editing captions.
+- [Zip Captions](https://zipcaptions.app) - Live speech-to-text captioning in the browser with a floating Document Picture-in-Picture window, QR-code broadcast rooms for audience devices, and OBS and vMix integration; open source (GPL-3.0), no account required, no analytics, transcripts stay in the browser, and an optional paid Microsoft Azure AI engine covers noisy rooms or browsers without Web Speech support.
 
 ### Data visualization
 
