@@ -386,6 +386,7 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 - [Testing Library ByRole queries](https://testing-library.com/docs/queries/byrole) - Queries controls by role and, when requested, accessible name, helping component tests catch semantic and labeling regressions. Open source (MIT).
 - [Unlighthouse](https://github.com/harlan-zw/unlighthouse) - Crawls a whole site and runs Lighthouse on every page, with a UI for comparing accessibility and other scores across routes; also runs in CI. Open source (MIT).
 - [ux-ui-audit](https://github.com/uxbyissa/ux-ui-audit) - Browser probes that measure WCAG contrast, tap targets and focus-ring contrast, plus an Arabic/RTL engine for plural agreement, bidi hazards and letter-spacing on cursive script. Open source (MIT).
+- [WCAG 2.2 and EU EAA accessibility audit kit](https://github.com/ijuaner/wcag-eaa-accessibility-audit-kit) - Offline, zero-dependency Node.js and Python CLI tools for WCAG 2.2 color contrast checks, mapping axe-core JSON reports to EN 301 549 clauses and Jira CSV, plus manual review checklists and an EU accessibility statement template. Automated mapping covers only machine-checkable issues and does not establish legal conformance; the repository also mentions an optional paid companion browser extension (AuditSeal). Open source (MIT).
 
 ### Linters and static analysis
 
