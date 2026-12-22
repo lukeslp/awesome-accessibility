@@ -697,6 +697,7 @@ Several of these use AI to describe scenes and read text; descriptions can be wr
 - [Telecommunications Relay Service (TRS)](https://www.fcc.gov/consumers/guides/telecommunications-relay-service-trs) - FCC guide to relay services, including TTY, that let deaf, hard-of-hearing and speech-disabled people make phone calls.
 - [Trippi (OSS)](https://github.com/skrylkovs/trippi-oss) - Chrome extension that displays translated captions from browser-tab audio, including meeting calls. Requires your own Deepgram and DeepL API keys; audio and text go to those services, whose limits and charges apply. Open source (MIT).
 - [Video Relay Service (VRS)](https://www.fcc.gov/consumers/guides/video-relay-services) - FCC guide to video relay services, which connect deaf sign language users with hearing people through interpreters.
+- [Wuai](https://wuai.app) - Windows, macOS (Apple silicon) and Android app that generates captions on the device from a video's speech in 100 languages, for videos without captions, and translates them in real time; it works on web pages, video links and local video files opened in the app, not on audio from other apps. No account; captions in the spoken language are free with no time limit, and translation has 30 free minutes per device in the wuai.app downloads, then needs a paid upgrade (a subscription on Google Play). Not open source.
 
 ### Sign languages
 
