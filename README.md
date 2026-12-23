@@ -444,6 +444,7 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 
 Start with headings, reading order and image descriptions in the source document. After exporting, check that they survived the conversion using the PDF or EPUB resources below.
 
+- [Academic PDF citation stripper](https://github.com/LiuZhiXiong/academic-pdf-citation-stripper) - Command-line tool and JavaScript library that cleans extracted academic PDF text for screen readers and text-to-speech by removing running headers, page numbers, inline citations, DOIs and reference lists while keeping a JSON skip report. Open source (MIT).
 - [Accessible Documents Toolkit](https://oit.colorado.gov/standards-policies-guides/guide-to-accessible-web-services/accessible-documents-toolkit) - Colorado Office of Information Technology toolkit for creating accessible documents across formats.
 - [CAST AEM Center](https://aem.cast.org/) - National Center on Accessible Educational Materials, with guidance on creating and acquiring accessible learning materials.
 - [Google Docs accessibility](https://support.google.com/docs/answer/6199477) - Google's guidance on making Docs, Slides, Sheets and videos more accessible, covering alt text, headings, tables, link text and contrast.
