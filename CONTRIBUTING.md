@@ -85,9 +85,9 @@ The list is organized by what people are doing:
 - **Web development** - Guides, component libraries, developer libraries, widgets and overlays
 - **Mobile and native apps** - iOS, Android, Windows, Linux and cross-platform
 - **Testing and auditing** - Methods, browser tools, testing engines, linters, screen reader testing, online scanners
-- **Content and media** - Documents and PDF, plain language, captions and audio description, data visualization, math, email
+- **Content and media** - Documents, PDF, EPUB, plain language, captions and audio description, meetings and presentations, data visualization, math, email and social media
 - **AI and accessibility** - AI in assistive technology, AI tools for builders, research and critique
-- **Assistive technology** - Grouped by access need, from screen readers to AAC
+- **Assistive technology** - Grouped by access need, including screen readers, sign languages, speech and AAC, symbols and communication boards
 - **Gaming**, **Built environment and maps**
 - **Learning** - Courses, certification, books, podcasts, blogs
 - **Community** - Disability organizations, professional communities, events
