@@ -177,7 +177,7 @@ Planning, maturity models, procurement and accessibility statements for organiza
 
 - [AbilityNet beginner's guide to digital accessibility](https://abilitynet.org.uk/resources/digital-accessibility/beginners-guide-digital-accessibility) - UK charity's overview of digital accessibility for organizations, covering audits, testing, training and policy.
 - [Access Declared](https://www.accessdeclared.com/) - Free, no-account checklist for event organizers, speakers and employers to publish which access provisions an event or interview offers, and which it does not.
-- [Accesserty Signal](https://accesserty.com/en/signal) - Chrome and Firefox extension that shows published accessibility certifications and statements for sites in Google and Bing results, and lets people report barriers they encounter.
+- [Accesserty Signal](https://accesserty.com/en/signal/) - Chrome and Firefox extension that shows published accessibility certifications and statements for sites in Google and Bing results, and lets people report barriers they encounter.
 - [Accessibility statement generator (A11y Kit)](https://accessibilite.jalonel.com/en/) - Free, in-browser generator for accessibility statements following the European Accessibility Act Annex V structure, with French (RGAA) and German (BFSG) versions; exports HTML, Markdown and Word and sends no data. It formats your answers and does not test the site.
 - [Barrierefreiheitserklärung generator (Klar Barrierefrei)](https://klar-barrierefrei.de/de/barrierefreiheitserklaerung-generator) - Free generator, in German, of the accessibility statement for services covered by the German BFSG, with sections following Annex 3 of the law; outputs an HTML snippet and plain text. No sign-up; answers are sent to its server to build the text, and the site says they are not stored. It formats your answers and does not test the site; the snippet ends with a removable credit link.
 - [Claren accessibility statement generator](https://claren.fr/outils/generateur-declaration-accessibilite/) - Free generator, in French, of the accessibility statement required by French law on the official RGAA template, with the compliance status computed from audit results. No sign-up; nothing is sent to a server.
@@ -186,7 +186,7 @@ Planning, maturity models, procurement and accessibility statements for organiza
 - [Microsoft Accessibility Evolution Model](https://blogs.microsoft.com/accessibility/accessibility-evolution-model/) - Microsoft's model for describing how mature an organization's accessibility practice is, and what the next stage looks like.
 - [Planning and managing web accessibility](https://www.w3.org/WAI/planning/) - W3C guidance on starting, planning, implementing and sustaining an organizational accessibility program.
 - [Sample accessibility statement (GOV.UK)](https://www.gov.uk/government/publications/sample-accessibility-statement) - UK government template for a public sector accessibility statement, with guidance on each section; a useful model in any sector.
-- [Voluntary Product Accessibility Template (VPAT)](https://www.itic.org/policy/accessibility/vpat) - ITI's template for Accessibility Conformance Reports, with editions for Section 508, EN 301 549, WCAG and an international edition combining them.
+- [Voluntary Product Accessibility Template (VPAT)](https://www.itic.org/voluntary-product-accessibility-template-vpat/) - ITI's template for Accessibility Conformance Reports, with editions for Section 508, EN 301 549, WCAG and an international edition combining them.
 - [W3C Accessibility Maturity Model](https://www.w3.org/TR/maturity-model/) - W3C Group Note (November 2025) for assessing and improving the maturity of an organization's accessibility program.
 
 ## Inclusive design
@@ -220,7 +220,7 @@ Planning, maturity models, procurement and accessibility statements for organiza
 - [Accessible Palette](https://accessiblepalette.com/) - Tool for creating color systems with consistent lightness and predictable contrast between shades.
 - [Color Vision Labs Simulator & Filter](https://colorvisionlabs.com/color-blind-filter) - Free browser-based color blindness simulator (protan, deutan, tritan, with adjustable severity including partial forms) for live camera or photos, plus a daltonization assist mode. Runs entirely client-side, no signup.
 - [Coloring for Colorblindness](https://davidmathlogic.com/colorblind/) - David Nichols' interactive tool for checking how a palette looks to people with color vision deficiencies.
-- [Colour Contrast Analyser](https://vispero.com/color-contrast-checker/) - Free desktop app from Vispero for checking color contrast against WCAG, with an eyedropper for any pixel on screen.
+- [Colour Contrast Analyser](https://vispero.com/colour-contrast-analyser/) - Free desktop app from Vispero for checking color contrast against WCAG, with an eyedropper for any pixel on screen.
 - [Colour contrast grid](https://maniruzzamanjubayer.com/tools/color-contrast-grid) - Free browser tool that scores every text and background pair in a palette against WCAG 2.2 contrast thresholds, previews each pair in real UI and suggests the nearest passing colour. Runs client-side with no account.
 - [DESIGN.md & WCAG 2.2 Focus Builder](https://sheydin.com/tools/design-md) - Free browser tool that checks text contrast, control borders, focus rings on two backgrounds and target size against WCAG 2.2 AA criteria. It reports focus ring geometry separately under Focus Appearance (2.4.13, AAA) and exports design tokens without an account.
 - [Huetone](https://huetone.ardov.me/) - Tool for building accessible color palettes in the LCH color space, with contrast checks across the palette. Open source.
@@ -260,7 +260,7 @@ Planning, maturity models, procurement and accessibility statements for organiza
 - [Ark UI](https://ark-ui.com) - Headless, accessible components for React, Vue, Solid and Svelte, built on Zag.js state machines from the Chakra UI team. Open source (MIT).
 - [Base UI](https://base-ui.com) - Headless React components from the MUI team, with focus management and ARIA handled for you. Open source (MIT).
 - [Bits UI](https://bits-ui.com) - Headless, accessible component primitives for Svelte 5. Open source (MIT).
-- [Carbon: accessibility](https://carbondesignsystem.com/guidelines/accessibility/overview/) - IBM Carbon's accessibility guidelines, with per-component notes on keyboard and screen reader behavior.
+- [Carbon: accessibility](https://www.carbondesignsystem.com/building-blocks/foundations/accessibility/overview) - IBM Carbon's accessibility guidelines, with per-component notes on keyboard and screen reader behavior.
 - [Cauldron](https://cauldron.dequelabs.com/) - Deque's design system, with React components and CSS built and documented with accessibility as the primary requirement. Open source (MPL-2.0).
 - [Chakra UI](https://chakra-ui.com/) - React component library with WAI-ARIA support built into its components. Open source (MIT).
 - [GOV.UK Frontend](https://frontend.design-system.service.gov.uk/) - Code for the GOV.UK Design System, whose components are researched with users and tested with assistive technologies; its [accessibility page](https://design-system.service.gov.uk/accessibility/) records how each component is tested and its known issues. Open source (MIT).
@@ -309,14 +309,14 @@ Screen readers built into phones, such as VoiceOver and TalkBack, are listed und
 - [Mobile app accessibility checklist](https://shahidhussain.dev/blog/mobile-app-accessibility-checklist/) - Checks for iPhone, Android and Flutter apps covering screen readers, text size, contrast, touch targets, motion and forms, with the WCAG 2.2 criteria that apply to apps and how to test them. Free to read, no account; the author sells app audits.
 - [Qt accessibility](https://doc.qt.io/qt-6/accessible.html) - Free official guide to accessible Qt applications, covering keyboard interaction, scalable interfaces, system colors and exposing standard and custom controls to platform accessibility APIs.
 - [React Native accessibility](https://reactnative.dev/docs/accessibility) - Official guide to React Native's accessibility props, roles, actions and screen reader APIs on iOS and Android.
-- [React Native Testing Library](https://oss.callstack.com/react-native-testing-library) - Component testing for React Native with role and accessible-name queries, encouraging tests that interact the way assistive technology users do. Open source (MIT).
+- [React Native Testing Library](https://oss.callstack.com/react-native-testing-library/) - Component testing for React Native with role and accessible-name queries, encouraging tests that interact the way assistive technology users do. Open source (MIT).
 
 ### iOS and Apple platforms
 
 - [Accessibility Inspector](https://developer.apple.com/documentation/accessibility/accessibility-inspector) - Tool bundled with Xcode for inspecting the accessibility properties of iOS and macOS apps, running audits and simulating VoiceOver navigation.
 - [Accessibility Nutrition Labels](https://developer.apple.com/help/app-store-connect/manage-app-accessibility/overview-of-accessibility-nutrition-labels) - App Store Connect guide to declaring which accessibility features an app supports, shown on its App Store page.
 - [AccessibilitySnapshot](https://github.com/cashapp/AccessibilitySnapshot) - Regression testing library for iOS that records accessibility elements, descriptions and activation points alongside interface screenshots. Complements testing with VoiceOver; snapshot coverage differs between UIKit and SwiftUI. Open source (Apache-2.0).
-- [Apple Developer: accessibility](https://developer.apple.com/accessibility/) - Apple's hub for accessibility APIs, documentation and WWDC sessions for UIKit, SwiftUI and AppKit.
+- [Apple Developer: accessibility](https://developer.apple.com/documentation/accessibility) - Apple's hub for accessibility APIs, documentation and WWDC sessions for UIKit, SwiftUI and AppKit.
 - [Apple Human Interface Guidelines: accessibility](https://developer.apple.com/design/human-interface-guidelines/accessibility) - Apple's design guidance for VoiceOver, Dynamic Type, contrast, motion and other accessibility features across its platforms.
 - [Perform accessibility audits for your app](https://developer.apple.com/videos/play/wwdc2023/10035/) - WWDC session on performAccessibilityAudit(), which runs automated accessibility audits inside XCTest UI tests.
 
@@ -357,10 +357,10 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 
 ### Browser extensions and in-page checkers
 
-- [Accesserty DevCheck](https://accesserty.com/en/devcheck) - Browser extension for Chrome, Edge and Firefox that runs axe-core scans locally and adds a focus-path view, a 400% reflow check, vision and motor simulations, and structure checks for local PDFs. Free with no paid plan and closed source; an optional check sends sampled page content to Google Gemini.
+- [Accesserty DevCheck](https://accesserty.com/en/devcheck/) - Browser extension for Chrome, Edge and Firefox that runs axe-core scans locally and adds a focus-path view, a 400% reflow check, vision and motor simulations, and structure checks for local PDFs. Free with no paid plan and closed source; an optional check sends sampled page content to Google Gemini.
 - [Accessibility bookmarklets](https://pauljadam.com/bookmarklets/) - Paul J. Adam's bookmarklets that reveal headings, landmarks, ARIA, alt text and focus order on any page, including in mobile browsers.
 - [Accessibility Insights](https://accessibilityinsights.io/) - Microsoft's free tools for web and Windows apps, with automated checks, a tab-stop visualizer and guided manual assessments for WCAG. Open source (MIT).
-- [ANDI](https://www.ssa.gov/accessibility/andi/help/install.html) - Free U.S. Social Security Administration bookmarklet for inspecting programmatic accessible names, descriptions and accessibility issues; used in Trusted Tester, with a [Section508.gov testing guide](https://www.section508.gov/test/web-software/). Its output can differ from screen readers, and it cannot inspect Shadow DOM.
+- [ANDI](https://www.ssa.gov/accessibility/andi/help/install.html) - Free U.S. Social Security Administration bookmarklet for inspecting programmatic accessible names, descriptions and accessibility issues; used in Trusted Tester, with a [Section508.gov testing guide](https://www.section508.gov/tools/tools-for-testing-ict/). Its output can differ from screen readers, and it cannot inspect Shadow DOM.
 - [ARC Toolkit](https://chromewebstore.google.com/detail/arc-toolkit/chdkkkccnlfncngelccgbgfmjebmkmce) - Vispero's Chrome extension for accessibility testing, with WCAG issue reporting and remediation guidance.
 - [Astro dev toolbar audits](https://docs.astro.build/en/guides/dev-toolbar/) - Astro's development toolbar runs built-in accessibility audits on the page you're working on and highlights failing elements in place.
 - [axe DevTools browser extension](https://www.deque.com/axe/devtools/extension/) - Deque's browser extension for Chrome, Firefox and Edge that scans pages with axe-core; the free tier covers automated checks.
@@ -395,7 +395,7 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 - [QualWeb](https://github.com/qualweb/qualweb) - University of Lisbon evaluation engine that runs W3C ACT rules, WCAG techniques and best-practice checks from a command line or Node API. Open source (ISC).
 - [Sa11y (Salesforce)](https://github.com/salesforce/sa11y) - Salesforce's axe-core wrappers with a toBeAccessible() matcher for Jest and Vitest and an API for WebdriverIO; a different project from the Sa11y content checker. Open source (BSD-3-Clause).
 - [Storybook accessibility addon](https://storybook.js.org/docs/writing-tests/accessibility-testing) - Runs axe-core on each story in Storybook and can run the same checks in CI. Open source (MIT).
-- [Testing Library ByRole queries](https://testing-library.com/docs/queries/byrole) - Queries controls by role and, when requested, accessible name, helping component tests catch semantic and labeling regressions. Open source (MIT).
+- [Testing Library ByRole queries](https://testing-library.com/docs/queries/byrole/) - Queries controls by role and, when requested, accessible name, helping component tests catch semantic and labeling regressions. Open source (MIT).
 - [Unlighthouse](https://github.com/harlan-zw/unlighthouse) - Crawls a whole site and runs Lighthouse on every page, with a UI for comparing accessibility and other scores across routes; also runs in CI. Open source (MIT).
 - [ux-ui-audit](https://github.com/uxbyissa/ux-ui-audit) - Browser probes that measure WCAG contrast, tap targets and focus-ring contrast, plus an Arabic/RTL engine for plural agreement, bidi hazards and letter-spacing on cursive script. Open source (MIT).
 - [verapdf-ada-ci](https://github.com/validpdfua/verapdf-ada-ci) - Zero-dependency Node.js CLI and GitHub Action that gates pull requests on ISO 14289-1 (PDF/UA-1) conformance with veraPDF and writes clause-level Markdown step summaries; checks machine-testable PDF syntax only and does not replace manual screen reader testing. Open source (MIT).
@@ -447,13 +447,13 @@ Start with headings, reading order and image descriptions in the source document
 - [Accessible Documents Toolkit](https://oit.colorado.gov/standards-policies-guides/guide-to-accessible-web-services/accessible-documents-toolkit) - Colorado Office of Information Technology toolkit for creating accessible documents across formats.
 - [CAST AEM Center](https://aem.cast.org/) - National Center on Accessible Educational Materials, with guidance on creating and acquiring accessible learning materials.
 - [Google Docs accessibility](https://support.google.com/docs/answer/6199477) - Google's guidance on making Docs, Slides, Sheets and videos more accessible, covering alt text, headings, tables, link text and contrast.
-- [Microsoft Office Accessibility Checker](https://support.microsoft.com/office/improve-accessibility-with-the-accessibility-checker-a16f6de0-2f39-4a2b-8bd8-5ad801426c7f) - Microsoft's guide to the built-in checker in Word, Excel, PowerPoint, Outlook and OneNote, with an explanation of each rule.
+- [Microsoft Office Accessibility Checker](https://support.microsoft.com/en-us/accessibility/office-accessibility/improve-accessibility-with-the-accessibility-checker) - Microsoft's guide to the built-in checker in Word, Excel, PowerPoint, Outlook and OneNote, with an explanation of each rule.
 - [Section508.gov: create accessible documents](https://www.section508.gov/create/documents/) - Guides to creating accessible Word, PowerPoint, Excel and PDF documents that conform to the Revised 508 Standards, including a [PDF guide](https://www.section508.gov/create/pdfs/) with a video series on Acrobat.
 - [WebAIM: Microsoft Word](https://webaim.org/techniques/word/) - WebAIM's guide to accessible Word documents and exporting them to tagged PDF.
 
 ### PDF creation and testing
 
-- [Adobe Acrobat: create and verify PDF accessibility](https://helpx.adobe.com/acrobat/using/create-verify-pdf-accessibility.html) - Adobe's reference for the accessibility check, reading order tool and related features in Acrobat Pro (commercial).
+- [Adobe Acrobat: create and verify PDF accessibility](https://helpx.adobe.com/acrobat/desktop/make-pdfs-accessible/create-and-check-accessible-pdfs/create-verify-pdf-accessibility.html) - Adobe's reference for the accessibility check, reading order tool and related features in Acrobat Pro (commercial).
 - [Doc Remediator](https://docremediator.com/) - Free web tool that repairs tags, headings, tables, lists, links and reading order in PDF and Word files, then checks PDFs against PDF/UA-1. AI alt text suggestions can be wrong, so the tool asks you to review them. No account needed; uploads are deleted after a day. Not open source.
 - [ISO 14289-2 (PDF/UA-2)](https://www.iso.org/standard/82278.html) - ISO standard, published 2024, for accessible PDF documents built on PDF 2.0.
 - [LaTeX Tagged PDF Project](https://tagging-project.latex-project.org/) - The LaTeX Project's hub for producing tagged, PDF/UA-2 PDFs from LaTeX (TeX Live 2025 or later), with usage guides and the tagging status of over 1,000 packages. Overleaf's [step-by-step guide](https://docs.overleaf.com/writing-and-editing/creating-accessible-pdfs) covers automatic tagging and alt text.
@@ -546,7 +546,7 @@ Start with headings, reading order and image descriptions in the source document
 - [Astronify](https://github.com/spacetelescope/astronify) - Space Telescope Science Institute package that turns astronomical data series, such as light curves, into sound. Open source (BSD-3-Clause).
 - [Desmos accessibility](https://www.desmos.com/accessibility) - Accessibility features of the free Desmos graphing calculator, including audio trace, braille and screen reader support.
 - [LaTeXML](https://math.nist.gov/~BMiller/LaTeXML/) - NIST's LaTeX to XML and HTML converter, used by arXiv to produce accessible HTML versions of papers. Public domain.
-- [MathCAT](https://nsoiffer.github.io/MathCAT/) - Library that converts MathML into speech, braille (Nemeth, UEB and others) and navigation commands, used in NVDA through an add-on. Open source (MIT).
+- [MathCAT](https://daisy.github.io/MathCAT/) - Library that converts MathML into speech, braille (Nemeth, UEB and others) and navigation commands, used in NVDA through an add-on. Open source (MIT).
 - [MathJax](https://www.mathjax.org/) - JavaScript display engine for LaTeX, MathML and AsciiMath with speech, braille and interactive exploration of expressions. Open source (Apache-2.0).
 - [MathLive](https://github.com/arnog/mathlive) - Web component for entering and editing math with a physical or on-screen keyboard, producing LaTeX and MathML, with speech output. Open source (MIT).
 - [MathML Core](https://www.w3.org/TR/mathml-core/) - W3C specification for the core of MathML, now rendered natively by Chromium, Firefox and Safari so equations reach assistive technology as math.
@@ -708,7 +708,7 @@ Several of these use AI to describe scenes and read text; descriptions can be wr
 - [Narrata](https://github.com/Kernel-Hunter/narrata) - Web app that reads PDFs, EPUBs, web pages and pasted text aloud with a natural voice running in the browser, highlighting each word as it is spoken. Offers the OpenDyslexic font and adjustable speed, works offline after a one-time voice download, and text and files stay on the device; English voices only. A Chrome extension is also available, installed manually from the releases page (it is not on the Chrome Web Store). Open source (MIT, voice models carry their own licenses).
 - [National Library Service for the Blind and Print Disabled](https://www.loc.gov/nls/) - Free Library of Congress service that lends braille and talking books, players and downloads to eligible readers in the United States.
 - [OneStep Reader](https://www.pro.sensotec.com/) - Mobile OCR app, formerly KNFB Reader, that photographs printed text and reads it aloud or sends it to a braille display; now developed by Sensotec.
-- [Read Aloud](https://github.com/ken107/read-aloud) - Chrome and Firefox extension that reads web pages aloud, with keyboard playback controls, adjustable speech and text highlighting. Built-in browser voices are free; some cloud voices cost extra. Open source (MIT).
+- [Read Aloud](https://github.com/Read-Aloud/read-aloud) - Chrome and Firefox extension that reads web pages aloud, with keyboard playback controls, adjustable speech and text highlighting. Built-in browser voices are free; some cloud voices cost extra. Open source (MIT).
 - [Reading mode (Android)](https://play.google.com/store/apps/details?id=com.google.android.accessibility.reader) - Free Google app that strips clutter from articles and apps and reads text aloud, with adjustable font, contrast and speech.
 - [Reshu PDF Reader](https://srstudio.dpdns.org/apps/reshu/) - Free, ad-free Android app from SR Studio that reads text PDFs aloud in Hindi, Urdu, English and Punjabi with TalkBack, with on-device OCR for scanned and printed pages. Not open source. Sideloaded from a direct APK download (not on Google Play) and still a public pre-release; Punjabi and Urdu speech depend on installed voices.
 - [SpeakCove](https://speakcove.com/text-to-speech) - Free web reader that reads PDF, EPUB and Word files, scanned pages and pasted text aloud and highlights the sentence being read. The voices and OCR run in the browser, so files and pasted text are not uploaded (a pasted link is fetched through its server), and no account is needed. The neural voices need WebGPU (current Chrome, Edge or Safari); other browsers fall back to the system voice. Not open source; the companion mobile app has a paid unlock.
@@ -718,7 +718,7 @@ Several of these use AI to describe scenes and read text; descriptions can be wr
 
 ### Navigation and wayfinding
 
-- [GoodMaps](https://goodmaps.com/) - Navigation app with turn-by-turn directions inside mapped venues such as transit stations, airports and campuses.
+- [GoodMaps](https://www.goodmaps.com/) - Navigation app with turn-by-turn directions inside mapped venues such as transit stations, airports and campuses.
 - [Lazarillo](https://play.google.com/store/apps/details?hl=en&id=com.lazarillo) - Free GPS app for blind and low-vision people on Android and [iOS](https://apps.apple.com/us/app/lazarillo-accessible-gps/id1139331874), with audio announcements of nearby places, streets and transit stops.
 - [NaviLens](https://www.navilens.com/) - Free app that reads high-contrast codes on transit, signs and products from several meters away, telling blind and low-vision people where they are and what is nearby.
 - [Soundscape by Scottish Tech Army](https://sta.ngo/soundscapeapp) - Free continuation of Microsoft Soundscape from a volunteer group that closely matches the original iPhone app, with an Android version in beta.
@@ -727,7 +727,7 @@ Several of these use AI to describe scenes and read text; descriptions can be wr
 
 ### Deaf and hard of hearing
 
-- [Apple hearing accessibility](https://www.apple.com/accessibility/hearing/) - Overview of Live Captions, Sound Recognition, Live Listen, hearing aid support and the hearing aid feature on AirPods Pro.
+- [Apple hearing accessibility](https://www.apple.com/accessibility/features/?hearing) - Overview of Live Captions, Sound Recognition, Live Listen, hearing aid support and the hearing aid feature on AirPods Pro.
 - [Auracast broadcast audio](https://www.bluetooth.com/auracast/) - Bluetooth LE Audio broadcast standard that lets compatible hearing aids, cochlear implant processors and earbuds receive audio directly from venues and TVs.
 - [Ava](https://www.ava.me/) - Live captioning for in-person group conversations and video meetings, with speaker identification; free tier and paid plans.
 - [Center for Hearing Access](https://centerforhearingaccess.org/) - Advocacy group that explains hearing loops, telecoils and Auracast broadcast audio, and helps people request assistive listening under the ADA.
@@ -762,7 +762,7 @@ Several of these use AI to describe scenes and read text; descriptions can be wr
 ### Motor and alternative input
 
 - [AbleNet switches](https://www.ablenetinc.com/switches/) - Switches activated by buttons, joysticks, sip-and-puff and other methods for people with limited movement.
-- [Apple mobility accessibility](https://www.apple.com/accessibility/mobility/) - Overview of Voice Control, Switch Control, AssistiveTouch and Eye Tracking, which controls iPhone and iPad with the eyes using the front camera.
+- [Apple mobility accessibility](https://www.apple.com/accessibility/features/?mobility) - Overview of Voice Control, Switch Control, AssistiveTouch and Eye Tracking, which controls iPhone and iPad with the eyes using the front camera.
 - [AsTeRICS](https://www.asterics.eu/) - Graphical construction kit for combining switches, eye trackers, cameras and other sensors into computer and environmental control systems. Free and open source; MIT or GPL-3.0 with exceptions depending on plugins.
 - [Clickless](https://github.com/smresponsibilities/clickless) - Controls the desktop mouse pointer with keyboard-driven target grids and directional movement, for people who can operate a keyboard but not a physical mouse. Free and open source (MIT OR Apache-2.0), with prebuilt binaries for Windows; the macOS and Linux (X11) builds are experimental.
 - [Enable Viacam](https://eviacam.crea-si.com/) - Webcam head mouse for Windows and Linux that moves the pointer with head movements and clicks by dwelling. Open source (GPL-3.0).
@@ -793,7 +793,7 @@ Several of these use AI to describe scenes and read text; descriptions can be wr
 - [TuxTalk](https://github.com/ronb1964/TuxTalk) - Free offline dictation for Linux on Wayland and X11, with hold-to-talk and a hands-free mode that stops on silence; experimental features add voice control of windows, apps and the mouse. Speech recognition (Parakeet or Whisper) runs on the computer after a one-time model download. Open source (MIT).
 - [Vocalinux](https://github.com/VocaHQ/vocalinux) - Free offline voice dictation for Linux desktops. Local speech recognition (whisper.cpp, Whisper, or VOSK) types into any app on X11 and Wayland; useful for RSI, limited typing, and privacy-sensitive workflows.
 - [Voice Access (Android)](https://support.google.com/accessibility/android/answer/6151843) - Built-in Android app for controlling a device by voice.
-- [Voice Access (Windows)](https://support.microsoft.com/en-us/topic/get-started-with-voice-access-bd2aa2dc-46c2-486c-93ae-3d75f7d053a4) - Built-in Windows 11 feature for controlling the computer and dictating text by voice, offline; it replaces Windows Speech Recognition.
+- [Voice Access (Windows)](https://support.microsoft.com/en-us/accessibility/windows/voice-access/get-started-with-voice-access) - Built-in Windows 11 feature for controlling the computer and dictating text by voice, offline; it replaces Windows Speech Recognition.
 - [Voice Control (Apple)](https://support.apple.com/guide/iphone/use-voice-control-iph2c21a3c88/ios) - Built-in voice control for macOS, iOS and iPadOS.
 - [Voltip](https://github.com/sunerpy/voltip) - Push-to-talk dictation for Windows, macOS, Linux and Android that types speech at the cursor in any app; one hotkey, a single key or a mouse button starts it, and a paired phone can act as the computer's microphone. On-device models keep audio on the computer, while the default built-in service and optional cloud providers receive the audio, and third-party providers may charge. Open source (AGPL-3.0).
 - [VoxScribe](https://github.com/ahmedhmam1994/voxscribe-ai-voice-dictation) - Free dictation for Windows and Android that types speech at the cursor in any app. On Windows, hold a key to talk, or press once to start and once to stop so no key has to stay held down; spoken commands add punctuation and remove the last dictation. Speech recognition (Whisper on Windows, Granite or Nemotron on Android) runs on the device after a one-time model download, with no account, and audio is never uploaded. Anonymous usage pings can be turned off in Settings. The Android app is installed from an APK on the releases page (it is not on Google Play). An optional one-time Pro upgrade ($39) adds extra features. Open source (MIT).
@@ -807,7 +807,7 @@ Augmentative and alternative communication (AAC) apps, devices and resources, vo
 
 - [AAC Board AI](https://github.com/shayc/aac-board-ai) - Free AAC web app for symbol-based communication that runs with no account or server, with keyboard navigation, one- or two-switch scanning, 35 interface languages and Open Board Format import and export. Boards cannot be edited in the app, and the optional on-device sentence suggestions need experimental flags in desktop Chrome or Edge. Open source (MIT).
 - [AAC Institute](https://aacinstitute.org/) - Evidence-based information on AAC for clinical practice, research and education.
-- [AAC Language Lab](https://aaclanguagelab.com) - PRC-Saltillo's language development resources for AAC users and support teams; the company also has a [resource library for families and caregivers](https://www.prc-saltillo.com/caregivers).
+- [AAC Language Lab](https://aaclanguagelab.com) - PRC-Saltillo's language development resources for AAC users and support teams; the company also has a [resource library for families and caregivers](https://prc-saltillo.com/caregivers).
 - [AAC: Low-Cost Voice & Gesture Recognition](https://github.com/wilmerjoseperezorozco-dev/aac-voz-gestos-bajo-costo) - Research prototype that trains a personal voice and gesture classifier from as few as 10 samples per word, for people with motor speech disorders such as dysarthria and apraxia. Works offline with no special hardware. Open source (MIT).
 - [Accent AAC Devices](https://prc-saltillo.com/device/accent) - PRC-Saltillo speech generating devices with touch, switch, head and eye tracking access, including Unity and LAMP Words for Life vocabularies.
 - [ASHA: augmentative and alternative communication](https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/) - American Speech-Language-Hearing Association practice portal on AAC assessment and intervention.
@@ -907,14 +907,14 @@ Accessible buildings, housing, public spaces and mapping.
 ### Courses and training
 
 - [A11y Collective](https://www.a11y-collective.com/) - Online web accessibility courses for designers, developers and content creators, with a free introductory course.
-- [Accessible and inclusive design patterns](https://www.ixdf.org/master-classes/accessible-and-inclusive-design-patterns) - Interaction Design Foundation master class by Vitaly Friedman on design guidelines and patterns for inclusive, accessible design.
+- [Accessible and inclusive design patterns](https://ixdf.org/master-classes/accessible-and-inclusive-design-patterns) - Interaction Design Foundation master class by Vitaly Friedman on design guidelines and patterns for inclusive, accessible design.
 - [Accessible Campus educator's toolkit](https://accessiblecampus.ca/tools-resources/educators-tool-kit/) - Ontario guidelines and tips for making courses and teaching more accessible.
 - [Deque University](https://dequeuniversity.com/) - Deque's online courses on web accessibility, WCAG, ARIA and accessible documents. Free for people with disabilities.
 - [Digital Accessibility Foundations](https://www.w3.org/WAI/courses/foundations-course/) - Free, self-paced W3C WAI course on edX for technical and non-technical learners, with an optional paid certificate.
 - [eCampusOntario digital accessibility resources](https://accessibility.ecampusontario.ca/accessibility/resources/) - Repository of digital accessibility resources for educators.
 - [Microsoft Learn: Accessibility Fundamentals](https://learn.microsoft.com/training/paths/accessibility-fundamental/) - Free learning path of about three hours covering disability and assistive technology, WCAG principles, accessible Microsoft 365 content and testing.
 - [Section508.gov accessibility training](https://www.section508.gov/training/) - Free U.S. government courses, tools and events on Section 508, procurement, testing and accessible content.
-- [Teach Access](https://teachaccess.org/) - Collaboration between universities and tech companies that helps teach accessibility in higher education, with free curriculum resources.
+- [Teach Access](https://www.teachaccess.org/) - Collaboration between universities and tech companies that helps teach accessibility in higher education, with free curriculum resources.
 - [web.dev: Learn Accessibility](https://web.dev/learn/accessibility) - Free course by Carie Fisher on Google's web.dev covering ARIA, structure, focus, color, forms, media and testing, with a short assessment per module.
 - [WebAIM Accessibility Training](https://webaim.org/services/training/) - Paid live online training from WebAIM on accessibility principles and techniques; its free articles are listed under Start here.
 
@@ -988,7 +988,7 @@ Organizations run by, or representing, disabled people.
 - [Inclusion International](https://inclusion-international.org/) - Global network of people with intellectual disabilities and their families.
 - [International Disability Alliance](https://www.internationaldisabilityalliance.org/) - Global alliance of organizations of persons with disabilities that engages with the UN on implementing the CRPD.
 - [Knowbility](https://knowbility.org/) - Nonprofit working to make technology accessible to people with disabilities, through training, testing and events.
-- [National Association of the Deaf](https://www.nad.org/) - Civil rights organization of, by and for deaf and hard-of-hearing people in the United States.
+- [National Association of the Deaf](https://nad.org/) - Civil rights organization of, by and for deaf and hard-of-hearing people in the United States.
 - [National Council on Independent Living](https://ncil.org/) - Cross-disability membership organization representing Centers for Independent Living in the United States.
 - [National Disability Rights Network](https://www.ndrn.org/) - Membership organization for the Protection and Advocacy Systems and Client Assistance Programs in each U.S. state and territory.
 - [National Federation of the Blind](https://nfb.org/) - Largest organization of blind people in the United States.
@@ -996,7 +996,7 @@ Organizations run by, or representing, disabled people.
 - [People with Disability Australia](https://pwd.org.au/) - Australian cross-disability rights organization led by people with disability.
 - [RNIB](https://www.rnib.org.uk/) - UK charity supporting blind and partially sighted people.
 - [Sightsavers](https://www.sightsavers.org/) - International organization working to eliminate avoidable blindness and advance disability rights.
-- [Sins Invalid](https://www.sinsinvalid.org/) - Disability justice performance project and collective led by disabled people of color.
+- [Sins Invalid](https://sinsinvalid.org/) - Disability justice performance project and collective led by disabled people of color.
 - [The Arc](https://thearc.org/) - Promotes and protects the human rights of people with intellectual and developmental disabilities.
 - [Vestibular Disorders Association](https://vestibular.org/) - Patient organization for people with vestibular disorders, with information on motion triggers that matters for animation and reduced-motion design.
 - [Vision Australia](https://www.visionaustralia.org/) - Australia's largest provider of blindness and low vision services.
@@ -1021,7 +1021,7 @@ Organizations run by, or representing, disabled people.
 - [Closing The Gap Assistive Technology Conference](https://www.closingthegap.com/) - Assistive technology conference and professional development platform.
 - [CSUN Assistive Technology Conference](https://www.csun.edu/cod/conference) - Annual conference on assistive technology research and practice, held by California State University, Northridge.
 - [DigitalA11Y: accessibility conferences and events](https://www.digitala11y.com/accessibility-conferences-events/) - Curated list of accessibility conferences, events and meetups.
-- [Disability:IN Global Conference & Expo](https://disabilityin.org/conference) - Global corporate disability inclusion conference.
+- [Disability:IN Global Conference & Expo](https://www.disabilityin.org/conference) - Global corporate disability inclusion conference.
 - [Global Accessibility Awareness Day](https://accessibility.day/) - Annual day, on the third Thursday of May, for talking, thinking and learning about digital access and inclusion.
 - [IAAP accessibility conferences](https://www.accessibilityassociation.org/event-category/a1AIV00000IFhyn2AD/accessibility-conferences) - Dated calendar of accessibility and assistive technology conferences kept by the International Association of Accessibility Professionals, split into upcoming and past events with a short description of each.
 - [Inclusive Design 24](https://inclusivedesign24.org/) - Free 24-hour online event on inclusive design, with past talks available to watch.
