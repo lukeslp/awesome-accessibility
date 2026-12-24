@@ -641,6 +641,7 @@ Grouped by access need. Each tool appears once, in its main group; many serve mo
 ### Text-to-speech engines
 
 - [eSpeak NG](https://github.com/espeak-ng/espeak-ng) - Compact speech synthesizer for more than 100 languages that stays clear at very high speech rates, favored by many screen reader users and shipped with NVDA. Open source (GPL-3.0).
+- [KittenTTS](https://github.com/KittenML/KittenTTS) - Lightweight open-source text-to-speech models that run on CPU without a GPU, with an OpenAI-compatible API. Open source (Apache-2.0).
 - [Piper](https://github.com/OHF-Voice/piper1-gpl) - Fast neural text-to-speech that runs offline on modest hardware such as a Raspberry Pi, with voices in many languages. Open source (GPL-3.0).
 - [RHVoice](https://github.com/RHVoice/RHVoice) - Multilingual speech synthesizer with voices for languages often poorly served by commercial engines; works with NVDA, Linux and Android. Open source (LGPL-2.1).
 - [Speech Dispatcher](https://github.com/brailcom/speechd) - Common speech server for Linux that lets screen readers such as Orca and Fenrir use any installed synthesizer. Open source (GPL-2.0).
