@@ -367,6 +367,7 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 - [BEARS](https://wordpress.org/plugins/bears-accessibility/) - WordPress plugin that checks content in the block editor as authors write (alt text, link text, headings, tables, contrast, language of parts) and offers fixes that apply only after the author approves a preview, keeping empty alt text on decorative images. Optional AI suggestions use the site's own AI provider, so model API costs apply and suggestions can be wrong. Open source (GPL-2.0-or-later).
 - [Chrome DevTools accessibility reference](https://developer.chrome.com/docs/devtools/accessibility/reference) - Guide to Chrome's built-in accessibility tools: the full accessibility tree, computed ARIA properties, contrast checks and vision deficiency emulation.
 - [Editoria11y](https://editoria11y.princeton.edu/) - Princeton-built content accessibility checker that runs automatically on page load, flagging issues like missing alt text and heading structure problems.
+- [EU Compliance X-Ray](https://github.com/Liebreich-Software/eu-compliance-xray-extension) - Zero-egress Chrome/Edge/Firefox MV3 extension for local WCAG 2.2 AA, EN 301 549, German BFSG (EAA), and GDPR checks. Open source (MIT).
 - [Firefox Accessibility Inspector](https://source.firefox.dev/docs/devtools-user/accessibility_inspector/) - Built into Firefox DevTools: shows the accessibility tree, checks contrast and keyboard focus, simulates color vision deficiencies and overlays tab order.
 - [knobs](https://knobs.dev/) - Chrome extension and npm package that shows the current page with reduced motion, more contrast, larger text, dark mode or a color vision deficiency filter, to check a layout with those settings by hand. Free and open source (MIT).
 - [Landmarks](https://matatk.agrip.org.uk/landmarks/) - Browser extension for Firefox, Chrome and Edge that lists and navigates a page's landmarks and headings from the keyboard. Open source (MIT).
@@ -374,7 +375,6 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 - [RGAA Audit](https://github.com/Stan69000/rgaa-audit) - Chrome extension and Playwright command-line tool that pre-audit pages against RGAA 4.1.2, the French standard based on WCAG 2.1, with keyboard, zoom and reflow simulations and HTML, JSON and CSV reports. A starting point before a human audit, not a conformity claim. Open source (MIT).
 - [Sa11y](https://sa11y.netlify.app/) - Accessibility quality assurance tool that visually highlights issues directly on the page, designed for content authors and editors.
 - [WAVE](https://wave.webaim.org/) - WebAIM's evaluation tool, available as a browser extension and online, that shows issues in place on the page.
-- [EU Compliance X-Ray](https://github.com/Liebreich-Software/eu-compliance-xray-extension) - Zero-egress Chrome/Edge/Firefox MV3 extension for local WCAG 2.2 AA, EN 301 549, German BFSG (EAA), and GDPR checks.
 
 ### Testing engines and CI
 
