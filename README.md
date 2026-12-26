@@ -143,7 +143,7 @@ Official sources first. Laws change; check the date on anything you rely on.
 ### Europe
 
 - [AccessibleEU](https://accessible-eu-centre.ec.europa.eu/index_en) - The European Commission's accessibility resource centre, with guidance, training and a knowledge base on EU accessibility law.
-- [Directive (EU) 2019/882](https://eur-lex.europa.eu/eli/dir/2019/882/oj) - Official text of the European Accessibility Act, the primary source behind each member state's national law.
+- [Directive (EU) 2019/882](https://publications.europa.eu/resource/cellar/6eb3ceb5-8905-11e9-9369-01aa75ed71a1.0006.03/DOC_1) - Official English text of the European Accessibility Act, including its annexes, in plain HTML from the EU Publications Office.
 - [EAA National Transposition by Member State](https://yakupefecaliskann.github.io/annex-site/eaa/transposition/) - The national instrument transposing the European Accessibility Act in each of the 27 EU member states, each row read from the official EUR-Lex transposition record. A business is judged against the national law rather than the directive itself.
 - [European Accessibility Act](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) - European Commission overview of the directive that has applied since 28 June 2025 to products and services such as computers, phones, e-commerce, banking and e-books.
 - [Web Accessibility Directive](https://digital-strategy.ec.europa.eu/en/policies/web-accessibility) - European Commission page on the directive requiring public sector websites and apps to be accessible, with its monitoring methodology and model accessibility statement.
@@ -824,7 +824,7 @@ Augmentative and alternative communication (AAC) apps, devices and resources, vo
 - [CoughDrop](https://www.mycoughdrop.com/) - Cloud-based AAC app that syncs communication boards across devices; the source code is open (AGPL-3.0).
 - [Grid 3](https://smartboxaac.com/ukie/grid-software/) - Smartbox AAC software for Windows with symbol and text communication, environmental control and computer access by touch, eye gaze or switch; also sold on the dedicated [Grid Pad](https://smartboxaac.com/ukie/grid-pad-overview/) communication aid. Free trial, then paid.
 - [ISAAC](https://isaac-online.org/english/home/) - International Society for Augmentative and Alternative Communication, a global organization for people with complex communication needs.
-- [Jabbla Mind Express](https://www.jabbla.com/en/mind-express/) - AAC software with symbol and text communication, eye gaze control and environmental control.
+- [Jabbla Mind Express](https://www.jabbla.co.uk/mind-express/) - Jabbla UK’s guide to AAC software with symbol and text communication, eye gaze access and environmental control.
 - [JAN: voice amplification](https://askjan.org/solutions/Voice-Amplification.cfm) - Job Accommodation Network guide to voice amplifiers for people with weak or tiring voices.
 - [LAMP Words for Life](https://lampwflapp.com/) - Paid AAC app for iOS built on a motor planning approach to language; a separate Discover app provides a 30-day trial.
 - [Look to Speak](https://play.google.com/store/apps/details?id=com.androidexperiments.looktospeak) - Free Android app that lets people choose pre-written phrases by glancing left, right or up, then speaks them aloud, with no eye tracker needed.
