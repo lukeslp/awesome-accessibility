@@ -900,7 +900,7 @@ Accessible buildings, housing, public spaces and mapping.
 - [Inclusive Design Standards](https://thekelsey.org/learn-center/design-standards/) - The Kelsey's standards for inclusive housing design, with more than 300 elements covering design and operations.
 - [National Public Toilet Map (Australia)](https://toiletmap.gov.au/) - Free map of public toilets and adult changing facilities, with access features, opening hours and key requirements where reported.
 - [OpenStreetMap: Key:wheelchair](https://wiki.openstreetmap.org/wiki/Key:wheelchair) - OpenStreetMap's tagging guidance for recording wheelchair accessibility of places.
-- [Project Sidewalk](https://projectsidewalk.org/) - University of Washington crowdsourcing tool for mapping sidewalk accessibility problems from street-level imagery. Open source (MIT).
+- [Project Sidewalk](https://makeabilitylab.cs.washington.edu/project/sidewalk/) - University of Washington project for mapping sidewalk accessibility problems from street-level imagery. Includes the research and links to the tool.
 - [The principles of inclusive design](https://www.designcouncil.org.uk/fileadmin/uploads/dc/Documents/the-principles-of-inclusive-design.pdf) - Design Council and CABE guide (PDF) to inclusive design principles for buildings and places.
 - [Touch Mapper](https://touch-mapper.org/) - Free service that creates 3D-printable or embossable tactile maps from OpenStreetMap data.
 - [Wheelmap](https://wheelmap.org/) - Crowd-sourced map of wheelchair accessibility built on OpenStreetMap, from the Berlin nonprofit Sozialhelden.
@@ -1057,7 +1057,7 @@ Article access varies: some venues mix open-access articles with subscription co
 - [Review of Disability Studies](https://rdsjournal.org/index.php/journal) - A peer-reviewed, open-access academic journal providing an international forum for disability studies.
 - [Taylor & Francis Online Disability & Society](https://www.tandfonline.com/journals/cdso20) - A disability studies journal focusing on human rights, discrimination, and policy.
 - [Technology and Disability](https://journals.sagepub.com/home/tad) - AAATE's journal on assistive technology devices and services, now hosted by Sage. Articles mix open access and subscription access.
-- [Universal Access in the Information Society](https://link.springer.com/journal/10209) - International journal on accessible technology and universal access.
+- [Universal Access in the Information Society](https://dblp.org/db/journals/uais/index.html) - Browse the journal’s volumes and articles on accessible technology and universal access in the dblp bibliography.
 
 ### Data and statistics
 
