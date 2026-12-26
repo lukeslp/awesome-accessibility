@@ -874,6 +874,7 @@ Augmentative and alternative communication (AAC) apps, devices and resources, vo
 - [Structured](https://structured.app/) - Visual day planner app with a timeline-based interface, particularly helpful for individuals with time blindness.
 - [Tiimo](https://www.tiimoapp.com/) - Visual planner for iOS, Android and web designed with neurodivergent people, with timelines, visual timers and routines; free tier with subscription.
 - [Time Timer](https://www.timetimer.com/) - Visual countdown timers that show time passing, helpful for time blindness.
+- [Visual Timer](https://visualtimer.org/) - Free browser-based visual countdown timer using a shrinking color disk to support time blindness, transitions, and focus, with no account required. Includes optional hidden numbers, full-screen view, and shareable duration URLs; keeps anonymous daily event counts only, and requires the tab to stay visible for time-sensitive alarms.
 - [ZeroLoginFocus](https://zerologinfocus.com/) - Free ADHD focus tools that run in the browser with no login or signup, including a task breaker, visual timer, dopamine menu and voice brain dump. Your data stays on the device, apart from anonymous aggregate analytics and the browser's own speech recognition service used by the voice tool.
 
 ## Gaming
