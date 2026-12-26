@@ -471,6 +471,7 @@ Start with headings, reading order and image descriptions in the source document
 - [veraPDF](https://verapdf.org/) - Validator for PDF/A, PDF/UA-1 and PDF/UA-2 that runs as a desktop app, command-line tool or Java library, and powers several free online checkers. Open source (GPL-3.0 or MPL-2.0).
 - [WebAIM: PDF accessibility](https://webaim.org/techniques/acrobat/) - WebAIM's tutorials on PDF tags, reading order and fixing PDFs in Acrobat.
 - [Well-Tagged PDF (WTPDF)](https://pdfa.org/WTPDF) - PDF Association specification for tagging PDF 2.0 files for reuse and accessibility, compatible with PDF/UA-2. Free (CC BY 4.0).
+- [AccessTrace Forge 3.0.0](https://mb-global-marketplace-commercial.pages.dev/?lang=en) - Commercial offline-first Windows x64 toolkit for WCAG 2.1/2.2 and PDF/UA accessibility auditing, remediation tracking, and executive reporting with public EN/ES/PT-BR demo samples.
 
 ### EPUB and digital publishing
 
