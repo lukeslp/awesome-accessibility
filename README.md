@@ -374,6 +374,7 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 - [RGAA Audit](https://github.com/Stan69000/rgaa-audit) - Chrome extension and Playwright command-line tool that pre-audit pages against RGAA 4.1.2, the French standard based on WCAG 2.1, with keyboard, zoom and reflow simulations and HTML, JSON and CSV reports. A starting point before a human audit, not a conformity claim. Open source (MIT).
 - [Sa11y](https://sa11y.netlify.app/) - Accessibility quality assurance tool that visually highlights issues directly on the page, designed for content authors and editors.
 - [WAVE](https://wave.webaim.org/) - WebAIM's evaluation tool, available as a browser extension and online, that shows issues in place on the page.
+- [EU Compliance X-Ray](https://github.com/Liebreich-Software/eu-compliance-xray-extension) - Zero-egress Chrome/Edge/Firefox MV3 extension for local WCAG 2.2 AA, EN 301 549, German BFSG (EAA), and GDPR checks.
 
 ### Testing engines and CI
 
