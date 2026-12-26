@@ -517,7 +517,7 @@ Start with headings, reading order and image descriptions in the source document
 - [Valmera SRT comparison](https://valmera.io/tools/compare-srt-files) - Compares two versions of an SRT file and lists every changed line, start time and end time, with an optional local video for checking a cue and a JSON report to download. Free with no account, and files stay in the browser; both files need matching cue numbers. Valmera's video editor is a separate paid product.
 - [W3C: making audio and video media accessible](https://www.w3.org/WAI/media/av/) - W3C WAI guide to [captions and subtitles](https://www.w3.org/WAI/media/av/captions/), transcripts, audio description and accessible media players.
 - [WhisperX](https://github.com/m-bain/whisperx) - Whisper-based transcription with word-level timestamps and speaker labels, useful for tightly timed captions. Open source (BSD-2-Clause).
-- [YouDescribe](https://youdescribe.org/) - Free Smith-Kettlewell service where volunteers add audio description to YouTube videos.
+- [YouDescribe](https://www.ski.org/project/youdescribe/) - Smith-Kettlewell’s overview of its free service for adding volunteer audio descriptions to YouTube videos.
 - [YouTube: add subtitles and captions](https://support.google.com/youtube/answer/2734796) - YouTube's help on uploading, creating and editing captions.
 - [Zip Captions](https://zipcaptions.app) - Free, open-source browser tool (GPL-3.0) for live captions and QR-code sharing without an account. Saved transcripts stay in the browser by default, but speech processing may use cloud services, including an optional paid Microsoft Azure engine.
 
