@@ -880,6 +880,7 @@ Augmentative and alternative communication (AAC) apps, devices and resources, vo
 
 - [AbleGamers Charity](https://ablegamers.org/) - Nonprofit that creates opportunities for players with disabilities through grants, custom setups, and the Player Panels program.
 - [Can I Play That?](https://caniplaythat.com/) - Disability-led game accessibility review site, covering new releases with detailed breakdowns of accessibility features.
+- [ControllerTest](https://controllertest.com/tools/) - Free browser checks for standard and adaptive controller buttons, sticks, triggers, vibration, stick drift, deadzones, and mapping; no download or sign-up, readings stay on device. Disclosure: I run ControllerTest.com.
 - [Eye Gaze Games](https://www.eyegazegames.com/) - Free browser games from SpecialEffect with adjustable target sizes and support for eye tracking, a mouse, a joystick or one or two switches.
 - [Game Accessibility Guidelines](https://gameaccessibilityguidelines.com/) - Straightforward reference for inclusive game design, with actionable guidance for developers.
 - [Makers Making Change](https://www.makersmakingchange.com/) - Open-source assistive switches, joysticks, and accessories designed to work with adaptive controllers, offering affordable and customizable options.
