@@ -706,6 +706,7 @@ Several of these use AI to describe scenes and read text; descriptions can be wr
 
 ### Reading and print access
 
+- [Academic PDF citation stripper](https://github.com/LiuZhiXiong/academic-pdf-citation-stripper) - Command-line tool and JavaScript library that cleans extracted academic PDF text for screen readers and text-to-speech by removing running headers, page numbers, inline citations, DOIs and reference lists while keeping a JSON skip report. Open source (MIT).
 - [Accessibility Reader (Apple)](https://mcmw.abilitynet.org.uk/how-to-make-reading-or-listening-to-content-easier-on-your-iphone-or-ipad-with-accessibility-reader-in-ios-26) - System-wide reading mode in iOS 26 and macOS 26 with custom fonts, colors and spacing and read-aloud; linked here is AbilityNet's step-by-step guide.
 - [Bookshare](https://www.bookshare.org/) - Benetech's library of accessible ebooks in audio, braille, large-print and highlighted-text formats for people with print disabilities; free for qualifying U.S. students.
 - [Codeep Voice](https://wordpress.org/plugins/codeep-voice-for-posts/) - WordPress plugin that lets site owners add an audio version to their posts: it saves the narration as an MP3 and shows a player with labeled controls, adjustable speed and a download button. Free with no account, in English, German, Spanish, French, Italian, Portuguese, Dutch and Polish; the voice runs in the author's browser after a 60 to 380 MB download, skips code, tables and images, and can misread names and numbers. Open source (GPL-2.0-or-later).
