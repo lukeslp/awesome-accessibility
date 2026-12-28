@@ -1,31 +1,49 @@
 // Lychee accepts 403/429 for CI continuity; report them as unverified.
+import {retryableError} from './recheck-timeouts.mjs';
 import {readFileSync, appendFileSync} from 'node:fs';
 
 const report = JSON.parse(readFileSync(process.argv[2] ?? 'lychee/out.json', 'utf8'));
-const results = new Map();
-const add = (map, category) => {
-  for (const entries of Object.values(map ?? {})) {
-    for (const entry of entries) {
-      // The config intentionally excludes local files and heading fragments.
+function isSuccess(code) {
+  return Number.isInteger(code) && code >= 200 && code < 300;
+}
+
+function classify(report) {
+  const results = new Map();
+  // If the same URL appears in several maps, keep the strongest evidence
+  // of a problem. An exclusion or timeout cannot erase a definite error.
+  const add = (map, category) => {
+    for (const entry of Object.values(map ?? {}).flat()) {
       if (!/^https?:\/\//.test(entry.url)) continue;
       const code = entry.status?.code;
-      const kind = [403, 429].includes(code)
-        ? 'bot-blocked or rate-limited' : category;
-      results.set(entry.url, {url: entry.url, kind, code});
+      const kind = [403, 429].includes(code) ? 'bot-blocked or rate-limited' : category;
+      const previous = results.get(entry.url);
+      const transient = retryableError(entry);
+      if (previous?.kind === 'failed' && (!previous.transient || kind !== 'failed')) continue;
+      if (previous && kind === 'reachable' &&
+          (previous.kind !== 'reachable' || !isSuccess(previous.code))) continue;
+      results.set(entry.url, {url: entry.url, kind, code, transient});
+    }
+  };
+  add(report.success_map, 'reachable');
+  add(report.excluded_map, 'excluded');
+  add(report.timeout_map, 'timed out');
+  add(report.error_map, 'failed');
+  return results;
+}
+
+const results = classify(report);
+if (process.argv[3]) {
+  const retry = classify(JSON.parse(readFileSync(process.argv[3], 'utf8')));
+  for (const [url, first] of results) {
+    if (first.kind !== 'timed out' && !(first.kind === 'failed' && first.transient)) continue;
+    const next = retry.get(url);
+    if (!next) continue;
+    if (next.kind === 'reachable' && isSuccess(next.code)) {
+      results.set(url, {...next, kind: 'reachable on retry'});
+    } else if (next.kind === 'failed' || (first.kind === 'timed out' && next.kind !== 'reachable')) {
+      results.set(url, next);
     }
   }
-};
-add(report.success_map, 'reachable');
-add(report.excluded_map, 'excluded');
-add(report.error_map, 'failed');
-add(report.timeout_map, 'timed out');
-
-if (process.argv[3]) {
-  const retry = JSON.parse(readFileSync(process.argv[3], 'utf8'));
-  add(retry.success_map, 'reachable on retry');
-  add(retry.excluded_map, 'excluded');
-  add(retry.error_map, 'failed');
-  add(retry.timeout_map, 'timed out');
 }
 
 if (!report.detailed_stats || results.size === 0) {
