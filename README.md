@@ -245,11 +245,13 @@ Planning, maturity models, procurement and accessibility statements for organiza
 - [Drupal accessibility](https://www.drupal.org/about/features/accessibility) - Drupal's accessibility features, standards commitment and contributed modules for auditing content.
 - [Inclusive Components](https://inclusive-components.design/) - Heydon Pickering's articles on building common interface components accessibly, from toggles to tabbed interfaces.
 - [MDN: understanding WCAG](https://developer.mozilla.org/en-US/docs/Web/Accessibility/Guides/Understanding_WCAG) - Mozilla's guide to WCAG for developers, organized by principle.
+- [MDN: web accessibility for seizures and physical reactions](https://developer.mozilla.org/en-US/docs/Web/Accessibility/Guides/Seizure_disorders) - Mozilla's guide to flashing, flicker and motion that can trigger seizures or vestibular reactions, with the thresholds and ways to avoid them.
 - [prefers-reduced-motion](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion) - MDN reference for the CSS media query that detects a user's request for less motion, important for vestibular disorders and some forms of epilepsy.
 - [Section508.gov guide to accessible web design and development](https://www.section508.gov/develop/guide-accessible-web-design-development/) - U.S. government guide to building accessible websites, mapped to WCAG requirements.
 - [W3C: forms tutorial](https://www.w3.org/WAI/tutorials/forms/) - Free examples of how to label and group fields, explain errors and divide long forms into steps.
 - [W3C: images tutorial](https://www.w3.org/WAI/tutorials/images/) - W3C tutorial on writing text alternatives for informative, decorative, functional and complex images, with a decision tree.
 - [W3C: tables tutorial](https://www.w3.org/WAI/tutorials/tables/) - Free HTML examples showing how to connect data cells to the right headers, including tables with irregular or multi-level headers.
+- [W3C: understanding accessible authentication](https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html) - W3C explanation of WCAG 2.2 success criterion 3.3.8, covering password managers, paste, and sign-in steps that do not rely on memory or puzzles.
 
 ### Component libraries and design systems
 
@@ -278,7 +280,7 @@ Planning, maturity models, procurement and accessibility statements for organiza
 
 ### Developer libraries
 
-- [accessibility-devkit](https://github.com/actually-useful-ai/accessibility-devkit) - Framework-agnostic TypeScript toolkit of eight packages mapped to WCAG success criteria, covering auditing, accessible components, accommodations such as dyslexia typography and text spacing, motor, cognitive, language, media and motion. Open source (MIT).
+- [accessibility-devkit](https://github.com/actually-useful-ai/accessibility-devkit) - Framework-agnostic TypeScript packages mapped to WCAG success criteria: focus traps, dialogs, menus, tabs and other accessible components, plus helpers for text spacing and reflow review, target size, timeouts, accessible authentication, captions, flash and motion. Includes a dependency-free static HTML scanner for Node and Python that keeps automated findings apart from manual checks. Open source (MIT).
 - [aria-query](https://github.com/A11yance/aria-query) - Programmatic access to the WAI-ARIA roles model, used by eslint-plugin-jsx-a11y and Testing Library. Open source (Apache-2.0).
 - [Color.js](https://colorjs.io) - Color library from CSS Working Group members that computes WCAG 2 contrast and other color metrics; its APCA support is experimental and not a WCAG 2 requirement. Open source (MIT).
 - [dom-accessibility-api](https://github.com/eps1lon/dom-accessibility-api) - JavaScript implementation of the W3C accessible name and description computation, used by Testing Library to resolve accessible names. Open source (MIT).
@@ -291,6 +293,7 @@ Toolbars that let visitors change text size, contrast and similar settings. They
 
 - [accessibility](https://www.npmjs.com/package/accessibility) - npm package that adds a toolbar for text resizing, contrast and link highlighting. Open source (MIT).
 - [NCSU Readability Widget](https://github.com/NCSU-Libraries-UX/readability-widget) - Vanilla JavaScript widget focused on balancing competing reading and display needs.
+- [Overlay Fact Sheet](https://overlayfactsheet.com/en/) - Statement signed by accessibility practitioners and disabled users on what overlays can and cannot do, with the evidence behind it.
 - [Sienna Accessibility Widget](https://github.com/bennyluk/Sienna-Accessibility-Widget) - Free, lightweight accessibility widget.
 
 > **Note on overlays**: Accessibility overlays and all-in-one widgets are widely criticized by disabled people and accessibility practitioners. They cannot repair inaccessible code, can interfere with people's own assistive technology, and do not by themselves make a site conform to WCAG or the law. In April 2025 the U.S. Federal Trade Commission [approved a final order requiring accessiBe to pay $1 million](https://www.ftc.gov/news-events/news/press-releases/2025/04/ftc-approves-final-order-requiring-accessibe-pay-1-million) and stop claiming, without evidence, that its overlay makes websites WCAG-compliant. The [Overlay Fact Sheet](https://overlayfactsheet.com/) explains the practitioner consensus. Fix issues at the source, with automated testing, accessible components and manual review.
@@ -393,6 +396,7 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 - [Markproof CLI](https://github.com/stochastic-technologies/markproof-cli) - Command-line checks for accessibility problems that can be proven from a page's HTML, quoting the exact markup responsible, with a baseline so only new findings fail a build. PHP, no dependencies. Open source (GPL-2.0-or-later).
 - [Octopus Scanner](https://lachie1999.itch.io/octopus-scanner) - Desktop accessibility auditing app using Puppeteer and axe-core. Supports full-site crawls, sitemap ingestion, interactive journey recording for authenticated flows, and deep scan engine for dynamic content. Generates interactive reports with visual defect highlighting. Free, cross-platform.
 - [Pa11y](https://pa11y.org/) - Command-line tools for automated accessibility testing of web pages; [Pa11y CI](https://github.com/pa11y/pa11y-ci) tests a list of URLs or a sitemap and fails the build on errors. Open source (LGPL-3.0).
+- [PEAT](https://trace.umd.edu/peat/) - Photosensitive Epilepsy Analysis Tool from the Trace Center, a free Windows program that checks screen recordings of web content and software for flashing that could trigger seizures. Not licensed for commercial video or game content.
 - [PlainAudit](https://github.com/peteti-avinash/plainaudit) - Command-line tool that runs axe-core on a page and writes a report in plain language for WCAG 2.2 and EN 301 549, with checks to do by hand. A paid version is planned. Open source (MIT).
 - [Playwright ARIA snapshots](https://playwright.dev/docs/aria-snapshots) - Compares a page's accessibility tree with a stored snapshot to catch regressions in roles, names and structure. Open source (Apache-2.0).
 - [Prism](https://github.com/ThamaraiselvanS2005/prism) - Beta tool that compares screenshots and keyboard focus paths to find labels that get cut off when text is enlarged or translated. Runs on your computer with Playwright and axe-core. Open source (MIT).
