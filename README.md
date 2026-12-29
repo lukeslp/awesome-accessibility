@@ -567,6 +567,7 @@ Start with headings, reading order and image descriptions in the source document
 - [MathJax](https://www.mathjax.org/) - JavaScript display engine for LaTeX, MathML and AsciiMath with speech, braille and interactive exploration of expressions. Open source (Apache-2.0).
 - [MathLive](https://github.com/arnog/mathlive) - Web component for entering and editing math with a physical or on-screen keyboard, producing LaTeX and MathML, with speech output. Open source (MIT).
 - [MathML Core](https://www.w3.org/TR/mathml-core/) - W3C specification for the core of MathML, now rendered natively by Chromium, Firefox and Safari so equations reach assistive technology as math.
+- [No Lead Required](https://noleadrequired.com) - Free offline web app for doing math homework without handwriting: on-screen math keyboard, graphing, and answering on PDF worksheets. No account required. Source-available under a non-commercial license.
 - [PhET inclusive design](https://phet.colorado.edu/en/inclusive-design) - University of Colorado's free science and math simulations with screen reader support, sonification and alternative input.
 - [PreTeXt](https://pretextbook.org) - Authoring system for textbooks that builds accessible HTML, EPUB, braille and print from one source. Open source (GPL-3.0).
 - [Speech Rule Engine](https://github.com/Speech-Rule-Engine/speech-rule-engine) - Library that generates spoken descriptions and Nemeth braille from MathML, and powers MathJax's speech output. Open source (Apache-2.0).
