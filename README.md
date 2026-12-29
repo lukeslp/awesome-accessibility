@@ -311,7 +311,7 @@ Screen readers built into phones, such as VoiceOver and TalkBack, are listed und
 - [BBC Mobile Accessibility Guidelines](https://www.bbc.co.uk/accessibility/forproducts/guides/mobile/) - BBC's guidelines for accessible mobile web and native apps, with techniques for iOS, Android and HTML.
 - [eslint-plugin-react-native-a11y](https://github.com/FormidableLabs/eslint-plugin-react-native-a11y) - ESLint rules for React Native accessibility props, roles and states. Open source (MIT).
 - [Flutter accessibility](https://docs.flutter.dev/ui/accessibility) - Official Flutter guide to semantics, screen reader support, large fonts and contrast, including accessibility guideline matchers for widget tests.
-- [Mobile app accessibility checklist](https://shahidhussain.dev/blog/mobile-app-accessibility-checklist/) - Checks for iPhone, Android and Flutter apps covering screen readers, text size, contrast, touch targets, motion and forms, with the WCAG 2.2 criteria that apply to apps and how to test them. Free to read, no account; the author sells app audits.
+- [Mobile app accessibility checklist](https://shahidhussain.dev/blog/mobile-app-accessibility-checklist/) - Free checklist for testing screen reader support, text size, contrast, touch targets, motion and forms in iPhone, Android and Flutter apps. Includes VoiceOver and TalkBack steps and WCAG 2.2 references, with no sign-in required.
 - [Qt accessibility](https://doc.qt.io/qt-6/accessible.html) - Free official guide to accessible Qt applications, covering keyboard interaction, scalable interfaces, system colors and exposing standard and custom controls to platform accessibility APIs.
 - [React Native accessibility](https://reactnative.dev/docs/accessibility) - Official guide to React Native's accessibility props, roles, actions and screen reader APIs on iOS and Android.
 - [React Native Testing Library](https://oss.callstack.com/react-native-testing-library/) - Component testing for React Native with role and accessible-name queries, encouraging tests that interact the way assistive technology users do. Open source (MIT).
@@ -349,7 +349,7 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 ### Methods and guides
 
 - [A11Y Project checklist](https://www.a11yproject.com/checklist/) - Checklist based on WCAG for developers and designers reviewing their work.
-- [Accessibility audit report template](https://webaccessibilityfix.org/guides/accessibility-audit-report-template) - Free CSV findings log, with a fictional filled example, for recording WCAG references, evidence, fixes and re-tests. No sign-in; published by a vendor that sells audits, and it does not replace the WCAG-EM Report Tool.
+- [Accessibility audit report template](https://webaccessibilityfix.org/guides/accessibility-audit-report-template) - Free CSV template and fictional example for logging accessibility issues, WCAG references, evidence, fixes and retest results. Both are available without signing in, and a full evaluation still needs a record of scope and test methods.
 - [DigitalA11Y: open-source accessibility tools](https://www.digitala11y.com/open-source-accessibility-tools/) - Roundup of open-source accessibility testing tools, each with a short description and repository link, from DigitalA11Y, an accessibility services company.
 - [GOV.UK: testing for accessibility](https://www.gov.uk/service-manual/helping-people-to-use-your-service/testing-for-accessibility) - UK government service manual guidance on planning accessibility testing, with automated tools, manual checks and user research.
 - [W3C Web Accessibility Evaluation Tools List](https://www.w3.org/WAI/test-evaluate/tools/list/) - Filterable list of software and online services that help check whether web content is accessible.
@@ -512,7 +512,7 @@ Start with headings, reading order and image descriptions in the source document
 ### Captions, subtitles and audio description
 
 - [Able Player](https://ableplayer.github.io/ableplayer/) - Accessible HTML5 media player with captions, interactive transcripts, audio description, a sign language window and full keyboard controls. Open source (MIT).
-- [Add SRT captions to an HTML video](https://kit.chcbz.net/caption-preflight/webvtt-for-html-video.html) - Free walkthrough for converting an SRT file to WebVTT and attaching it as a captions track on a self-hosted HTML video, with a sample served as `text/vtt` for troubleshooting a player that loads an error page. It covers delivery, not caption accuracy; the site also sells an optional manual service.
+- [Add SRT captions to an HTML video](https://kit.chcbz.net/caption-preflight/webvtt-for-html-video.html) - Free guide to converting SRT captions to WebVTT and adding them to a self-hosted HTML video. Use the sample `text/vtt` response to troubleshoot missing captions, then check the words, sounds and timing against the video.
 - [Aegisub](https://aegisub.org/) - Cross-platform subtitle editor with audio waveform timing and styling. Open source (BSD-3-Clause).
 - [Audio Description Project](https://adp.acb.org/) - American Council of the Blind's hub on audio description, with guidelines and listings of described media.
 - [BBC subtitle guidelines](https://www.bbc.co.uk/accessibility/forproducts/guides/subtitles/) - BBC's detailed subtitle style and timing guidelines.
@@ -842,7 +842,7 @@ Augmentative and alternative communication (AAC) apps, devices and resources, vo
 - [Communicator](https://ecksquad.github.io/communicator2/) - Free browser-based gesture-to-speech app: the camera turns head movements, blinks, and hand gestures into customizable spoken phrases, or plays recordings of the user's own voice. All processing on-device, no install or account required, available in seven languages. Open source (MIT).
 - [CoughDrop](https://www.mycoughdrop.com/) - Cloud-based AAC app that syncs communication boards across devices; the source code is open (AGPL-3.0).
 - [Grid 3](https://smartboxaac.com/ukie/grid-software/) - Smartbox AAC software for Windows with symbol and text communication, environmental control and computer access by touch, eye gaze or switch; also sold on the dedicated [Grid Pad](https://smartboxaac.com/ukie/grid-pad-overview/) communication aid. Free trial, then paid.
-- [ISAAC](https://isaac-online.org/english/home/) - International Society for Augmentative and Alternative Communication, a global organization for people with complex communication needs.
+- [ISAAC](https://isaac-online.org/english/home/) - The International Society for Augmentative and Alternative Communication offers a [public collection of AAC webinars](https://isaac-online.org/english/webinars/archived-webinars/), including sessions on visual scene displays and working with families remotely. Most recordings require membership.
 - [Jabbla Mind Express](https://www.jabbla.co.uk/mind-express/) - Jabbla UK’s guide to AAC software with symbol and text communication, eye gaze access and environmental control.
 - [JAN: voice amplification](https://askjan.org/solutions/Voice-Amplification.cfm) - Job Accommodation Network guide to voice amplifiers for people with weak or tiring voices.
 - [LAMP Words for Life](https://lampwflapp.com/) - Paid AAC app for iOS built on a motor planning approach to language; a separate Discover app provides a 30-day trial.
@@ -992,7 +992,7 @@ Accessible buildings, housing, public spaces and mapping.
 Organizations run by, or representing, disabled people.
 
 - [AbilityNet](https://abilitynet.org.uk/) - UK charity that helps disabled people of all ages use technology.
-- [Accessible Community](https://accessiblecommunity.org/) - Nonprofit providing tools and resources for a more inclusive world for people with disabilities.
+- [Accessible Community](https://accessiblecommunity.org/) - Nonprofit led by disabled people and caregivers. Its free [ta11y learning library](https://www.ta11y.org/en/learning/) covers inclusive language, page structure and image accessibility.
 - [American Association of People with Disabilities](https://www.aapd.com/) - National disability-led, cross-disability rights organization in the United States.
 - [American Council of the Blind](https://www.acb.org/) - Membership organization of blind and low-vision people in the United States, with an active audio description project.
 - [American Foundation for the Blind](https://www.afb.org/) - U.S. nonprofit with research, policy work and resources on blindness and low vision.
@@ -1014,10 +1014,10 @@ Organizations run by, or representing, disabled people.
 - [National Association of the Deaf](https://nad.org/) - Civil rights organization of, by and for deaf and hard-of-hearing people in the United States.
 - [National Council on Independent Living](https://ncil.org/) - Cross-disability membership organization representing Centers for Independent Living in the United States.
 - [National Disability Rights Network](https://www.ndrn.org/) - Membership organization for the Protection and Advocacy Systems and Client Assistance Programs in each U.S. state and territory.
-- [National Federation of the Blind](https://nfb.org/) - Largest organization of blind people in the United States.
+- [National Federation of the Blind](https://nfb.org/) - U.S. organization offering [free white canes and NFB-NEWSLINE](https://nabslink.org/national-federation-blind-programs). Blind people in the 50 states, D.C. and Puerto Rico can request a cane, and people with print disabilities can sign up for free news in audio and braille.
 - [National Organization on Disability](https://nod.org/) - Works with companies to assess and improve disability inclusion practices.
 - [People with Disability Australia](https://pwd.org.au/) - Australian cross-disability rights organization led by people with disability.
-- [RNIB](https://www.rnib.org.uk/) - UK charity supporting blind and partially sighted people.
+- [RNIB](https://www.rnib.org.uk/) - UK charity with [assistive technology guides](https://www.rnib.org.uk/living-with-sight-loss/assistive-aids-and-technology/) for blind and partially sighted people. Learn how to magnify a screen, choose a phone or tablet, or use apps for reading and navigation.
 - [Sightsavers](https://www.sightsavers.org/) - International organization working to eliminate avoidable blindness and advance disability rights.
 - [Sins Invalid](https://sinsinvalid.org/) - Disability justice performance project and collective led by disabled people of color.
 - [The Arc](https://thearc.org/) - Promotes and protects the human rights of people with intellectual and developmental disabilities.

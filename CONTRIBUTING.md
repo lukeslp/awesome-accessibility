@@ -40,7 +40,7 @@ Resources on this list should:
 - **Be free to use or open source** for new additions. State any account requirement, eligibility restriction, optional paid service or model API cost. A temporary trial or preview does not count as a free resource. Existing commercial references remain labeled for context, alongside freely readable technical documentation.
 - **Be relevant** to accessibility, assistive technology, or inclusive design
 - **Be high-quality** and well-maintained
-- **Be accessible** themselves (practice what they preach)
+- **Be accessible** to the people they serve. Assess the resource itself. Mention a feature of the host site only when it affects how people access or use the resource.
 - **Preserve accessibility semantics** when automatically modifying content, including intentional empty alt text on decorative images
 - **Provide value** to developers, designers, or accessibility practitioners
 - **Be current** and actively updated
