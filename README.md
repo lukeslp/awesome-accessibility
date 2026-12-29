@@ -335,6 +335,7 @@ Screen readers built into phones, such as VoiceOver and TalkBack, are listed und
 - [Espresso accessibility checks](https://developer.android.com/training/testing/espresso/accessibility-checking) - Runs Accessibility Test Framework checks on every Espresso view action, with matchers for suppressing known issues.
 - [Jetpack Compose accessibility](https://developer.android.com/develop/ui/compose/accessibility) - Guides to semantics, traversal order and testing in Compose; since Compose 1.8, UI tests can enable accessibility checks that fail on missing labels, low contrast and small touch targets.
 - [Oh My Android](https://github.com/ateymoori/oh-my-android) - Free, open-source macOS app for accessibility testing of Android apps in the emulator or on a device over adb. Toggles TalkBack, font scale, bold text and RTL/pseudo-locales, and runs an audit that numbers each TalkBack stop in focus order and flags unlabeled controls and small touch targets.
+- [TapLint](https://github.com/Piedmont-Ridge-Labs/TapLint) - Command-line tool and GitHub Action that performs bounded crawls of Android APKs on an API 34/35 emulator using Google's Accessibility Test Framework at 1.0x and 2.0x font scale, outputting HTML reports, SARIF, and annotated screenshots. Default-on anonymous telemetry sends command, version, OS, CI flag, and status (opt out with `--no-telemetry`, `DO_NOT_TRACK=1`, or `TAPLINT_NO_TELEMETRY=1`). Automated checks cover machine-testable issues only and do not replace manual TalkBack testing. Open source (Apache-2.0).
 
 ### Windows and Linux
 
