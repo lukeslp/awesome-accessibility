@@ -467,6 +467,7 @@ Start with headings, reading order and image descriptions in the source document
 
 ### PDF creation and testing
 
+- [ADA Title II PDF Audit CLI](https://github.com/ww1049282751/ada-title-ii-pdf-audit-cli) - Zero-dependency Node.js CLI that discovers PDF links across a website or sitemap.xml, inventories file sizes, and runs local structural accessibility pre-checks (text layer, tag tree, marked flag, title and language) with Markdown, CSV and JSON reports. Runs locally with no account required; automated structural checks do not replace full PDF/UA validation or manual screen-reader testing. Open source (MIT).
 - [Adobe Acrobat: create and verify PDF accessibility](https://helpx.adobe.com/acrobat/desktop/make-pdfs-accessible/create-and-check-accessible-pdfs/create-verify-pdf-accessibility.html) - Adobe's reference for the accessibility check, reading order tool and related features in Acrobat Pro (commercial).
 - [Doc Remediator](https://docremediator.com/) - Free web tool that repairs tags, headings, tables, lists, links and reading order in PDF and Word files, then checks PDFs against PDF/UA-1. AI alt text suggestions can be wrong, so the tool asks you to review them. No account needed; uploads are deleted after a day. Not open source.
 - [ISO 14289-2 (PDF/UA-2)](https://www.iso.org/standard/82278.html) - ISO standard, published 2024, for accessible PDF documents built on PDF 2.0.
