@@ -187,6 +187,7 @@ Planning, maturity models, procurement and accessibility statements for organiza
 - [Planning and managing web accessibility](https://www.w3.org/WAI/planning/) - W3C guidance on starting, planning, implementing and sustaining an organizational accessibility program.
 - [Sample accessibility statement (GOV.UK)](https://www.gov.uk/government/publications/sample-accessibility-statement) - UK government template for a public sector accessibility statement, with guidance on each section; a useful model in any sector.
 - [Voluntary Product Accessibility Template (VPAT)](https://www.itic.org/voluntary-product-accessibility-template-vpat/) - ITI's template for Accessibility Conformance Reports, with editions for Section 508, EN 301 549, WCAG and an international edition combining them.
+- [VPAT 2.5 & WCAG 2.1 AA checklist kit](https://github.com/ww1049282751/vpat-2-5-wcag-checklist-kit) - Open-source (MIT) templates in JSON, CSV and Markdown covering all 50 WCAG 2.1 Level A and AA criteria, with a zero-dependency Node.js validator that rejects automated `Supports` claims where manual testing is required. Does not scan pages; formats and validates human-reviewed audit data for Accessibility Conformance Reports.
 - [W3C Accessibility Maturity Model](https://www.w3.org/TR/maturity-model/) - W3C Group Note (November 2025) for assessing and improving the maturity of an organization's accessibility program.
 
 ## Inclusive design
