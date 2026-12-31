@@ -444,6 +444,7 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 
 ### Online checkers and scanners
 
+- [AccessGuard](https://getaccessguard.com/scan) - Free, no-account check of one public page against part of WCAG 2.2 AA, using axe-core plus its own checks in a real browser, with failures marked on a picture of the page. A free account adds the exact element for each finding; larger sites, more frequent rescans and AI-written fixes are paid, and it isn't open source.
 - [Accessibility Checker by Experte](https://www.experte.com/accessibility) - Free bulk website accessibility checker that scans up to 500 pages at once against WCAG 2.1.
 - [AccessShield](https://a11y.lxp4.dpdns.org/) - Free, no-account checks of one page's server-returned HTML, plus source-level detection of six accessibility overlay vendors and a benchmark of 23 official Shopify free theme demo homepages. Automated screening may miss client-injected widgets and interactive flows; optional manual audits, template fixes and a self-audit kit are paid.
 - [Annex Markup Scan](https://yakupefecaliskann.github.io/annex-site/tools/scan/) - Browser-based WCAG 2.2 checker for a page's HTML whose 14 rules run client-side; scanning by address sends only the address to a fetch proxy. It reports contrast, keyboard operation and focus visibility as out of scope rather than passed.
