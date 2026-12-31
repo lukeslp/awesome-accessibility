@@ -777,7 +777,6 @@ Several of these use AI to describe scenes and read text; descriptions can be wr
 
 ### Sign languages
 
-- [Auslan Signbank](https://auslan.org.au/dictionary/search/) - Free Australian Sign Language video dictionary searchable by English keyword or topic, with regional variants.
 - [Handspeak](https://www.handspeak.com/) - ASL dictionary, lessons and articles on Deaf culture by a Deaf author and artist.
 - [Ieum](https://github.com/MIINGIJANG/ieum) - Experimental open-source (MIT) Korean Sign Language assistant that uses a 3D avatar to answer questions about workplace safety and hospital documents. Deaf KSL users gave feedback, but some signs still need review for meaning. Do not rely on it in emergencies.
 - [Lifeprint ASL University](https://www.lifeprint.com/) - Free American Sign Language curriculum, dictionary and video lessons by Deaf instructor Bill Vicars.
