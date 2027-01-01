@@ -355,6 +355,7 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 
 - [A11Y Project checklist](https://www.a11yproject.com/checklist/) - Checklist based on WCAG for developers and designers reviewing their work.
 - [Accessibility audit report template](https://webaccessibilityfix.org/guides/accessibility-audit-report-template) - Free CSV template and fictional example for logging accessibility issues, WCAG references, evidence, fixes and retest results. Both are available without signing in, and a full evaluation still needs a record of scope and test methods.
+- [Accessible Checkout: keyboard checkout test](https://accessiblecheckout.co.uk/guides/keyboard-checkout-test/) - A step-by-step keyboard test for online shops, from product page to checkout, with the WCAG rule for each step. Free to read, without signing in.
 - [DigitalA11Y: open-source accessibility tools](https://www.digitala11y.com/open-source-accessibility-tools/) - Roundup of open-source accessibility testing tools, each with a short description and repository link, from DigitalA11Y, an accessibility services company.
 - [GOV.UK: testing for accessibility](https://www.gov.uk/service-manual/helping-people-to-use-your-service/testing-for-accessibility) - UK government service manual guidance on planning accessibility testing, with automated tools, manual checks and user research.
 - [W3C Web Accessibility Evaluation Tools List](https://www.w3.org/WAI/test-evaluate/tools/list/) - Filterable list of software and online services that help check whether web content is accessible.
