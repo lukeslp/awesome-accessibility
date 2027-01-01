@@ -426,6 +426,7 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 - [eslint-plugin-jsx-a11y](https://github.com/jsx-eslint/eslint-plugin-jsx-a11y) - ESLint rules for accessibility issues in JSX, the standard linter for React projects. Open source (MIT).
 - [eslint-plugin-lit-a11y](https://github.com/open-wc/open-wc/tree/master/packages/eslint-plugin-lit-a11y) - Accessibility linting rules for Lit templates, adapted from eslint-plugin-jsx-a11y. Open source (ISC).
 - [eslint-plugin-vuejs-accessibility](https://vue-a11y.github.io/eslint-plugin-vuejs-accessibility/) - ESLint rules that check Vue templates for missing alt text, unlabeled form controls, invalid ARIA and similar problems. Open source (MIT).
+- [eu-bfsg-dsgvo-check](https://github.com/applecore2002-sketch/eu-bfsg-dsgvo-check) - Zero-dependency offline HTML auditor (MIT) for German/EU BFSG (WCAG 2.2 AA) and DSGVO/GDPR third-party leaks, including static contrast checks when foreground and background colors appear in the same declaration block.
 - [html-validate](https://html-validate.org) - Offline HTML validator for documents and component templates, with rules based on WCAG techniques and ARIA usage. Open source (MIT).
 - [markuplint](https://markuplint.dev) - HTML linter that also parses Vue, Svelte and JSX templates and checks conformance with the HTML and WAI-ARIA specifications. Open source (MIT).
 - [Oxlint](https://oxc.rs/docs/guide/usage/linter) - Fast JavaScript linter that includes a port of the eslint-plugin-jsx-a11y rules. Open source (MIT).
