@@ -129,7 +129,9 @@ Reorganize [Category] section
 
 ### What I'm Looking For
 
-I especially welcome contributions that:
+New developers and developers with disabilities are especially welcome. Your tool can do the same job as one already listed. People's needs differ, and it helps to have a choice. If a submission isn't ready, I'll explain what needs to change.
+
+I'd also like to see contributions that:
 
 - Fill gaps in coverage (underrepresented areas)
 - Add international/multilingual resources
@@ -147,7 +149,7 @@ Please don't submit:
 - Generic productivity apps with no accessibility focus
 - Resources whose useful content is behind a paywall
 - Self-promotion without substantial value (submitting your own project is fine; please say so in the pull request)
-- Duplicate or very similar resources
+- Resources already on the list (a different tool for the same job is fine)
 - Outdated or unmaintained projects
 - Off-topic content
 
