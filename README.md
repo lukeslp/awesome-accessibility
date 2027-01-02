@@ -459,6 +459,7 @@ Automated checks cover only part of accessibility. Combine them with keyboard te
 - [Easykerb](https://easykerb.com/) - Free check of up to five pages in a real browser, including opened menus, keyboard use and a narrow screen. Shows the five most important WCAG 2.2 A and AA problems on screenshots with fixes; no account required. Reports on whole sites are paid.
 - [Site Access Check](https://siteaccesscheck.com/en) - Free, no-account scan of one public page using axe-core in a browser, with failed rules, severity and affected element counts. Automated tests cover only part of WCAG 2.2, and detailed reports and weekly monitoring cost extra.
 - [Siteimprove](https://www.siteimprove.com/platform/accessibility/) - Commercial platform for monitoring website accessibility, quality and SEO.
+- [ST2 Accessibility & Speed Auditor](https://swarajt2.github.io/agency-audits.html#audit-form) - Check a public page’s initial HTML for missing alt attributes, unlabeled fields, empty links and buttons, and zoom restrictions, then print the report to PDF for free without an account. It skips JavaScript, rendered contrast and keyboard testing, and the agency sells fixes separately.
 - [The ID Toolbox](https://nextgenailearning.com) - Free browser-based accessibility checks for e-learning courses rather than web pages: alt text across a published SCORM package or PowerPoint deck, color contrast against WCAG AA and AAA, color blindness simulation, and caption reading speed. Runs client-side with no account and no upload.
 
 ## Content and media
