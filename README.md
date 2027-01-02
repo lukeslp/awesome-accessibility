@@ -886,7 +886,7 @@ Augmentative and alternative communication (AAC) apps, devices and resources, vo
 ### AAC symbols and communication boards
 
 - [ARASAAC](https://arasaac.org/) - Aragonese portal of AAC with free pictograms, software and resources for making AAC materials. Pictograms use CC BY-NC-SA 4.0, with attribution and noncommercial reuse requirements.
-- [Boardmaker](https://us.tobiidynavox.com/pages/boardmaker) - Paid Tobii Dynavox software for designing and printing symbol-based communication materials.
+- [Boardmaker](https://us.tobiidynavox.com/pages/boardmaker-7) - Paid Tobii Dynavox software for designing and printing symbol-based communication materials. The product page also links to printable AAC activities and books.
 - [Global Symbols](https://globalsymbols.com/) - Free symbol library and board builder with AAC symbol sets localized for different cultures and languages.
 - [Open Board Format](https://www.openboardformat.org/) - Open specification for moving AAC communication boards and linked board sets between applications using OBF and OBZ files, with documentation, validation and conversion tools. Supporting website and tools are open source (MIT).
 - [OpenSymbols](https://www.opensymbols.org/) - Searchable collection of AAC symbol sets for building communication boards. Licenses vary by set, including noncommercial restrictions; check the license for the symbols you use.
